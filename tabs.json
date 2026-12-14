@@ -1,5 +1,1392 @@
 [
-{"id":"march-15-the-meek","artist":"The Meek","blocks":[{"sub":"8 Takte, wiederholt","t":"h","text":"Akkordfolge"},{"t":"mono","text":"| A    | A    | A    | A    |\n| B    | B    | C#m  | B    |"},{"t":"p","text":"Indie-Folge IV – V – vi – V in E-Dur. Jeder Kasten = ein Takt (4 Schläge, ca. 2 Sekunden)."},{"sub":"Original-Lage, wie es klingt","t":"h","text":"Griffe"},{"items":[{"fingers":"--123-","frets":"x02220","name":"A"},{"barre":{"fret":2,"from":5,"to":1},"fingers":"-12341","frets":"x24442","name":"B"},{"barre":{"fret":4,"from":5,"to":1},"fingers":"-13421","frets":"x46654","name":"C#m"}],"t":"chords"},{"t":"p","text":"B und C#m sind Barré-Griffe (Zeigefinger über 5 Saiten, 2. bzw. 4. Bund). Die tiefe E-Saite nicht anschlagen."},{"sub":"Capo 2. Bund","t":"h","text":"Leichte Variante"},{"items":[{"fingers":"21---3","frets":"320003","name":"G","sub":"klingt A"},{"fingers":"--123-","frets":"x02220","name":"A","sub":"klingt B"},{"fingers":"-1-2-3","frets":"x20202","name":"Bm7","sub":"klingt C#m7"}],"t":"chords"},{"t":"p","text":"Mit Capo im 2. Bund klingt **G → A** wie A → B. Bm7 klingt als C#m7 statt C#m, etwas weicher, passt aber. Folge: | G | G | G | G | A | A | Bm7 | A |"},{"sub":"Vorschlag","t":"h","text":"Anschlag"},{"items":["**Tempo:** ca. 120 BPM, eher ruhig","**Grundmuster pro Takt:** ↓  ↓↑  ↑↓↑ (1, 2 +, [3] +, 4 +)","**Ruhiger:** nur Achtel ↓↑↓↑↓↑↓↑, leicht gedämpft","**Beim C#m:** etwas kräftiger anschlagen"],"t":"list"}],"capo":"","createdAt":"2026-12-10T12:30:00Z","images":[],"key":"E-Dur","kind":"tab","note":"Geschätzt aus der 30-Sekunden-Hörprobe. Andere Songteile können abweichen.","tempo":"~120","title":"March 15, 2005","tuning":"E A D G B E","tuningName":"Standard","tuningNotes":["E2","A2","D3","G3","B3","E4"]},
-{"id":"misunderstood-gone-like-summer","artist":"gone like summer","blocks":[{"sub":"relativ zum Capo","t":"h","text":"Griffe"},{"items":[{"fingers":"-12-3-","frets":"022030","name":"Em7","sub":"klingt F#m7"},{"fingers":"1-234-","frets":"2x2220","name":"F#m7","sub":"klingt G#m7"},{"fingers":"21---3","frets":"320003","name":"G","sub":"klingt A"},{"fingers":"-1-2-3","frets":"x20202","name":"Bm7","sub":"klingt C#m7"},{"fingers":"--12--","frets":"x02200","name":"Asus2","sub":"klingt Bsus2"}],"t":"chords"},{"t":"p","text":"Bünde gelten **relativ zum Capo** (0 = Capo-Bund). Alle Griffe gehen ohne Barré."},{"sub":"8 Takte, wiederholt sich","t":"h","text":"Akkordfolge"},{"t":"mono","text":"Takt  1      2           3      4\n     | Em7  | Em7       | Em7  | Em7   F#m7 |\nTakt  5      6           7      8\n     | G    | Bm7  Asus2| F#m7 | F#m7       |"},{"t":"p","text":"Original-Klang: **F#m7 · F#m7 · F#m7 · F#m7 G#m7 · A · C#m7 Bsus2 · G#m7 · G#m7**. Takt 6 ist ein kurzer Durchgang – am Anfang einfach Bm7 durchspielen."},{"sub":"Takt 1–3, optional","t":"h","text":"Bass-Lauf"},{"t":"mono","text":"e |-----------------------|-----------------------|-----------------------|\nB |-----------------------|-----------------------|-----------------------|\nG |-----------------------|-----------------------|-----------------------|\nD |-----------------------|-----------------------|-----------------------|\nA |-----------------------|2-----0-----------0----|-----------------------|\nE |0----------------------|------------3----------|------3-----------0----|\n   1     2     3     4     1     2     3     4     1     2     3     4"},{"t":"p","text":"Im Original läuft unter dem ersten Akkord ein Bass **F# → C# → B → A → B → A → F#** runter. Basston zupfen, den Rest vom Em7 locker dazu anschlagen."},{"t":"h","text":"Anschlag"},{"items":["**Tempo:** ca. 117 BPM, gerader 4/4","**Vorschlag:** ↓ ↓↑ ↑↓↑ pro Takt","**Zwei Akkorde im Takt:** je halber Takt ↓ ↓↑","Ruhig und weich, eher mit Fingerkuppe oder dünnem Plektrum","Zum Üben erst nur Ganze ↓ pro Takt"],"t":"list"},{"t":"h","text":"Gut zu wissen"},{"items":["Song: 2:50, Single vom 7.8.2026","Der Loop dauert ca. 16 Sekunden","Em7 → F#m7: beide haben die 2. Bünde, nur umsetzen","Schwierigster Wechsel: G → Bm7 → Asus2, langsam üben"],"t":"list"}],"capo":"2","createdAt":"2026-12-10T12:30:00Z","images":[],"key":"F#-dorisch","kind":"tab","note":"Aus der 30-Sekunden-Hörprobe rausgehört. Refrain und Bridge können abweichen.","tempo":"~117","title":"Misunderstood (Olympia)","tuning":"E A D G B E","tuningName":"Standard","tuningNotes":["E2","A2","D3","G3","B3","E4"]},
-{"id":"old-pine-ben-howard","artist":"Ben Howard","blocks":[{"t":"p","text":"Alle Bünde gelten **ab dem Capo** (0 = Capo-Bund). Saite 1 = hohe C-Saite, 6 = tiefe C-Saite. Umstimmen von Standard: E→C, A→G, D→C, G bleibt, B→G, E→C. Technik: Fingerpicking."},{"sub":"Video Teil 1, ab ca. 2:00","t":"h","text":"A · Intro, absteigende Griffe"},{"t":"p","text":"Ringfinger auf **Saite 2**, Zeigefinger auf **Saite 1**. Zu jedem Griff Saiten **4 – 3 – 2 – 1** nacheinander zupfen, dann die Form abwärts rutschen."},{"t":"mono","text":"       Griff 1    Griff 2    Griff 3    Griff 4\nC (1) |------7----------5----------4----------2---|\nG (2) |----9----------7----------5----------4-----|\nG (3) |--0----------0----------0----------0-------|\nC (4) |0----------0----------0----------0---------|\nG (5) |-------------------------------------------|\nC (6) |-------------------------------------------|"},{"t":"p","text":"**Beim 2. Durchgang** ist der allerletzte Ton die **leere Saite 1** statt Bund 2."},{"sub":"Video Teil 1, ab ca. 3:22","t":"h","text":"B · Intro"},{"t":"p","text":"Ringfinger **bleibt** auf Saite 2, Bund 4. Zeigefinger auf **Saite 5, Bund 2**. Zupffolge: **5 – 3 – 2 – 5 – 1 – 3 – 2 – 3**, zweimal."},{"t":"mono","text":"C (1) |--------0---------|--------0---------|\nG (2) |----4-------4-----|----4-------4-----|\nG (3) |--0-------0---0---|--0-------0---0---|\nC (4) |------------------|------------------|\nG (5) |2-----2-----------|2-----2-----------|\nC (6) |------------------|------------------|"},{"sub":"Video Teil 1, ab ca. 4:15","t":"h","text":"C · Intro"},{"t":"p","text":"Zeigefinger von Saite 5 auf **Saite 4, Bund 2** (Saite 5 jetzt leer). Zupffolge: **5 – 4 – 3 – 5 – 1 – 4 – 3 – 4**, zweimal."},{"t":"mono","text":"C (1) |--------0---------|--------0---------|\nG (2) |------------------|------------------|\nG (3) |----0-------0-----|----0-------0-----|\nC (4) |--2-------2---2---|--2-------2---2---|\nG (5) |0-----0-----------|0-----0-----------|\nC (6) |------------------|------------------|"},{"t":"p","text":"**Ablauf des Intros:** A → A (Ende leer) → B → C, ein paar Mal wiederholt. Beim letzten Mal auf der letzten Form ausklingen lassen."},{"sub":"Video Teil 2, ab ca. 0:13","t":"h","text":"D · Strophe, Slap + Pull-offs"},{"t":"p","text":"**X** = mit dem Daumenknöchel auf die hohen Saiten schlagen. Danach leere Saite 6, Pull-off auf Saite 4, dann die leeren Saiten."},{"t":"mono","text":"      Durchgang 1                Durchgang 2\nC (1) |X------------------------|X----------------------|\nG (2) |X------------------------|X----------------------|\nG (3) |X-----------0-------0----|X----------------------|\nC (4) |X---4p2p0--0-------0-----|X---4p2p0--2p0--2p0----|\nG (5) |-------------------------|-----------------------|\nC (6) |--0-------------0--------|--0--------------------|"},{"t":"p","text":"Durchgang 1 endet mit den leeren Saiten 6 – 4 – 3. Durchgang 2 endet mit zweimal 2p0 auf Saite 4."},{"sub":"Video Teil 2, ab ca. 2:39","t":"h","text":"E · Strophe, Muster + Anschlag"},{"t":"p","text":"Nach dem Slap-Riff zwei kurze Muster, jeweils mit **Anschlag** am Ende. Zupffolge: **5 – 4 – 3 – 5 – 1 – 4**, dann Strum."},{"t":"mono","text":"       Form 1: S.5 Bund 2      Form 2: S.5 Bund 4 + S.4 Bund 2\nC (1) |--------0-----↓---|      |--------0-----↓---|\nG (2) |--------------↓---|      |--------------↓---|\nG (3) |----0---------↓---|      |----0---------↓---|\nC (4) |--0-------0---↓---|      |--2-------2---↓---|\nG (5) |2-----2-------(↓)-|      |4-----4-------(↓)-|\nC (6) |------------------|      |------------------|"},{"t":"p","text":"**Strum (↓):** mit der ganzen Hand über die oberen vier Saiten. Saite 5 darf mitklingen, **Saite 6 nicht**."},{"sub":"Video Teil 2, ab ca. 4:30 · nur Anschläge","t":"h","text":"F · Refrain"},{"items":[{"fingers":"","frets":"x54000","name":"Akkord 1"},{"fingers":"","frets":"x42000","name":"Akkord 2"},{"fingers":"","frets":"x20000","name":"Akkord 3"},{"fingers":"","frets":"707070","name":"Variante"}],"t":"chords"},{"t":"p","text":"**Folge:** Akkord 1 → 2 → 1 → 3 → 1, dann zurück in die Strophe. „Variante“ = Griff kurz vor dem langsamen Teil (Bund 7 auf Saite 6, 4 und 2)."},{"sub":"Video Teil 2, ab ca. 6:00","t":"h","text":"G · Steigerung und Schluss"},{"t":"p","text":"Zwei-Finger-Form: **Saite 5 und Saite 2 im selben Bund**. Folge: Bund **4 → 5 → 7 → 2 → leer**, mit Abschlägen strummen. Zum Schluss langsam, dann das Intro (Teil A) gestrummt."},{"t":"h","text":"Ablauf"},{"rows":[["Intro","A, A, B, C (mehrmals), ausklingen"],["Strophe","D (1 + 2), dann D + E"],["Refrain","F"],["Strophe / Refrain","wiederholen"],["Steigerung, Schluss","G, dann Intro gestrummt"]],"t":"table"}],"capo":"5","createdAt":"2026-12-10T12:30:00Z","images":[],"key":"","kind":"tab","note":"Tab nach der Video-Lektion von Goliath Guitar Tutorials (Teil 1 + 2), aus den Erklärungen im Video gebaut.","tempo":"","title":"Old Pine","tuning":"C G C G G C","tuningName":"Old Pine","tuningNotes":["C2","G2","C3","G3","G3","C4"]}
+ {
+  "id": "march-15-the-meek",
+  "artist": "The Meek",
+  "blocks": [
+   {
+    "sub": "8 Takte, wiederholt",
+    "t": "h",
+    "text": "Akkordfolge"
+   },
+   {
+    "t": "mono",
+    "text": "| A    | A    | A    | A    |\n| B    | B    | C#m  | B    |"
+   },
+   {
+    "t": "p",
+    "text": "Indie-Folge IV – V – vi – V in E-Dur. Jeder Kasten = ein Takt (4 Schläge, ca. 2 Sekunden)."
+   },
+   {
+    "sub": "Original-Lage, wie es klingt",
+    "t": "h",
+    "text": "Griffe"
+   },
+   {
+    "items": [
+     {
+      "fingers": "--123-",
+      "frets": "x02220",
+      "name": "A"
+     },
+     {
+      "barre": {
+       "fret": 2,
+       "from": 5,
+       "to": 1
+      },
+      "fingers": "-12341",
+      "frets": "x24442",
+      "name": "B"
+     },
+     {
+      "barre": {
+       "fret": 4,
+       "from": 5,
+       "to": 1
+      },
+      "fingers": "-13421",
+      "frets": "x46654",
+      "name": "C#m"
+     }
+    ],
+    "t": "chords"
+   },
+   {
+    "t": "p",
+    "text": "B und C#m sind Barré-Griffe (Zeigefinger über 5 Saiten, 2. bzw. 4. Bund). Die tiefe E-Saite nicht anschlagen."
+   },
+   {
+    "sub": "Capo 2. Bund",
+    "t": "h",
+    "text": "Leichte Variante"
+   },
+   {
+    "items": [
+     {
+      "fingers": "21---3",
+      "frets": "320003",
+      "name": "G",
+      "sub": "klingt A"
+     },
+     {
+      "fingers": "--123-",
+      "frets": "x02220",
+      "name": "A",
+      "sub": "klingt B"
+     },
+     {
+      "fingers": "-1-2-3",
+      "frets": "x20202",
+      "name": "Bm7",
+      "sub": "klingt C#m7"
+     }
+    ],
+    "t": "chords"
+   },
+   {
+    "t": "p",
+    "text": "Mit Capo im 2. Bund klingt **G → A** wie A → B. Bm7 klingt als C#m7 statt C#m, etwas weicher, passt aber. Folge: | G | G | G | G | A | A | Bm7 | A |"
+   },
+   {
+    "sub": "Vorschlag",
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "items": [
+     "**Tempo:** ca. 120 BPM, eher ruhig",
+     "**Grundmuster pro Takt:** ↓  ↓↑  ↑↓↑ (1, 2 +, [3] +, 4 +)",
+     "**Ruhiger:** nur Achtel ↓↑↓↑↓↑↓↑, leicht gedämpft",
+     "**Beim C#m:** etwas kräftiger anschlagen"
+    ],
+    "t": "list"
+   }
+  ],
+  "capo": "",
+  "createdAt": "2026-12-10T12:30:00Z",
+  "images": [],
+  "key": "E-Dur",
+  "kind": "tab",
+  "note": "Geschätzt aus der 30-Sekunden-Hörprobe. Andere Songteile können abweichen.",
+  "tempo": "~120",
+  "title": "March 15, 2005",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ]
+ },
+ {
+  "id": "misunderstood-gone-like-summer",
+  "artist": "gone like summer",
+  "blocks": [
+   {
+    "sub": "relativ zum Capo",
+    "t": "h",
+    "text": "Griffe"
+   },
+   {
+    "items": [
+     {
+      "fingers": "-12-3-",
+      "frets": "022030",
+      "name": "Em7",
+      "sub": "klingt F#m7"
+     },
+     {
+      "fingers": "1-234-",
+      "frets": "2x2220",
+      "name": "F#m7",
+      "sub": "klingt G#m7"
+     },
+     {
+      "fingers": "21---3",
+      "frets": "320003",
+      "name": "G",
+      "sub": "klingt A"
+     },
+     {
+      "fingers": "-1-2-3",
+      "frets": "x20202",
+      "name": "Bm7",
+      "sub": "klingt C#m7"
+     },
+     {
+      "fingers": "--12--",
+      "frets": "x02200",
+      "name": "Asus2",
+      "sub": "klingt Bsus2"
+     }
+    ],
+    "t": "chords"
+   },
+   {
+    "t": "p",
+    "text": "Bünde gelten **relativ zum Capo** (0 = Capo-Bund). Alle Griffe gehen ohne Barré."
+   },
+   {
+    "sub": "8 Takte, wiederholt sich",
+    "t": "h",
+    "text": "Akkordfolge"
+   },
+   {
+    "t": "mono",
+    "text": "Takt  1      2           3      4\n     | Em7  | Em7       | Em7  | Em7   F#m7 |\nTakt  5      6           7      8\n     | G    | Bm7  Asus2| F#m7 | F#m7       |"
+   },
+   {
+    "t": "p",
+    "text": "Original-Klang: **F#m7 · F#m7 · F#m7 · F#m7 G#m7 · A · C#m7 Bsus2 · G#m7 · G#m7**. Takt 6 ist ein kurzer Durchgang – am Anfang einfach Bm7 durchspielen."
+   },
+   {
+    "sub": "Takt 1–3, optional",
+    "t": "h",
+    "text": "Bass-Lauf"
+   },
+   {
+    "t": "mono",
+    "text": "e |-----------------------|-----------------------|-----------------------|\nB |-----------------------|-----------------------|-----------------------|\nG |-----------------------|-----------------------|-----------------------|\nD |-----------------------|-----------------------|-----------------------|\nA |-----------------------|2-----0-----------0----|-----------------------|\nE |0----------------------|------------3----------|------3-----------0----|\n   1     2     3     4     1     2     3     4     1     2     3     4"
+   },
+   {
+    "t": "p",
+    "text": "Im Original läuft unter dem ersten Akkord ein Bass **F# → C# → B → A → B → A → F#** runter. Basston zupfen, den Rest vom Em7 locker dazu anschlagen."
+   },
+   {
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "items": [
+     "**Tempo:** ca. 117 BPM, gerader 4/4",
+     "**Vorschlag:** ↓ ↓↑ ↑↓↑ pro Takt",
+     "**Zwei Akkorde im Takt:** je halber Takt ↓ ↓↑",
+     "Ruhig und weich, eher mit Fingerkuppe oder dünnem Plektrum",
+     "Zum Üben erst nur Ganze ↓ pro Takt"
+    ],
+    "t": "list"
+   },
+   {
+    "t": "h",
+    "text": "Gut zu wissen"
+   },
+   {
+    "items": [
+     "Song: 2:50, Single vom 7.8.2026",
+     "Der Loop dauert ca. 16 Sekunden",
+     "Em7 → F#m7: beide haben die 2. Bünde, nur umsetzen",
+     "Schwierigster Wechsel: G → Bm7 → Asus2, langsam üben"
+    ],
+    "t": "list"
+   }
+  ],
+  "capo": "2",
+  "createdAt": "2026-12-10T12:30:00Z",
+  "images": [],
+  "key": "F#-dorisch",
+  "kind": "tab",
+  "note": "Aus der 30-Sekunden-Hörprobe rausgehört. Refrain und Bridge können abweichen.",
+  "tempo": "~117",
+  "title": "Misunderstood (Olympia)",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ]
+ },
+ {
+  "id": "old-pine-ben-howard",
+  "artist": "Ben Howard",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Alle Bünde gelten **ab dem Capo** (0 = Capo-Bund). Saite 1 = hohe C-Saite, 6 = tiefe C-Saite. Umstimmen von Standard: E→C, A→G, D→C, G bleibt, B→G, E→C. Technik: Fingerpicking."
+   },
+   {
+    "sub": "Video Teil 1, ab ca. 2:00",
+    "t": "h",
+    "text": "A · Intro, absteigende Griffe"
+   },
+   {
+    "t": "p",
+    "text": "Ringfinger auf **Saite 2**, Zeigefinger auf **Saite 1**. Zu jedem Griff Saiten **4 – 3 – 2 – 1** nacheinander zupfen, dann die Form abwärts rutschen."
+   },
+   {
+    "t": "mono",
+    "text": "       Griff 1    Griff 2    Griff 3    Griff 4\nC (1) |------7----------5----------4----------2---|\nG (2) |----9----------7----------5----------4-----|\nG (3) |--0----------0----------0----------0-------|\nC (4) |0----------0----------0----------0---------|\nG (5) |-------------------------------------------|\nC (6) |-------------------------------------------|"
+   },
+   {
+    "t": "p",
+    "text": "**Beim 2. Durchgang** ist der allerletzte Ton die **leere Saite 1** statt Bund 2."
+   },
+   {
+    "sub": "Video Teil 1, ab ca. 3:22",
+    "t": "h",
+    "text": "B · Intro"
+   },
+   {
+    "t": "p",
+    "text": "Ringfinger **bleibt** auf Saite 2, Bund 4. Zeigefinger auf **Saite 5, Bund 2**. Zupffolge: **5 – 3 – 2 – 5 – 1 – 3 – 2 – 3**, zweimal."
+   },
+   {
+    "t": "mono",
+    "text": "C (1) |--------0---------|--------0---------|\nG (2) |----4-------4-----|----4-------4-----|\nG (3) |--0-------0---0---|--0-------0---0---|\nC (4) |------------------|------------------|\nG (5) |2-----2-----------|2-----2-----------|\nC (6) |------------------|------------------|"
+   },
+   {
+    "sub": "Video Teil 1, ab ca. 4:15",
+    "t": "h",
+    "text": "C · Intro"
+   },
+   {
+    "t": "p",
+    "text": "Zeigefinger von Saite 5 auf **Saite 4, Bund 2** (Saite 5 jetzt leer). Zupffolge: **5 – 4 – 3 – 5 – 1 – 4 – 3 – 4**, zweimal."
+   },
+   {
+    "t": "mono",
+    "text": "C (1) |--------0---------|--------0---------|\nG (2) |------------------|------------------|\nG (3) |----0-------0-----|----0-------0-----|\nC (4) |--2-------2---2---|--2-------2---2---|\nG (5) |0-----0-----------|0-----0-----------|\nC (6) |------------------|------------------|"
+   },
+   {
+    "t": "p",
+    "text": "**Ablauf des Intros:** A → A (Ende leer) → B → C, ein paar Mal wiederholt. Beim letzten Mal auf der letzten Form ausklingen lassen."
+   },
+   {
+    "sub": "Video Teil 2, ab ca. 0:13",
+    "t": "h",
+    "text": "D · Strophe, Slap + Pull-offs"
+   },
+   {
+    "t": "p",
+    "text": "**X** = mit dem Daumenknöchel auf die hohen Saiten schlagen. Danach leere Saite 6, Pull-off auf Saite 4, dann die leeren Saiten."
+   },
+   {
+    "t": "mono",
+    "text": "      Durchgang 1                Durchgang 2\nC (1) |X------------------------|X----------------------|\nG (2) |X------------------------|X----------------------|\nG (3) |X-----------0-------0----|X----------------------|\nC (4) |X---4p2p0--0-------0-----|X---4p2p0--2p0--2p0----|\nG (5) |-------------------------|-----------------------|\nC (6) |--0-------------0--------|--0--------------------|"
+   },
+   {
+    "t": "p",
+    "text": "Durchgang 1 endet mit den leeren Saiten 6 – 4 – 3. Durchgang 2 endet mit zweimal 2p0 auf Saite 4."
+   },
+   {
+    "sub": "Video Teil 2, ab ca. 2:39",
+    "t": "h",
+    "text": "E · Strophe, Muster + Anschlag"
+   },
+   {
+    "t": "p",
+    "text": "Nach dem Slap-Riff zwei kurze Muster, jeweils mit **Anschlag** am Ende. Zupffolge: **5 – 4 – 3 – 5 – 1 – 4**, dann Strum."
+   },
+   {
+    "t": "mono",
+    "text": "       Form 1: S.5 Bund 2      Form 2: S.5 Bund 4 + S.4 Bund 2\nC (1) |--------0-----↓---|      |--------0-----↓---|\nG (2) |--------------↓---|      |--------------↓---|\nG (3) |----0---------↓---|      |----0---------↓---|\nC (4) |--0-------0---↓---|      |--2-------2---↓---|\nG (5) |2-----2-------(↓)-|      |4-----4-------(↓)-|\nC (6) |------------------|      |------------------|"
+   },
+   {
+    "t": "p",
+    "text": "**Strum (↓):** mit der ganzen Hand über die oberen vier Saiten. Saite 5 darf mitklingen, **Saite 6 nicht**."
+   },
+   {
+    "sub": "Video Teil 2, ab ca. 4:30 · nur Anschläge",
+    "t": "h",
+    "text": "F · Refrain"
+   },
+   {
+    "items": [
+     {
+      "fingers": "",
+      "frets": "x54000",
+      "name": "Akkord 1"
+     },
+     {
+      "fingers": "",
+      "frets": "x42000",
+      "name": "Akkord 2"
+     },
+     {
+      "fingers": "",
+      "frets": "x20000",
+      "name": "Akkord 3"
+     },
+     {
+      "fingers": "",
+      "frets": "707070",
+      "name": "Variante"
+     }
+    ],
+    "t": "chords"
+   },
+   {
+    "t": "p",
+    "text": "**Folge:** Akkord 1 → 2 → 1 → 3 → 1, dann zurück in die Strophe. „Variante“ = Griff kurz vor dem langsamen Teil (Bund 7 auf Saite 6, 4 und 2)."
+   },
+   {
+    "sub": "Video Teil 2, ab ca. 6:00",
+    "t": "h",
+    "text": "G · Steigerung und Schluss"
+   },
+   {
+    "t": "p",
+    "text": "Zwei-Finger-Form: **Saite 5 und Saite 2 im selben Bund**. Folge: Bund **4 → 5 → 7 → 2 → leer**, mit Abschlägen strummen. Zum Schluss langsam, dann das Intro (Teil A) gestrummt."
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "rows": [
+     [
+      "Intro",
+      "A, A, B, C (mehrmals), ausklingen"
+     ],
+     [
+      "Strophe",
+      "D (1 + 2), dann D + E"
+     ],
+     [
+      "Refrain",
+      "F"
+     ],
+     [
+      "Strophe / Refrain",
+      "wiederholen"
+     ],
+     [
+      "Steigerung, Schluss",
+      "G, dann Intro gestrummt"
+     ]
+    ],
+    "t": "table"
+   }
+  ],
+  "capo": "5",
+  "createdAt": "2026-12-10T12:30:00Z",
+  "images": [],
+  "key": "",
+  "kind": "tab",
+  "note": "Tab nach der Video-Lektion von Goliath Guitar Tutorials (Teil 1 + 2), aus den Erklärungen im Video gebaut.",
+  "tempo": "",
+  "title": "Old Pine",
+  "tuning": "C G C G G C",
+  "tuningName": "Old Pine",
+  "tuningNotes": [
+   "C2",
+   "G2",
+   "C3",
+   "G3",
+   "G3",
+   "C4"
+  ]
+ },
+ {
+  "id": "fever-dream-movements",
+  "title": "Fever Dream",
+  "artist": "Movements",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe",
+    "sub": "nur 3 Akkorde"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     },
+     {
+      "name": "Em9",
+      "frets": "020002",
+      "fingers": "-1---2"
+     },
+     {
+      "name": "Bm",
+      "frets": "x24432",
+      "fingers": "-13421",
+      "barre": {
+       "fret": 2,
+       "from": 5,
+       "to": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "**Em9** klingt weich und offen: nur 2 Finger, alles andere leer. Bm ist ein Barré im 2. Bund; als Einstieg geht auch **Bm7 (x20202)**."
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "| G | Em9 | ×4"
+     ],
+     [
+      "Strophe",
+      "| G | Em9 | immer im Wechsel"
+     ],
+     [
+      "Zwischenspiel",
+      "| G | Em9 | ×2"
+     ],
+     [
+      "Refrain",
+      "| Bm Em9 | G | Bm Em9 | G | Bm Em9 | G Bm | Em9 G | G |"
+     ],
+     [
+      "Outro",
+      "| G | Em9 | ×2"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Ruhig, eher gezupft oder ↓ ↓↑ ↑↓↑ pro Takt",
+     "Im Refrain kräftiger anschlagen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Movements+Fever+Dream+guitar+tutorial"
+   }
+  ],
+  "note": "Akkorde nach guitartabsexplorer.com (Movements – Fever Dream). Original ist vermutlich tiefer gestimmt; diese Griffe in Standard passen zum Mitsingen, klingen aber evtl. etwas höher als die Aufnahme.",
+  "createdAt": "2026-12-14T21:00:00Z"
+ },
+ {
+  "id": "couch-dexter-and-the-moonrocks",
+  "title": "Couch",
+  "artist": "Dexter and The Moonrocks",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe",
+    "sub": "Anfänger: nur 2 Akkorde"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     },
+     {
+      "name": "D",
+      "frets": "xx0232",
+      "fingers": "---132"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Akkordfolge"
+   },
+   {
+    "t": "mono",
+    "text": "| G    | D    | G    | D    |\n| G    | D    | G    |\n| D  G | D  G | D  G |"
+   },
+   {
+    "t": "p",
+    "text": "Ganzer Song wechselt nur zwischen **G und D**. Am Ende jeder Strophe zwei Akkorde pro Takt."
+   },
+   {
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Lockerer Country-/Indie-Rhythmus: ↓ ↓↑ ↑↓↑",
+     "G → D üben: Ringfinger bleibt auf der B-Saite im 3. Bund liegen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Dexter+and+The+Moonrocks+Couch+guitar+tutorial"
+   }
+  ],
+  "note": "Akkorde nach Ultimate Guitar (Couch Chords, Schwierigkeit Anfänger, Standard, kein Capo).",
+  "createdAt": "2026-12-14T21:00:00Z"
+ },
+ {
+  "id": "cycling-trivialities-jose-gonzalez",
+  "title": "Cycling Trivialities",
+  "artist": "José González",
+  "tuning": "C G C G A D",
+  "tuningName": "Cycling Trivialities",
+  "tuningNotes": [
+   "C2",
+   "G2",
+   "C3",
+   "G3",
+   "A3",
+   "D4"
+  ],
+  "capo": "4",
+  "key": "",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "p",
+    "text": "**Achtung, Fortgeschritten:** offene Stimmung, Capo 4, durchgehend in Triolen gezupft. Kein Akkord-Song, sondern ein Fingerpicking-Stück."
+   },
+   {
+    "t": "h",
+    "text": "Umstimmen",
+    "sub": "von Standard aus"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Saite 6",
+      "E → C (2 Ganztöne runter)"
+     ],
+     [
+      "Saite 5",
+      "A → G (1 Ganzton runter)"
+     ],
+     [
+      "Saite 4",
+      "D → C (1 Ganzton runter)"
+     ],
+     [
+      "Saite 3",
+      "G bleibt"
+     ],
+     [
+      "Saite 2",
+      "B → A (1 Ganzton runter)"
+     ],
+     [
+      "Saite 1",
+      "E → D (1 Ganzton runter)"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Aufbau des Tabs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "**Teil 1:** wiederholtes Muster aus leeren Saiten und Bund 2–3, leichte Geisternoten auf der hohen Saite",
+     "**Teil 2 (Strophe):** Formen in Bund 5, 6 und 7",
+     "**Teil 3:** um Bund 0–2, dann hoch bis Bund 9",
+     "**Bridge:** leere Saiten + Bund 2, danach Bund 4 und 6",
+     "**Mittelteil:** Bund 9 und 11",
+     "**Outro:** von Bund 11 runter bis 4, ausklingen mit Bund 0, 2, 4"
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Den kompletten Notentab gibt es auf guitartabs.cc (José González – Cycling Trivialities, Version 2). Weil das Stück so lang ist, lohnt sich hier ein Video zum Mitspielen."
+   },
+   {
+    "t": "h",
+    "text": "Spieltechnik"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Daumen spielt die tiefen Saiten, Zeige-/Mittelfinger die hohen",
+     "Immer in Dreiergruppen (Triolen) zählen: 1-2-3, 1-2-3",
+     "h = Hammer-on, p = Pull-off, / = Slide"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Jose+Gonzalez+Cycling+Trivialities+guitar+lesson+tuning"
+   }
+  ],
+  "note": "Stimmung und Aufbau nach guitartabs.cc (Version 2). Noch kein vollständiger Tab im Blatt; sag Bescheid, wenn ich ihn aus einem Video komplett ausschreiben soll.",
+  "createdAt": "2026-12-14T21:00:00Z",
+  "status": "Überblick"
+ },
+ {
+  "id": "submerge-movements",
+  "title": "Submerge",
+  "artist": "Movements",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "1",
+  "key": "C (klingt Db)",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe",
+    "sub": "relativ zum Capo"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "Am",
+      "frets": "x02210",
+      "fingers": "--231-"
+     },
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     },
+     {
+      "name": "C",
+      "frets": "x32010",
+      "fingers": "-32-1-"
+     },
+     {
+      "name": "C7",
+      "frets": "x32310",
+      "fingers": "-3241-"
+     },
+     {
+      "name": "F",
+      "frets": "xx3211",
+      "fingers": "--3211",
+      "sub": "kleine Form"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "**F** in der kleinen Form (nur 4 Saiten) ist viel leichter als der Barré-Griff."
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "| Am G | C C7 |"
+     ],
+     [
+      "Strophe",
+      "| Am G | C C7 | Am G | C | ×2"
+     ],
+     [
+      "Pre-Chorus",
+      "| F Am | G | ×2"
+     ],
+     [
+      "Refrain",
+      "| F C | G | F C | G | Am G | C C7 |"
+     ],
+     [
+      "Outro",
+      "| Am G | C C7 | ×3"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Variante aus der Vorlage: im Refrain **Dm statt F**, im Outro **Am G Em F**."
+   },
+   {
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Ruhig gezupft oder ↓ ↓↑ ↑↓↑",
+     "Zwei Akkorde pro Takt: je zwei Schläge"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Movements+Submerge+acoustic+guitar+tutorial"
+   }
+  ],
+  "note": "Akkorde nach guitartabsexplorer.com (Movements – Submerge), Capo 1, Tonart C (klingt Db).",
+  "createdAt": "2026-12-14T21:00:00Z"
+ },
+ {
+  "id": "i-caught-myself-paramore",
+  "title": "I Caught Myself",
+  "artist": "Paramore",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "A",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "A",
+      "frets": "x02220",
+      "fingers": "--123-"
+     },
+     {
+      "name": "C#m",
+      "frets": "x46654",
+      "fingers": "-13421",
+      "barre": {
+       "fret": 4,
+       "from": 5,
+       "to": 1
+      }
+     },
+     {
+      "name": "E",
+      "frets": "022100",
+      "fingers": "-231--"
+     },
+     {
+      "name": "F#m",
+      "frets": "244222",
+      "fingers": "134111",
+      "barre": {
+       "fret": 2,
+       "from": 6,
+       "to": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "C#m und F#m sind Barré-Griffe. Leichter: **C#m7 (x46454)** oder einfach nur die oberen 4 Saiten greifen."
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "| A | C#m | E |"
+     ],
+     [
+      "Strophe",
+      "| A | C#m | E | A | ×2, dann | E A | A C#m | E A | F#m | E | A |"
+     ],
+     [
+      "Bridge",
+      "| A C#m | E | A | F#m | C#m | A |"
+     ],
+     [
+      "Schluss",
+      "| E | F#m | C#m | A | ×3, Ende auf | E | A |"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Riff",
+    "sub": "E-Gitarre, Intro"
+   },
+   {
+    "t": "mono",
+    "text": "e |-4-4-7-7-|-4-4-7-7-|\nB |-5-5-5-5-|-5-5-5-5-|\nG |-6-6-6-6-|-6-6-6-6-|"
+   },
+   {
+    "t": "p",
+    "text": "Das ist die Melodie der Lead-Gitarre aus dem Intro, gespielt auf den drei hohen Saiten."
+   },
+   {
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Rockig mit Achteln ↓↑↓↑↓↑↓↑",
+     "Akustisch: ↓ ↓↑ ↑↓↑"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Paramore+I+Caught+Myself+guitar+lesson"
+   }
+  ],
+  "note": "Akkorde nach e-chords.com (Tonart A), Intro-Riff nach Ultimate Guitar. Paramore spielt oft einen Halbton tiefer gestimmt; zum Mitspielen mit der Aufnahme die Gitarre dann einen Halbton runterstimmen.",
+  "createdAt": "2026-12-14T21:00:00Z"
+ },
+ {
+  "id": "alls-well-that-ends-rainbow-kitten-surprise",
+  "title": "All's Well That Ends",
+  "artist": "Rainbow Kitten Surprise",
+  "tuning": "D A D G B E",
+  "tuningName": "Drop D",
+  "tuningNotes": [
+   "D2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "Eb",
+  "tempo": "~75",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Leichte Akkord-Version",
+    "sub": "Capo 1"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "D",
+      "frets": "xx0232",
+      "fingers": "---132"
+     },
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     },
+     {
+      "name": "F",
+      "frets": "xx3211",
+      "fingers": "--3211",
+      "sub": "kleine Form"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Mit Capo 1 klingen **D – G – F** wie das Original Eb – Ab – Gb. F in der kleinen Form greifen."
+   },
+   {
+    "t": "mono",
+    "text": "| D    | G    | F    | D    | G    |"
+   },
+   {
+    "t": "p",
+    "text": "Intro und Outro folgen dieser Reihe. Im Song kommen noch Moll-Farben dazu (Ebm, Bbm, Abm im Original)."
+   },
+   {
+    "t": "h",
+    "text": "Riff",
+    "sub": "Drop D, ohne Capo"
+   },
+   {
+    "t": "mono",
+    "text": "G |--------------8-8h11p8----8----------8------|\nD |----9----9------------------11----11~~~11p9-|\nA |-11---11---11----------11------11-----------|\nD |--------------------------------------------|"
+   },
+   {
+    "t": "mono",
+    "text": "D |--------------9-----|\nA |---11---11------11--|\nD |-9----9---(99)------|   ×2"
+   },
+   {
+    "t": "p",
+    "text": "Teil 1 läuft fast den ganzen Song durch, Teil 2 zweimal. h = Hammer-on, p = Pull-off."
+   },
+   {
+    "t": "h",
+    "text": "Tempo"
+   },
+   {
+    "t": "list",
+    "items": [
+     "ca. 75 BPM, ruhig",
+     "Riff gezupft, nicht geschlagen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Rainbow+Kitten+Surprise+All%27s+Well+That+Ends+guitar+tutorial"
+   }
+  ],
+  "note": "Riff nach guitartabsexplorer.com (Drop D), Tonart Eb und Tempo nach ChordU. Die Capo-Version ist meine Vereinfachung.",
+  "createdAt": "2026-12-14T21:00:00Z"
+ },
+ {
+  "id": "navy-blue-the-story-so-far",
+  "title": "Navy Blue",
+  "artist": "The Story So Far",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe",
+    "sub": "Standard-Stimmung"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "C",
+      "frets": "x32010",
+      "fingers": "-32-1-"
+     },
+     {
+      "name": "Am",
+      "frets": "x02210",
+      "fingers": "--231-"
+     },
+     {
+      "name": "F",
+      "frets": "xx3211",
+      "fingers": "--3211",
+      "sub": "kleine Form"
+     },
+     {
+      "name": "Dm",
+      "frets": "xx0231",
+      "fingers": "---231"
+     },
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     }
+    ]
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "D",
+      "frets": "xx0232",
+      "fingers": "---132"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Die Akustik-Version wird **gezupft**. Ein Ton pro Schlag: Basston mit dem Daumen, dann die hohen Saiten."
+   },
+   {
+    "t": "h",
+    "text": "Ablauf",
+    "sub": "Teil 1"
+   },
+   {
+    "t": "mono",
+    "text": "| C  | Am | C  | F  | C  | F  | C  | Am |\n| C  | F  | C  | Am | C  |\n| D  | Dm | C  | Am | C  |\n| Dm | Am | C  | Dm | F  | Am | Dm | Am | C |"
+   },
+   {
+    "t": "h",
+    "text": "Ablauf",
+    "sub": "Teil 2"
+   },
+   {
+    "t": "mono",
+    "text": "| Am | C  | Dm | F  | C  | Am | C  | F  |\n| C  | Am | C  | F  | C  | Am | C  |\n| D  | Dm | F  | C  | Dm | C  |\n| Dm | F  | C  | Dm | Am | C  | C ... |"
+   },
+   {
+    "t": "h",
+    "text": "Original-Stimmung"
+   },
+   {
+    "t": "p",
+    "text": "Der Original-Tab nutzt die offene Stimmung **F A C G C E** (tief → hoch) und kreist um Bund 0, 3 und 5. Wer es wie die Aufnahme will: Saite 6 einen Halbton hoch, Saite 4 einen Ganzton runter, Saite 2 einen Halbton hoch."
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=The+Story+So+Far+Navy+Blue+acoustic+guitar+tutorial"
+   }
+  ],
+  "note": "Akkorde und Stimmung nach guitartabsexplorer.com (Navy Blue Chords + Tab). Die Akkord-Version ist zum Einstieg, der Original-Tab ist gezupft in offener Stimmung.",
+  "createdAt": "2026-12-14T21:00:00Z"
+ },
+ {
+  "id": "losing-fight-movements",
+  "title": "Losing Fight",
+  "artist": "Movements",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "D / Bm",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "Bm",
+      "frets": "x24432",
+      "fingers": "-13421",
+      "barre": {
+       "fret": 2,
+       "from": 5,
+       "to": 1
+      }
+     },
+     {
+      "name": "D",
+      "frets": "xx0232",
+      "fingers": "---132"
+     },
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     },
+     {
+      "name": "A",
+      "frets": "x02220",
+      "fingers": "--123-"
+     },
+     {
+      "name": "F#m",
+      "frets": "244222",
+      "fingers": "134111",
+      "barre": {
+       "fret": 2,
+       "from": 6,
+       "to": 1
+      }
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Bm und F#m sind Barrés. Einstieg: **Bm7 (x20202)** statt Bm."
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "| Bm | D | G | ×2"
+     ],
+     [
+      "Strophe 1 + 2",
+      "| Bm | D | G | … Ende: | A | D | G | ×2"
+     ],
+     [
+      "Zwischenspiel",
+      "| Bm | D | G | ×2"
+     ],
+     [
+      "Strophe 3",
+      "| Bm | D | G |"
+     ],
+     [
+      "Zwischenspiel",
+      "| Bm | F#m | G | ×2"
+     ],
+     [
+      "Strophe 4 + Outro",
+      "| Bm | F#m | G | … Ende: | Bm | G |"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Treibend: ↓ ↓↑ ↑↓↑ oder Achtel",
+     "Ab der 3. Strophe wird es lauter, kräftiger anschlagen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Movements+Losing+Fight+guitar+tutorial"
+   }
+  ],
+  "note": "Akkorde nach guitartabsexplorer.com (Movements – Losing Fight). Die zweite Gitarre spielt im Intro ein Einzelton-Riff, das ist hier noch nicht ausgeschrieben.",
+  "createdAt": "2026-12-14T21:00:00Z"
+ },
+ {
+  "id": "clairvoyant-the-story-so-far",
+  "title": "Clairvoyant",
+  "artist": "The Story So Far",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "1",
+  "key": "",
+  "tempo": "",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe",
+    "sub": "Capo 1"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "C",
+      "frets": "x32010",
+      "fingers": "-32-1-"
+     },
+     {
+      "name": "Csus2",
+      "frets": "x30010",
+      "fingers": "-3--1-"
+     },
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     },
+     {
+      "name": "Em",
+      "frets": "022000",
+      "fingers": "-23---"
+     },
+     {
+      "name": "D",
+      "frets": "xx0232",
+      "fingers": "---132"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Diese Griffe nennt Yousician für den Song (Standard, Capo 1). Die genaue Reihenfolge pro Teil steht dort nicht. Wechsel **C ↔ Csus2**: nur den Mittelfinger von der D-Saite nehmen."
+   },
+   {
+    "t": "h",
+    "text": "Aufbau"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Intro",
+     "Strophe 1 (wie Intro-Riff)",
+     "Refrain",
+     "Strophe 2",
+     "Refrain",
+     "Outro mit Flageoletts, langsam auslaufen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Original-Tab"
+   },
+   {
+    "t": "p",
+    "text": "Der Riff-Tab auf e-chords.com ist in einer tieferen Stimmung (C# G# D# G# C D#) geschrieben. Den schreibe ich dir gern aus einem Video sauber aus."
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=The+Story+So+Far+Clairvoyant+guitar+tutorial"
+   }
+  ],
+  "note": "Griffe nach Yousician, Aufbau nach e-chords.com. Reihenfolge der Akkorde noch offen: hier hilft ein Video oder die Hörprobe.",
+  "createdAt": "2026-12-14T21:00:00Z",
+  "status": "teilweise"
+ }
 ]
