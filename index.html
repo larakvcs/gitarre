@@ -146,6 +146,7 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .doc td{border-bottom:1px solid var(--tinte);padding:10px 8px 10px 0;vertical-align:top}
 .doc td:first-child{font-weight:700;width:42%}
 .doc strong{font-weight:700}
+.doc a{color:var(--tinte);font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .chords{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:18px 10px;margin-top:18px}
 .chord{text-align:center}
 .chord b{display:block;font-family:var(--plakat);font-weight:400;font-size:26px;line-height:1}
@@ -194,6 +195,16 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .saving:empty{display:none}
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--tinte);color:var(--papier);padding:12px 18px;font-weight:700;z-index:30}
 .toast[hidden]{display:none}
+
+/* Filterleiste: volle Breite, gleich breite Stimmungen, Sortieren als ein schwarzes Feld */
+.filterrow{align-items:flex-start}
+.filterrow .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px}
+.filterrow .chips .chip{width:100%;min-width:0}
+.filterrow .chips .chip,.filterrow .chips .chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.filterrow .chips .chip{display:grid}
+.sort{align-self:flex-start}
+.sortbtn{height:57px;min-height:57px;width:57px;flex:none;display:grid;background:var(--tinte);color:var(--papier);border-color:var(--tinte)}
+.sortbtn[aria-expanded=true]{background:var(--akzent);color:var(--tinte);border-color:var(--tinte)}
 
 html{-webkit-tap-highlight-color:transparent}
 html,body{overscroll-behavior:none;touch-action:pan-x pan-y}
@@ -484,7 +495,8 @@ const h = fromHash(); if (h) useTuning(h.notes, h.name);
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tidy = s => String(s ?? '').replace(/([A-G])#/g, '$1♯').replace(/\s+·\s+/g, ' ');
-const rich = s => esc(tidy(s)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const link = u => { const yt = /youtube\.com\/results/.test(u); return `<a href="${u}" target="_blank" rel="noopener">${yt ? 'Auf YouTube suchen' : u.replace(/^https:\/\/(www\.)?/,'').split('/')[0]}</a>`; };
+const rich = s => esc(tidy(s)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/https:\/\/[^\s<"]+/g, link);
 const KNOWN = [
   {name:'Standard', tuning:'E A D G B E', notes:['E2','A2','D3','G3','B3','E4']},
   {name:'Drop D', tuning:'D A D G B E', notes:['D2','A2','D3','G3','B3','E4']},
@@ -569,7 +581,7 @@ function renderList(){
   if (!loaded) { $('list').innerHTML=''; return; }
   $('list').innerHTML = list.length ? list.map(t => `<button class="row" data-id="${esc(t.id)}">
       <b>${esc(t.title)}</b><span class="a">${esc(t.artist)}</span>
-      <span class="t">${seenIds.has(t.id) ? '' : '<i class="neu">Neu</i>'}${t.status ? `<i>${esc(t.status)}</i>` : ''}<i>${esc(tuningLabel(t))}</i></span></button>`).join('')
+      <span class="t">${seenIds.has(t.id) ? '' : '<i class="neu">Neu</i>'}${t.status && !/^fertig$/i.test(t.status) ? `<i>${esc(t.status)}</i>` : ''}<i>${esc(tuningLabel(t))}</i></span></button>`).join('')
     : `<p class="empty">${tabs.length ? 'Nichts gefunden' : ''}</p>`;
 }
 $('list').addEventListener('click', e => { const r=e.target.closest('.row'); if (r) openTab(r.dataset.id); });

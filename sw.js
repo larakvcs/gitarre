@@ -1,7 +1,7 @@
 /* Gitarre – Offline-Speicher.
    Immer zuerst das Netz fragen (damit neue Tabs und Updates sofort da sind),
    ohne Netz die zuletzt geladene Version aus dem Speicher nehmen. */
-const CACHE = 'gitarre-v1';
+const CACHE = 'gitarre-v3';
 const SHELL = ['./', './index.html', './tabs.json', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
