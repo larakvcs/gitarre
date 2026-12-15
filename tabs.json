@@ -1388,5 +1388,127 @@
   "note": "Griffe nach Yousician, Aufbau nach e-chords.com. Reihenfolge der Akkorde noch offen: hier hilft ein Video oder die Hörprobe.",
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "teilweise"
+ },
+ {
+  "id": "violent-pictures-dream-on-dreamer",
+  "title": "Violent Pictures",
+  "artist": "Dream On, Dreamer",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "e-Moll (Griffbild)",
+  "tempo": "ca. 107 BPM",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe",
+    "sub": "4 offene Akkorde, kein Barré"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "C",
+      "frets": "x32010",
+      "fingers": "-32-1-"
+     },
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3"
+     },
+     {
+      "name": "Am",
+      "frets": "x02210",
+      "fingers": "--231-"
+     },
+     {
+      "name": "Em",
+      "frets": "022000",
+      "fingers": "-23---"
+     },
+     {
+      "name": "D",
+      "frets": "xx0232",
+      "fingers": "---132"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Alles offene Griffe, also gut machbar. Tipp für die schnellen Wechsel in der Strophe: Bei **C → G → Am** bleibt der Ringfinger fast an derselben Stelle, und **Am → Em** ist nur ein kleines Umsetzen."
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "| C | G | Am | Em |"
+     ],
+     [
+      "Strophe 1+2",
+      "| C | G | Am | Em | ×4 (jede Zeile gleich, Wechsel recht schnell)"
+     ],
+     [
+      "Refrain",
+      "| Em | C | D | Em | C | D | Em | C | D | Em | C | D | C |"
+     ],
+     [
+      "Schluss",
+      "| C | C | Em D | ×3, dann ohne Akkorde (nur Gesang)"
+     ],
+     [
+      "Outro",
+      "letzte Zeile ohne Gitarre"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Anschlag"
+   },
+   {
+    "t": "p",
+    "text": "Im Original wird **gezupft** (Fingerpicking); einen ausgeschriebenen Zupf-Tab gibt es frei online nicht. Zum Einstieg geht ein ruhiger Schlagrhythmus:"
+   },
+   {
+    "t": "mono",
+    "text": "1 + 2 + 3 + 4 +\nD   D U   U D U"
+   },
+   {
+    "t": "p",
+    "text": "Wer zupfen mag: Grundton mit dem Daumen, dann G-, H- und hohe E-Saite nacheinander (z. B. bei C: A–G–H–E–H–G)."
+   },
+   {
+    "t": "h",
+    "text": "Stimmung, ehrlich gesagt"
+   },
+   {
+    "t": "p",
+    "text": "Die Akkordblätter sind in Standard-Stimmung. Eine automatische Erkennung (ChordU) hört das Original aber in **d-Moll**, also einen Ganzton tiefer. Gut möglich, dass die Band einen Ganzton tiefer stimmt (D G C F A D). Zum Mitspielen mit der Aufnahme dann alle Saiten einen Ganzton runter, die Griffe bleiben gleich. Ohne Aufnahme einfach Standard lassen. Das ist noch nicht geprüft."
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Dream+On+Dreamer+Violent+Pictures+guitar+tutorial"
+   }
+  ],
+  "note": "Akkordfolge nach chords-and-tabs.net und Ultimate Guitar (Akkord-Version ohne Zupfmuster), Tempo und Tonart-Hinweis nach ChordU (automatisch, unsicher). Songsterr hat einen Tab (auch eine Drop-D-Version), der sich hier aber nicht auslesen ließ. Offen: Zupfmuster und ob das Original einen Ganzton tiefer gestimmt ist.",
+  "createdAt": "2026-12-15T18:00:00Z",
+  "status": "teilweise"
  }
 ]
