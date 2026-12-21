@@ -4,22 +4,13 @@
   "artist": "The Meek",
   "blocks": [
    {
-    "sub": "8 Takte, wiederholt",
-    "t": "h",
-    "text": "Akkordfolge"
-   },
-   {
-    "t": "mono",
-    "text": "| A    | A    | A    | A    |\n| B    | B    | C#m  | B    |"
-   },
-   {
     "t": "p",
-    "text": "Indie-Folge IV – V – vi – V in E-Dur. Jeder Kasten = ein Takt (4 Schläge, ca. 2 Sekunden)."
+    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Zupf- und Anschlagmuster sind mein Vorschlag, die Akkorde sind aus der Hörprobe geschätzt."
    },
    {
-    "sub": "Original-Lage, wie es klingt",
     "t": "h",
-    "text": "Griffe"
+    "text": "A · Hauptteil, gezupft",
+    "sub": "Original-Lage · 8 Takte, wiederholt"
    },
    {
     "items": [
@@ -53,12 +44,29 @@
    },
    {
     "t": "p",
-    "text": "B und C#m sind Barré-Griffe (Zeigefinger über 5 Saiten, 2. bzw. 4. Bund). Die tiefe E-Saite nicht anschlagen."
+    "text": "B und C#m sind Barré-Griffe (2. bzw. 4. Bund). Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: immer **Saite 5**."
    },
    {
-    "sub": "Capo 2. Bund",
+    "t": "mono",
+    "text": "        A                 A                 A                 A                 B                 B                 C#m               B\ne (1) |---------0-------|---------0-------|---------0-------|---------0-------|---------2-------|---------2-------|---------4-------|---------2-------|\nB (2) |-----2-------2---|-----2-------2---|-----2-------2---|-----2-------2---|-----4-------4---|-----4-------4---|-----5-------5---|-----4-------4---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---4---4---4---4-|---4---4---4---4-|---6---6---6---6-|---4---4---4---4-|\nD (4) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|\nA (5) |-0---------------|-0---------------|-0---------------|-0---------------|-2---------------|-2---------------|-4---------------|-2---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
     "t": "h",
-    "text": "Leichte Variante"
+    "text": "B · Hauptteil, angeschlagen",
+    "sub": "gleiche Akkorde, kräftiger"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal. Tiefe E-Saite nicht mitspielen, beim C#m etwas kräftiger."
+   },
+   {
+    "t": "mono",
+    "text": "        A                 A                 A                 A                 B                 B                 C#m               B\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-4---4-4---4-4-4-|-2---2-2---2-2-2-|\nB (2) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-4---4-4---4-4-4-|-4---4-4---4-4-4-|-5---5-5---5-5-5-|-4---4-4---4-4-4-|\nG (3) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-4---4-4---4-4-4-|-4---4-4---4-4-4-|-6---6-6---6-6-6-|-4---4-4---4-4-4-|\nD (4) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-4---4-4---4-4-4-|-4---4-4---4-4-4-|-6---6-6---6-6-6-|-4---4-4---4-4-4-|\nA (5) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-4---4-4---4-4-4-|-2---2-2---2-2-2-|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Leichte Variante",
+    "sub": "Capo 2. Bund, ohne Barré"
    },
    {
     "items": [
@@ -85,21 +93,36 @@
    },
    {
     "t": "p",
-    "text": "Mit Capo im 2. Bund klingt **G → A** wie A → B. Bm7 klingt als C#m7 statt C#m, etwas weicher, passt aber. Folge: | G | G | G | G | A | A | Bm7 | A |"
+    "text": "Hier gelten die Bünde **ab dem Capo**. Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: G = Saite 6, A und Bm7 = Saite 5. Bm7 klingt als C#m7, etwas weicher."
    },
    {
-    "sub": "Vorschlag",
+    "t": "mono",
+    "text": "        G                 G                 G                 G                 A                 A                 Bm7               A\ne (1) |---------3-------|---------3-------|---------3-------|---------3-------|---------0-------|---------0-------|---------2-------|---------0-------|\nB (2) |-----0-------0---|-----0-------0---|-----0-------0---|-----0-------0---|-----2-------2---|-----2-------2---|-----0-------0---|-----2-------2---|\nG (3) |---0---0---0---0-|---0---0---0---0-|---0---0---0---0-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|\nA (5) |-----------------|-----------------|-----------------|-----------------|-0---------------|-0---------------|-2---------------|-0---------------|\nE (6) |-3---------------|-3---------------|-3---------------|-3---------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
     "t": "h",
-    "text": "Anschlag"
+    "text": "Ablauf"
    },
    {
-    "items": [
-     "**Tempo:** ca. 120 BPM, eher ruhig",
-     "**Grundmuster pro Takt:** ↓  ↓↑  ↑↓↑ (1, 2 +, [3] +, 4 +)",
-     "**Ruhiger:** nur Achtel ↓↑↓↑↓↑↓↑, leicht gedämpft",
-     "**Beim C#m:** etwas kräftiger anschlagen"
-    ],
-    "t": "list"
+    "t": "table",
+    "rows": [
+     [
+      "Ruhige Teile",
+      "A, im Kreis"
+     ],
+     [
+      "Lautere Teile",
+      "B, im Kreis"
+     ],
+     [
+      "Einfacher Einstieg",
+      "C statt A und B"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Aus der Hörprobe ist nur diese eine 8-Takt-Folge bekannt. Wo der Song abweicht, ist noch offen."
    }
   ],
   "capo": "",
@@ -126,9 +149,13 @@
   "artist": "gone like summer",
   "blocks": [
    {
-    "sub": "relativ zum Capo",
+    "t": "p",
+    "text": "Alle Bünde gelten **ab dem Capo** (2. Bund, 0 = Capo-Bund). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Zupf- und Anschlagmuster sind mein Vorschlag, die Akkorde sind aus der Hörprobe rausgehört."
+   },
+   {
     "t": "h",
-    "text": "Griffe"
+    "text": "A · Hauptteil, gezupft",
+    "sub": "8 Takte, ca. 16 Sekunden, wiederholt"
    },
    {
     "items": [
@@ -167,60 +194,66 @@
    },
    {
     "t": "p",
-    "text": "Bünde gelten **relativ zum Capo** (0 = Capo-Bund). Alle Griffe gehen ohne Barré."
-   },
-   {
-    "sub": "8 Takte, wiederholt sich",
-    "t": "h",
-    "text": "Akkordfolge"
+    "text": "Alle Griffe gehen ohne Barré. Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Bei zwei Akkorden im Takt je **Basssaite – 3 – 2 – 3**. Basssaite mit dem Daumen: Em7, F#m7, G = Saite 6, Bm7 und Asus2 = Saite 5."
    },
    {
     "t": "mono",
-    "text": "Takt  1      2           3      4\n     | Em7  | Em7       | Em7  | Em7   F#m7 |\nTakt  5      6           7      8\n     | G    | Bm7  Asus2| F#m7 | F#m7       |"
+    "text": "        Em7               Em7               Em7               Em7     F#m7      G                 Bm7     Asus2     F#m7              F#m7\ne (1) |---------0-------|---------0-------|---------0-------|-----------------|---------3-------|-----------------|---------0-------|---------0-------|\nB (2) |-----3-------3---|-----3-------3---|-----3-------3---|-----3-------2---|-----0-------0---|-----0-------0---|-----2-------2---|-----2-------2---|\nG (3) |---0---0---0---0-|---0---0---0---0-|---0---0---0---0-|---0---0---2---2-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|\nA (5) |-----------------|-----------------|-----------------|-----------------|-----------------|-2-------0-------|-----------------|-----------------|\nE (6) |-0---------------|-0---------------|-0---------------|-0-------2-------|-3---------------|-----------------|-2---------------|-2---------------|"
    },
    {
     "t": "p",
-    "text": "Original-Klang: **F#m7 · F#m7 · F#m7 · F#m7 G#m7 · A · C#m7 Bsus2 · G#m7 · G#m7**. Takt 6 ist ein kurzer Durchgang – am Anfang einfach Bm7 durchspielen."
+    "text": "Schwierigster Wechsel: **G → Bm7 → Asus2**. Am Anfang in Takt 6 einfach Bm7 durchspielen."
    },
    {
-    "sub": "Takt 1–3, optional",
     "t": "h",
-    "text": "Bass-Lauf"
+    "text": "B · Bass-Lauf",
+    "sub": "Takt 1–3, optional"
+   },
+   {
+    "t": "p",
+    "text": "Basston zupfen, den Rest vom Em7 locker dazu. Reihenfolge: **Saite 6 leer – Saite 5 Bund 2 – 5 leer – 6 Bund 3 – 5 leer – 6 Bund 3 – 6 leer**."
    },
    {
     "t": "mono",
-    "text": "e |-----------------------|-----------------------|-----------------------|\nB |-----------------------|-----------------------|-----------------------|\nG |-----------------------|-----------------------|-----------------------|\nD |-----------------------|-----------------------|-----------------------|\nA |-----------------------|2-----0-----------0----|-----------------------|\nE |0----------------------|------------3----------|------3-----------0----|\n   1     2     3     4     1     2     3     4     1     2     3     4"
+    "text": "e (1) |-----------------------|-----------------------|-----------------------|\nB (2) |-----------------------|-----------------------|-----------------------|\nG (3) |-----------------------|-----------------------|-----------------------|\nD (4) |-----------------------|-----------------------|-----------------------|\nA (5) |-----------------------|2-----0-----------0----|-----------------------|\nE (6) |0----------------------|------------3----------|------3-----------0----|"
+   },
+   {
+    "t": "h",
+    "text": "C · Hauptteil, angeschlagen",
+    "sub": "gleiche Akkorde"
    },
    {
     "t": "p",
-    "text": "Im Original läuft unter dem ersten Akkord ein Bass **F# → C# → B → A → B → A → F#** runter. Basston zupfen, den Rest vom Em7 locker dazu anschlagen."
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal. Weich spielen, mit Fingerkuppe oder dünnem Plektrum."
+   },
+   {
+    "t": "mono",
+    "text": "        Em7               Em7               Em7               Em7     F#m7      G                 Bm7     Asus2     F#m7              F#m7\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-3---3-3---3-3-3-|-2---2-2---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nB (2) |-3---3-3---3-3-3-|-3---3-3---3-3-3-|-3---3-3---3-3-3-|-3---3-3---2-2-2-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|\nG (3) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---2-2-2-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|\nD (4) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|-0---0-0---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|\nA (5) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---------|-2---2-2---2-2-2-|-2---2-2---0-0-0-|-----------------|-----------------|\nE (6) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---2-2-2-|-3---3-3---3-3-3-|-----------------|-2---2-2---2-2-2-|-2---2-2---2-2-2-|"
    },
    {
     "t": "h",
-    "text": "Anschlag"
+    "text": "Ablauf"
    },
    {
-    "items": [
-     "**Tempo:** ca. 117 BPM, gerader 4/4",
-     "**Vorschlag:** ↓ ↓↑ ↑↓↑ pro Takt",
-     "**Zwei Akkorde im Takt:** je halber Takt ↓ ↓↑",
-     "Ruhig und weich, eher mit Fingerkuppe oder dünnem Plektrum",
-     "Zum Üben erst nur Ganze ↓ pro Takt"
-    ],
-    "t": "list"
+    "t": "table",
+    "rows": [
+     [
+      "Ruhige Teile",
+      "A, wer mag mit B in Takt 1–3"
+     ],
+     [
+      "Lautere Teile",
+      "C"
+     ],
+     [
+      "Original-Klang",
+      "F#m7 (3 Takte), F#m7 G#m7, A, C#m7 Bsus2, G#m7 (2 Takte)"
+     ]
+    ]
    },
    {
-    "t": "h",
-    "text": "Gut zu wissen"
-   },
-   {
-    "items": [
-     "Song: 2:50, Single vom 7.8.2026",
-     "Der Loop dauert ca. 16 Sekunden",
-     "Em7 → F#m7: beide haben die 2. Bünde, nur umsetzen",
-     "Schwierigster Wechsel: G → Bm7 → Asus2, langsam üben"
-    ],
-    "t": "list"
+    "t": "p",
+    "text": "Refrain und Bridge waren in der Hörprobe nicht zu hören und können abweichen."
    }
   ],
   "capo": "2",
@@ -308,7 +341,7 @@
    },
    {
     "t": "mono",
-    "text": "      Durchgang 1                Durchgang 2\nC (1) |X------------------------|X----------------------|\nG (2) |X------------------------|X----------------------|\nG (3) |X-----------0-------0----|X----------------------|\nC (4) |X---4p2p0--0-------0-----|X---4p2p0--2p0--2p0----|\nG (5) |-------------------------|-----------------------|\nC (6) |--0-------------0--------|--0--------------------|"
+    "text": "       Durchgang 1                Durchgang 2\nC (1) |X------------------------|X----------------------|\nG (2) |X------------------------|X----------------------|\nG (3) |X-----------0-------0----|X----------------------|\nC (4) |X---4p2p0--0-------0-----|X---4p2p0--2p0--2p0----|\nG (5) |-------------------------|-----------------------|\nC (6) |--0-------------0--------|--0--------------------|"
    },
    {
     "t": "p",
@@ -325,7 +358,11 @@
    },
    {
     "t": "mono",
-    "text": "       Form 1: S.5 Bund 2      Form 2: S.5 Bund 4 + S.4 Bund 2\nC (1) |--------0-----↓---|      |--------0-----↓---|\nG (2) |--------------↓---|      |--------------↓---|\nG (3) |----0---------↓---|      |----0---------↓---|\nC (4) |--0-------0---↓---|      |--2-------2---↓---|\nG (5) |2-----2-------(↓)-|      |4-----4-------(↓)-|\nC (6) |------------------|      |------------------|"
+    "text": "       Form 1: S.5 Bund 2\nC (1) |--------0-----↓---|\nG (2) |--------------↓---|\nG (3) |----0---------↓---|\nC (4) |--0-------0---↓---|\nG (5) |2-----2-------(↓)-|\nC (6) |------------------|"
+   },
+   {
+    "t": "mono",
+    "text": "       Form 2: S.5 Bund 4 + S.4 Bund 2\nC (1) |--------0-----↓---|\nG (2) |--------------↓---|\nG (3) |----0---------↓---|\nC (4) |--2-------2---↓---|\nG (5) |4-----4-------(↓)-|\nC (6) |------------------|"
    },
    {
     "t": "p",
@@ -444,9 +481,13 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Das Zupfmuster ist mein Vorschlag passend zu den Akkorden, nicht Ton für Ton die Aufnahme."
+   },
+   {
     "t": "h",
-    "text": "Griffe",
-    "sub": "nur 3 Akkorde"
+    "text": "A · Intro, Strophe, Outro",
+    "sub": "G und Em9 im Wechsel"
    },
    {
     "t": "chords",
@@ -475,7 +516,28 @@
    },
    {
     "t": "p",
-    "text": "**Em9** klingt weich und offen: nur 2 Finger, alles andere leer. Bm ist ein Barré im 2. Bund; als Einstieg geht auch **Bm7 (x20202)**."
+    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: G = Saite 6 Bund 3, Em9 = Saite 6 leer. Em9 braucht nur 2 Finger."
+   },
+   {
+    "t": "mono",
+    "text": "        G                 Em9\ne (1) |---------3-------|---------2-------|\nB (2) |-----0-------0---|-----0-------0---|\nG (3) |---0---0---0---0-|---0---0---0---0-|\nD (4) |-----------------|-----------------|\nA (5) |-----------------|-----------------|\nE (6) |-3---------------|-0---------------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Refrain",
+    "sub": "kräftiger, nur Anschläge"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal. Bm ist ein Barré im 2. Bund, leichter geht **Bm7 (x20202)**."
+   },
+   {
+    "t": "mono",
+    "text": "        Bm      Em9       G                 Bm      Em9       G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-2---2-2---2-2-2-|-3---3-3---3-3-3-|-2---2-2---2-2-2-|-3---3-3---3-3-3-|\nB (2) |-3---3-3---0-0-0-|-0---0-0---0-0-0-|-3---3-3---0-0-0-|-0---0-0---0-0-0-|\nG (3) |-4---4-4---0-0-0-|-0---0-0---0-0-0-|-4---4-4---0-0-0-|-0---0-0---0-0-0-|\nD (4) |-4---4-4---0-0-0-|-0---0-0---0-0-0-|-4---4-4---0-0-0-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|\nE (6) |-----------0-0-0-|-3---3-3---3-3-3-|-----------0-0-0-|-3---3-3---3-3-3-|"
+   },
+   {
+    "t": "mono",
+    "text": "        Bm      Em9       G       Bm        Em9     G         G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-2---2-2---2-2-2-|-3---3-3---2-2-2-|-2---2-2---3-3-3-|-3---3-3---3-3-3-|\nB (2) |-3---3-3---0-0-0-|-0---0-0---3-3-3-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nG (3) |-4---4-4---0-0-0-|-0---0-0---4-4-4-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nD (4) |-4---4-4---0-0-0-|-0---0-0---4-4-4-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|\nE (6) |-----------0-0-0-|-3---3-3---------|-0---0-0---3-3-3-|-3---3-3---3-3-3-|"
    },
    {
     "t": "h",
@@ -486,35 +548,24 @@
     "rows": [
      [
       "Intro",
-      "| G | Em9 | ×4"
+      "A ×4"
      ],
      [
       "Strophe",
-      "| G | Em9 | immer im Wechsel"
+      "A, immer im Wechsel"
      ],
      [
       "Zwischenspiel",
-      "| G | Em9 | ×2"
+      "A ×2"
      ],
      [
       "Refrain",
-      "| Bm Em9 | G | Bm Em9 | G | Bm Em9 | G Bm | Em9 G | G |"
+      "B"
      ],
      [
       "Outro",
-      "| G | Em9 | ×2"
+      "A ×2"
      ]
-    ]
-   },
-   {
-    "t": "h",
-    "text": "Anschlag"
-   },
-   {
-    "t": "list",
-    "items": [
-     "Ruhig, eher gezupft oder ↓ ↓↑ ↑↓↑ pro Takt",
-     "Im Refrain kräftiger anschlagen"
     ]
    },
    {
@@ -552,9 +603,13 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Das Zupfmuster ist mein Vorschlag passend zu den Akkorden, nicht Ton für Ton die Aufnahme."
+   },
+   {
     "t": "h",
-    "text": "Griffe",
-    "sub": "Anfänger: nur 2 Akkorde"
+    "text": "A · Strophe",
+    "sub": "G und D im Wechsel"
    },
    {
     "t": "chords",
@@ -572,27 +627,67 @@
     ]
    },
    {
-    "t": "h",
-    "text": "Akkordfolge"
+    "t": "p",
+    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: G = Saite 6 Bund 3, D = Saite 4 leer. Beim Wechsel bleibt ein Finger auf Saite 2, Bund 3, wenn du G mit **320033** greifst."
    },
    {
     "t": "mono",
-    "text": "| G    | D    | G    | D    |\n| G    | D    | G    |\n| D  G | D  G | D  G |"
+    "text": "        G                 D                 G                 D\ne (1) |---------3-------|---------2-------|---------3-------|---------2-------|\nB (2) |-----0-------0---|-----3-------3---|-----0-------0---|-----3-------3---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-0---------------|-----------------|-0---------------|\nA (5) |-----------------|-----------------|-----------------|-----------------|\nE (6) |-3---------------|-----------------|-3---------------|-----------------|"
    },
    {
-    "t": "p",
-    "text": "Ganzer Song wechselt nur zwischen **G und D**. Am Ende jeder Strophe zwei Akkorde pro Takt."
+    "t": "mono",
+    "text": "        G                 D                 G\ne (1) |---------3-------|---------2-------|---------3-------|\nB (2) |-----0-------0---|-----3-------3---|-----0-------0---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-0---------------|-----------------|\nA (5) |-----------------|-----------------|-----------------|\nE (6) |-3---------------|-----------------|-3---------------|"
    },
    {
     "t": "h",
-    "text": "Anschlag"
+    "text": "B · Ende der Strophe",
+    "sub": "zwei Akkorde pro Takt"
    },
    {
-    "t": "list",
-    "items": [
-     "Lockerer Country-/Indie-Rhythmus: ↓ ↓↑ ↑↓↑",
-     "G → D üben: Ringfinger bleibt auf der B-Saite im 3. Bund liegen"
+    "t": "p",
+    "text": "Je Akkord **Basssaite – 3 – 2 – 3**, dann sofort wechseln."
+   },
+   {
+    "t": "mono",
+    "text": "        D       G         D       G         D       G\ne (1) |-----------------|-----------------|-----------------|\nB (2) |-----3-------0---|-----3-------0---|-----3-------0---|\nG (3) |---2---2---0---0-|---2---2---0---0-|---2---2---0---0-|\nD (4) |-0---------------|-0---------------|-0---------------|\nA (5) |-----------------|-----------------|-----------------|\nE (6) |---------3-------|---------3-------|---------3-------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Angeschlagen",
+    "sub": "lockerer Country-/Indie-Rhythmus"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal."
+   },
+   {
+    "t": "mono",
+    "text": "        G                 D                 G                 D\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-3---3-3---3-3-3-|-2---2-2---2-2-2-|-3---3-3---3-3-3-|-2---2-2---2-2-2-|\nB (2) |-0---0-0---0-0-0-|-3---3-3---3-3-3-|-0---0-0---0-0-0-|-3---3-3---3-3-3-|\nG (3) |-0---0-0---0-0-0-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|\nD (4) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-----------------|-2---2-2---2-2-2-|-----------------|\nE (6) |-3---3-3---3-3-3-|-----------------|-3---3-3---3-3-3-|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        D       G         D       G         D       G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-2---2-2---3-3-3-|-2---2-2---3-3-3-|-2---2-2---3-3-3-|\nB (2) |-3---3-3---0-0-0-|-3---3-3---0-0-0-|-3---3-3---0-0-0-|\nG (3) |-2---2-2---0-0-0-|-2---2-2---0-0-0-|-2---2-2---0-0-0-|\nD (4) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nA (5) |-----------2-2-2-|-----------2-2-2-|-----------2-2-2-|\nE (6) |-----------3-3-3-|-----------3-3-3-|-----------3-3-3-|"
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Strophe",
+      "A, am Ende B"
+     ],
+     [
+      "Lautere Teile",
+      "C (gleiche Akkorde)"
+     ]
     ]
+   },
+   {
+    "t": "p",
+    "text": "Der ganze Song nutzt nur G und D. Die Vorlage benennt die Songteile nicht, also am besten nach Gehör zwischen A und C wechseln."
    },
    {
     "t": "h",
@@ -630,7 +725,7 @@
   "blocks": [
    {
     "t": "p",
-    "text": "**Achtung, Fortgeschritten:** offene Stimmung, Capo 4, durchgehend in Triolen gezupft. Kein Akkord-Song, sondern ein Fingerpicking-Stück."
+    "text": "Alle Bünde gelten **ab dem Capo** (4. Bund, 0 = Capo-Bund). Saite 1 = hohe D-Saite, 6 = tiefe C-Saite. Technik: Fingerpicking, durchgehend in **Triolen** (1-2-3, 1-2-3). Fortgeschritten, also ruhig langsam anfangen."
    },
    {
     "t": "h",
@@ -668,34 +763,142 @@
    },
    {
     "t": "h",
-    "text": "Aufbau des Tabs"
+    "text": "A · Teil 1",
+    "sub": "Grundmuster, 1 Takt"
    },
    {
-    "t": "list",
-    "items": [
-     "**Teil 1:** wiederholtes Muster aus leeren Saiten und Bund 2–3, leichte Geisternoten auf der hohen Saite",
-     "**Teil 2 (Strophe):** Formen in Bund 5, 6 und 7",
-     "**Teil 3:** um Bund 0–2, dann hoch bis Bund 9",
-     "**Bridge:** leere Saiten + Bund 2, danach Bund 4 und 6",
-     "**Mittelteil:** Bund 9 und 11",
-     "**Outro:** von Bund 11 runter bis 4, ausklingen mit Bund 0, 2, 4"
+    "t": "p",
+    "text": "Daumen auf **Saite 6, Bund 2**. Zupffolge: **6 – 4 – 3 – 2 – 4 – 3**, zweimal. Saite 1 darf leise mitklingen."
+   },
+   {
+    "t": "mono",
+    "text": "        1     2     3     4\nD (1) |-------------------------|\nA (2) |-------0-----------0-----|\nG (3) |-----0-----0-----0-----0-|\nC (4) |---2-----2-----2-----2---|\nG (5) |-------------------------|\nC (6) |-2-----------2-----------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Teil 2, Strophe",
+    "sub": "gleiches Muster, Bass auf Saite 5"
+   },
+   {
+    "t": "p",
+    "text": "Bass wandert von **Saite 5, Bund 5** auf **Bund 4**, der Rest ist leer. Zupffolge: **5 – 4 – 3 – 2 – 4 – 3**."
+   },
+   {
+    "t": "mono",
+    "text": "        1     2     3     4\nD (1) |-------------------------|\nA (2) |-------0-----------0-----|\nG (3) |-----0-----0-----0-----0-|\nC (4) |---0-----0-----0-----0---|\nG (5) |-5-----------4-----------|\nC (6) |-------------------------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Teil 3",
+    "sub": "zwei Lagen"
+   },
+   {
+    "t": "p",
+    "text": "Bass auf **Saite 5 und 6 zusammen**, Saite 1 und 2 zusammen zupfen. Zuerst in Bund 2:"
+   },
+   {
+    "t": "mono",
+    "text": "        1     2     3     4\nD (1) |-------0-----------0-----|\nA (2) |-------0-----------0-----|\nG (3) |-----0-----0-----0-----0-|\nC (4) |---2-----2-----2-----2---|\nG (5) |-2-----------2-----------|\nC (6) |-2-----------2-----------|"
+   },
+   {
+    "t": "p",
+    "text": "Dann die gleiche Form in **Bund 9**, in den ersten Ton hineinrutschen (/):"
+   },
+   {
+    "t": "mono",
+    "text": "        1      2     3     4\nD (1) |--------0-----------0-----|\nA (2) |--------0-----------0-----|\nG (3) |------0-----0-----0-----0-|\nC (4) |----9-----9-----9-----9---|\nG (5) |-/9-----------9-----------|\nC (6) |-/9-----------9-----------|"
+   },
+   {
+    "t": "h",
+    "text": "D · Bridge",
+    "sub": "zwei Muster, je 2×"
+   },
+   {
+    "t": "p",
+    "text": "Muster 1: fast alles leer, nur **Saite 2, Bund 2** gegriffen."
+   },
+   {
+    "t": "mono",
+    "text": "        1     2     3     4\nD (1) |-------0-----------0-----|\nA (2) |-------2-----------0-----|\nG (3) |-----0-----0-----0-----0-|\nC (4) |---0-----0-----0-----0---|\nG (5) |-0-----------0-----------|\nC (6) |-0-----------0-----------|"
+   },
+   {
+    "t": "p",
+    "text": "Muster 2: Bass auf Saite 6 von **Bund 4 auf Bund 2**, dazu Saite 4 in Bund 4."
+   },
+   {
+    "t": "mono",
+    "text": "        1     2     3     4\nD (1) |-------0-----------------|\nA (2) |-------0-----------0-----|\nG (3) |-----0-----0-----0-----0-|\nC (4) |---4-----4-----4-----4---|\nG (5) |-------------------------|\nC (6) |-4-------4---2-------2---|"
+   },
+   {
+    "t": "h",
+    "text": "E · Mittelteil",
+    "sub": "um Bund 11 und 9"
+   },
+   {
+    "t": "p",
+    "text": "Leere Bässe (5 + 6), dazu **Saite 4, Bund 11**. Zupffolge danach: **3 – 2 – 1**. Im zweiten Takt geht es auf Bund 9 runter."
+   },
+   {
+    "t": "mono",
+    "text": "        1      2      3     4\nD (1) |--------0------------0------|\nA (2) |------0------0-----0------0-|\nG (3) |----0------0-----0------0---|\nC (4) |-11-----11-----------11-----|\nG (5) |-0-------------0------------|\nC (6) |-0-------------0------------|"
+   },
+   {
+    "t": "h",
+    "text": "F · Outro",
+    "sub": "abwärts, dann ausklingen"
+   },
+   {
+    "t": "p",
+    "text": "Auf **Saite 4** abwärts: Bund **11 → 9 → 7**, die hohen Saiten laufen weiter."
+   },
+   {
+    "t": "mono",
+    "text": "        1     2      3     4\nD (1) |-------0------------0-----|\nA (2) |-----0------0-----0-----0-|\nG (3) |---0------0-----0-----0---|\nC (4) |-------11-----9-----7-----|\nG (5) |-0------------------------|\nC (6) |-0------------------------|"
+   },
+   {
+    "t": "p",
+    "text": "Schlussmuster, wiederholen und immer leiser werden:"
+   },
+   {
+    "t": "mono",
+    "text": "        1     2     3     4\nD (1) |-------2-----------0-----|\nA (2) |-----0-----0-----0-----0-|\nG (3) |---0-----0-----0-----0---|\nC (4) |-------2-----------2-----|\nG (5) |-------------------------|\nC (6) |-2-----------2-----------|"
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Teil 1",
+      "A, viele Male"
+     ],
+     [
+      "Strophe (Teil 2)",
+      "B"
+     ],
+     [
+      "Teil 3",
+      "C, erst Bund 2, dann Bund 9"
+     ],
+     [
+      "Bridge",
+      "D, Muster 1 ×2, Muster 2 ×2"
+     ],
+     [
+      "Mittelteil",
+      "E"
+     ],
+     [
+      "Outro",
+      "F, bis zum Ausklingen"
+     ]
     ]
    },
    {
     "t": "p",
-    "text": "Den kompletten Notentab gibt es auf guitartabs.cc (José González – Cycling Trivialities, Version 2). Weil das Stück so lang ist, lohnt sich hier ein Video zum Mitspielen."
-   },
-   {
-    "t": "h",
-    "text": "Spieltechnik"
-   },
-   {
-    "t": "list",
-    "items": [
-     "Daumen spielt die tiefen Saiten, Zeige-/Mittelfinger die hohen",
-     "Immer in Dreiergruppen (Triolen) zählen: 1-2-3, 1-2-3",
-     "h = Hammer-on, p = Pull-off, / = Slide"
-    ]
+    "text": "Hier steht zu jedem Teil das **Grundmuster (1 Takt)**. Die kleinen Varianten und Schlusstakte jedes Teils fehlen noch."
    },
    {
     "t": "h",
@@ -708,9 +911,9 @@
     "url": "https://www.youtube.com/results?search_query=Jose+Gonzalez+Cycling+Trivialities+guitar+lesson+tuning"
    }
   ],
-  "note": "Stimmung und Aufbau nach guitartabs.cc (Version 2). Noch kein vollständiger Tab im Blatt; sag Bescheid, wenn ich ihn aus einem Video komplett ausschreiben soll.",
+  "note": "Stimmung, Aufbau und Grundmuster nach guitartabs.cc (Version 2). Pro Teil steht der erste Takt, die Varianten sind nicht ausgeschrieben.",
   "createdAt": "2026-12-14T21:00:00Z",
-  "status": "Überblick"
+  "status": "teilweise"
  },
  {
   "id": "submerge-movements",
@@ -733,9 +936,13 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Alle Bünde gelten **ab dem Capo** (1. Bund, 0 = Capo-Bund). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Das Zupfmuster ist mein Vorschlag passend zu den Akkorden, nicht Ton für Ton die Aufnahme."
+   },
+   {
     "t": "h",
-    "text": "Griffe",
-    "sub": "relativ zum Capo"
+    "text": "A · Intro, Strophe, Outro",
+    "sub": "ruhig gezupft"
    },
    {
     "t": "chords",
@@ -770,7 +977,49 @@
    },
    {
     "t": "p",
-    "text": "**F** in der kleinen Form (nur 4 Saiten) ist viel leichter als der Barré-Griff."
+    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Bei zwei Akkorden im Takt je **Basssaite – 3 – 2 – 3**. Basssaite mit dem Daumen: Am, C, C7 = Saite 5, G = Saite 6. Von C zu C7 kommt nur der kleine Finger auf **Saite 3, Bund 3** dazu."
+   },
+   {
+    "t": "mono",
+    "text": "        Am      G         C       C7\ne (1) |-----------------|-----------------|\nB (2) |-----1-------0---|-----1-------1---|\nG (3) |---2---2---0---0-|---0---0---3---3-|\nD (4) |-----------------|-----------------|\nA (5) |-0---------------|-3-------3-------|\nE (6) |---------3-------|-----------------|"
+   },
+   {
+    "t": "p",
+    "text": "In der Strophe endet der zweite Durchgang auf C:"
+   },
+   {
+    "t": "mono",
+    "text": "        Am      G         C\ne (1) |-----------------|---------0-------|\nB (2) |-----1-------0---|-----1-------1---|\nG (3) |---2---2---0---0-|---0---0---0---0-|\nD (4) |-----------------|-----------------|\nA (5) |-0---------------|-3---------------|\nE (6) |---------3-------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Pre-Chorus",
+    "sub": "2× spielen"
+   },
+   {
+    "t": "p",
+    "text": "F in der kleinen Form (nur 4 Saiten), Bass auf **Saite 4**."
+   },
+   {
+    "t": "mono",
+    "text": "        F       Am        G\ne (1) |-----------------|---------3-------|\nB (2) |-----1-------1---|-----0-------0---|\nG (3) |---2---2---2---2-|---0---0---0---0-|\nD (4) |-3---------------|-----------------|\nA (5) |---------0-------|-----------------|\nE (6) |-----------------|-3---------------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Refrain",
+    "sub": "kräftiger, nur Anschläge"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal."
+   },
+   {
+    "t": "mono",
+    "text": "        F       C         G                 F       C         G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-1---1-1---0-0-0-|-3---3-3---3-3-3-|-1---1-1---0-0-0-|-3---3-3---3-3-3-|\nB (2) |-1---1-1---1-1-1-|-0---0-0---0-0-0-|-1---1-1---1-1-1-|-0---0-0---0-0-0-|\nG (3) |-2---2-2---0-0-0-|-0---0-0---0-0-0-|-2---2-2---0-0-0-|-0---0-0---0-0-0-|\nD (4) |-3---3-3---2-2-2-|-0---0-0---0-0-0-|-3---3-3---2-2-2-|-0---0-0---0-0-0-|\nA (5) |-----------3-3-3-|-2---2-2---2-2-2-|-----------3-3-3-|-2---2-2---2-2-2-|\nE (6) |-----------------|-3---3-3---3-3-3-|-----------------|-3---3-3---3-3-3-|"
+   },
+   {
+    "t": "mono",
+    "text": "        Am      G         C       C7\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---3-3-3-|-0---0-0---0-0-0-|\nB (2) |-1---1-1---0-0-0-|-1---1-1---1-1-1-|\nG (3) |-2---2-2---0-0-0-|-0---0-0---3-3-3-|\nD (4) |-2---2-2---0-0-0-|-2---2-2---2-2-2-|\nA (5) |-0---0-0---2-2-2-|-3---3-3---3-3-3-|\nE (6) |-----------3-3-3-|-----------------|"
    },
    {
     "t": "h",
@@ -781,40 +1030,29 @@
     "rows": [
      [
       "Intro",
-      "| Am G | C C7 |"
+      "A (erste Zeile)"
      ],
      [
       "Strophe",
-      "| Am G | C C7 | Am G | C | ×2"
+      "A komplett ×2"
      ],
      [
       "Pre-Chorus",
-      "| F Am | G | ×2"
+      "B ×2"
      ],
      [
       "Refrain",
-      "| F C | G | F C | G | Am G | C C7 |"
+      "C"
      ],
      [
       "Outro",
-      "| Am G | C C7 | ×3"
+      "A (erste Zeile) ×3"
      ]
     ]
    },
    {
     "t": "p",
     "text": "Variante aus der Vorlage: im Refrain **Dm statt F**, im Outro **Am G Em F**."
-   },
-   {
-    "t": "h",
-    "text": "Anschlag"
-   },
-   {
-    "t": "list",
-    "items": [
-     "Ruhig gezupft oder ↓ ↓↑ ↑↓↑",
-     "Zwei Akkorde pro Takt: je zwei Schläge"
-    ]
    },
    {
     "t": "h",
@@ -851,8 +1089,26 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Das Zupfmuster ist mein Vorschlag passend zu den Akkorden, nicht Ton für Ton die Aufnahme."
+   },
+   {
     "t": "h",
-    "text": "Griffe"
+    "text": "A · Intro, Lead-Riff",
+    "sub": "E-Gitarre, nur die 3 hohen Saiten"
+   },
+   {
+    "t": "p",
+    "text": "**Saite 3, Bund 6** und **Saite 2, Bund 5** bleiben liegen, nur auf Saite 1 wechselst du von **Bund 4 auf Bund 7**. Alle drei Saiten zusammen anschlagen, gleichmäßige Achtel."
+   },
+   {
+    "t": "mono",
+    "text": "e (1) |-4-4-7-7-|-4-4-7-7-|\nB (2) |-5-5-5-5-|-5-5-5-5-|\nG (3) |-6-6-6-6-|-6-6-6-6-|\nD (4) |---------|---------|\nA (5) |---------|---------|\nE (6) |---------|---------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Intro und Strophe, Begleitung",
+    "sub": "gezupft"
    },
    {
     "t": "chords",
@@ -891,7 +1147,53 @@
    },
    {
     "t": "p",
-    "text": "C#m und F#m sind Barré-Griffe. Leichter: **C#m7 (x46454)** oder einfach nur die oberen 4 Saiten greifen."
+    "text": "C#m und F#m sind Barrés, leichter ist **C#m7 (x46454)**. Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Bei zwei Akkorden im Takt je **Basssaite – 3 – 2 – 3**. Basssaite mit dem Daumen: A und C#m = Saite 5, E und F#m = Saite 6."
+   },
+   {
+    "t": "mono",
+    "text": "        A                 C#m               E                 A\ne (1) |---------0-------|---------4-------|---------0-------|---------0-------|\nB (2) |-----2-------2---|-----5-------5---|-----0-------0---|-----2-------2---|\nG (3) |---2---2---2---2-|---6---6---6---6-|---1---1---1---1-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-----------------|\nA (5) |-0---------------|-4---------------|-----------------|-0---------------|\nE (6) |-----------------|-----------------|-0---------------|-----------------|"
+   },
+   {
+    "t": "p",
+    "text": "Zweite Hälfte der Strophe:"
+   },
+   {
+    "t": "mono",
+    "text": "        E       A         A       C#m       E       A\ne (1) |-----------------|-----------------|-----------------|\nB (2) |-----0-------2---|-----2-------5---|-----0-------2---|\nG (3) |---1---1---2---2-|---2---2---6---6-|---1---1---2---2-|\nD (4) |-----------------|-----------------|-----------------|\nA (5) |---------0-------|-0-------4-------|---------0-------|\nE (6) |-0---------------|-----------------|-0---------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        F#m               E                 A\ne (1) |---------2-------|---------0-------|---------0-------|\nB (2) |-----2-------2---|-----0-------0---|-----2-------2---|\nG (3) |---2---2---2---2-|---1---1---1---1-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|\nA (5) |-----------------|-----------------|-0---------------|\nE (6) |-2---------------|-0---------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Bridge",
+    "sub": "angeschlagen"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal. Rockiger wird es mit durchgehenden Achteln ↓↑↓↑↓↑↓↑."
+   },
+   {
+    "t": "mono",
+    "text": "        A       C#m       E                 A\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---4-4-4-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nB (2) |-2---2-2---5-5-5-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|\nG (3) |-2---2-2---6-6-6-|-1---1-1---1-1-1-|-2---2-2---2-2-2-|\nD (4) |-2---2-2---6-6-6-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|\nA (5) |-0---0-0---4-4-4-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nE (6) |-----------------|-0---0-0---0-0-0-|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        F#m               C#m               A\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-2---2-2---2-2-2-|-4---4-4---4-4-4-|-0---0-0---0-0-0-|\nB (2) |-2---2-2---2-2-2-|-5---5-5---5-5-5-|-2---2-2---2-2-2-|\nG (3) |-2---2-2---2-2-2-|-6---6-6---6-6-6-|-2---2-2---2-2-2-|\nD (4) |-4---4-4---4-4-4-|-6---6-6---6-6-6-|-2---2-2---2-2-2-|\nA (5) |-4---4-4---4-4-4-|-4---4-4---4-4-4-|-0---0-0---0-0-0-|\nE (6) |-2---2-2---2-2-2-|-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "D · Schluss",
+    "sub": "angeschlagen, 3×"
+   },
+   {
+    "t": "p",
+    "text": "Gleicher Anschlag wie C. Ganz am Ende **E → A** ausklingen lassen."
+   },
+   {
+    "t": "mono",
+    "text": "        E                 F#m               C#m               A\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|-2---2-2---2-2-2-|-4---4-4---4-4-4-|-0---0-0---0-0-0-|\nB (2) |-0---0-0---0-0-0-|-2---2-2---2-2-2-|-5---5-5---5-5-5-|-2---2-2---2-2-2-|\nG (3) |-1---1-1---1-1-1-|-2---2-2---2-2-2-|-6---6-6---6-6-6-|-2---2-2---2-2-2-|\nD (4) |-2---2-2---2-2-2-|-4---4-4---4-4-4-|-6---6-6---6-6-6-|-2---2-2---2-2-2-|\nA (5) |-2---2-2---2-2-2-|-4---4-4---4-4-4-|-4---4-4---4-4-4-|-0---0-0---0-0-0-|\nE (6) |-0---0-0---0-0-0-|-2---2-2---2-2-2-|-----------------|-----------------|"
    },
    {
     "t": "h",
@@ -902,44 +1204,20 @@
     "rows": [
      [
       "Intro",
-      "| A | C#m | E |"
+      "B: A, C#m, E, dazu Riff A"
      ],
      [
       "Strophe",
-      "| A | C#m | E | A | ×2, dann | E A | A C#m | E A | F#m | E | A |"
+      "B: erste Zeile ×2, dann zweite Hälfte"
      ],
      [
       "Bridge",
-      "| A C#m | E | A | F#m | C#m | A |"
+      "C"
      ],
      [
       "Schluss",
-      "| E | F#m | C#m | A | ×3, Ende auf | E | A |"
+      "D ×3, Ende auf E, A"
      ]
-    ]
-   },
-   {
-    "t": "h",
-    "text": "Riff",
-    "sub": "E-Gitarre, Intro"
-   },
-   {
-    "t": "mono",
-    "text": "e |-4-4-7-7-|-4-4-7-7-|\nB |-5-5-5-5-|-5-5-5-5-|\nG |-6-6-6-6-|-6-6-6-6-|"
-   },
-   {
-    "t": "p",
-    "text": "Das ist die Melodie der Lead-Gitarre aus dem Intro, gespielt auf den drei hohen Saiten."
-   },
-   {
-    "t": "h",
-    "text": "Anschlag"
-   },
-   {
-    "t": "list",
-    "items": [
-     "Rockig mit Achteln ↓↑↓↑↓↑↓↑",
-     "Akustisch: ↓ ↓↑ ↑↓↑"
     ]
    },
    {
@@ -977,9 +1255,39 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Riff in **Drop D** ohne Capo: nur Saite 6 von E auf D runterstimmen. Saite 1 = hohe E-Saite, 6 = tiefe D-Saite. Technik: einzelne Töne gezupft, ruhig, ca. 75 BPM."
+   },
+   {
     "t": "h",
-    "text": "Leichte Akkord-Version",
-    "sub": "Capo 1"
+    "text": "A · Haupt-Riff",
+    "sub": "läuft fast den ganzen Song"
+   },
+   {
+    "t": "p",
+    "text": "Hand bleibt in der Lage **Bund 8 bis 11**: Zeigefinger um Bund 8/9, Ringfinger Bund 11. Los geht es mit **Saite 5 Bund 11 – Saite 4 Bund 9**. h = Hammer-on, p = Pull-off, ~ = Vibrato."
+   },
+   {
+    "t": "mono",
+    "text": "e (1) |--------------------------------------------|\nB (2) |--------------------------------------------|\nG (3) |--------------8-8h11p8----8----------8------|\nD (4) |----9----9------------------11----11~~~11p9-|\nA (5) |-11---11---11----------11------11-----------|\nD (6) |--------------------------------------------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Zweites Riff",
+    "sub": "2× spielen"
+   },
+   {
+    "t": "p",
+    "text": "Eine Saite tiefer: **Saite 6 Bund 9 – Saite 5 Bund 11**, am Ende hoch auf **Saite 4 Bund 9**. (99) steht so in der Vorlage: Bund 9 zweimal kurz, eher leise."
+   },
+   {
+    "t": "mono",
+    "text": "e (1) |--------------------|\nB (2) |--------------------|\nG (3) |--------------------|\nD (4) |--------------9-----|\nA (5) |---11---11------11--|\nD (6) |-9----9---(99)------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Leichte Akkord-Version",
+    "sub": "Standard-Stimmung, Capo 1"
    },
    {
     "t": "chords",
@@ -1004,43 +1312,36 @@
    },
    {
     "t": "p",
-    "text": "Mit Capo 1 klingen **D – G – F** wie das Original Eb – Ab – Gb. F in der kleinen Form greifen."
+    "text": "Dafür Saite 6 **wieder auf E** stimmen und Capo in den 1. Bund. Dann klingt D – G – F wie Eb – Ab – Gb. Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: D und F = Saite 4, G = Saite 6. Das Zupfmuster ist mein Vorschlag."
    },
    {
     "t": "mono",
-    "text": "| D    | G    | F    | D    | G    |"
-   },
-   {
-    "t": "p",
-    "text": "Intro und Outro folgen dieser Reihe. Im Song kommen noch Moll-Farben dazu (Ebm, Bbm, Abm im Original)."
+    "text": "        D                 G                 F                 D                 G\ne (1) |---------2-------|---------3-------|---------1-------|---------2-------|---------3-------|\nB (2) |-----3-------3---|-----0-------0---|-----1-------1---|-----3-------3---|-----0-------0---|\nG (3) |---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-0---------------|-----------------|-3---------------|-0---------------|-----------------|\nA (5) |-----------------|-----------------|-----------------|-----------------|-----------------|\nE (6) |-----------------|-3---------------|-----------------|-----------------|-3---------------|"
    },
    {
     "t": "h",
-    "text": "Riff",
-    "sub": "Drop D, ohne Capo"
+    "text": "Ablauf"
    },
    {
-    "t": "mono",
-    "text": "G |--------------8-8h11p8----8----------8------|\nD |----9----9------------------11----11~~~11p9-|\nA |-11---11---11----------11------11-----------|\nD |--------------------------------------------|"
-   },
-   {
-    "t": "mono",
-    "text": "D |--------------9-----|\nA |---11---11------11--|\nD |-9----9---(99)------|   ×2"
-   },
-   {
-    "t": "p",
-    "text": "Teil 1 läuft fast den ganzen Song durch, Teil 2 zweimal. h = Hammer-on, p = Pull-off."
-   },
-   {
-    "t": "h",
-    "text": "Tempo"
-   },
-   {
-    "t": "list",
-    "items": [
-     "ca. 75 BPM, ruhig",
-     "Riff gezupft, nicht geschlagen"
+    "t": "table",
+    "rows": [
+     [
+      "Intro und Outro",
+      "A, oder C als Begleitung"
+     ],
+     [
+      "Fast der ganze Song",
+      "A wiederholen"
+     ],
+     [
+      "Zwischenteil",
+      "B ×2"
+     ]
     ]
+   },
+   {
+    "t": "p",
+    "text": "Im Song kommen noch Moll-Farben dazu (Ebm, Bbm, Abm im Original). Wo genau B kommt, sagt die Vorlage nicht."
    },
    {
     "t": "h",
@@ -1077,9 +1378,13 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Akkord-Version zum Einstieg. Das Zupfmuster ist mein Vorschlag passend zu den Akkorden, nicht Ton für Ton die Aufnahme."
+   },
+   {
     "t": "h",
-    "text": "Griffe",
-    "sub": "Standard-Stimmung"
+    "text": "A · Zupfmuster und Griffe",
+    "sub": "erst jeden Akkord einzeln üben"
    },
    {
     "t": "chords",
@@ -1109,12 +1414,7 @@
       "name": "G",
       "frets": "320003",
       "fingers": "21---3"
-     }
-    ]
-   },
-   {
-    "t": "chords",
-    "items": [
+     },
      {
       "name": "D",
       "frets": "xx0232",
@@ -1124,29 +1424,105 @@
    },
    {
     "t": "p",
-    "text": "Die Akustik-Version wird **gezupft**. Ein Ton pro Schlag: Basston mit dem Daumen, dann die hohen Saiten."
-   },
-   {
-    "t": "h",
-    "text": "Ablauf",
-    "sub": "Teil 1"
+    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: C und Am = Saite 5, F, Dm und D = Saite 4, G = Saite 6."
    },
    {
     "t": "mono",
-    "text": "| C  | Am | C  | F  | C  | F  | C  | Am |\n| C  | F  | C  | Am | C  |\n| D  | Dm | C  | Am | C  |\n| Dm | Am | C  | Dm | F  | Am | Dm | Am | C |"
+    "text": "        C                 Am                F                 Dm                D\ne (1) |---------0-------|---------0-------|---------1-------|---------1-------|---------2-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----3-------3---|-----3-------3---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-3---------------|-0---------------|-0---------------|\nA (5) |-3---------------|-0---------------|-----------------|-----------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|"
    },
    {
     "t": "h",
-    "text": "Ablauf",
-    "sub": "Teil 2"
+    "text": "B · Teil 1",
+    "sub": "erste Hälfte"
+   },
+   {
+    "t": "p",
+    "text": "Ein Akkord pro Takt, immer das Muster aus A."
    },
    {
     "t": "mono",
-    "text": "| Am | C  | Dm | F  | C  | Am | C  | F  |\n| C  | Am | C  | F  | C  | Am | C  |\n| D  | Dm | F  | C  | Dm | C  |\n| Dm | F  | C  | Dm | Am | C  | C ... |"
+    "text": "        C                 Am                C                 F                 C                 F                 C                 Am\ne (1) |---------0-------|---------0-------|---------0-------|---------1-------|---------0-------|---------1-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-3---------------|-----------------|-3---------------|-----------------|-----------------|\nA (5) |-3---------------|-0---------------|-3---------------|-----------------|-3---------------|-----------------|-3---------------|-0---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        C                 F                 C                 Am                C\ne (1) |---------0-------|---------1-------|---------0-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-3---------------|-----------------|-----------------|-----------------|\nA (5) |-3---------------|-----------------|-3---------------|-0---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|"
    },
    {
     "t": "h",
-    "text": "Original-Stimmung"
+    "text": "C · Teil 1",
+    "sub": "zweite Hälfte"
+   },
+   {
+    "t": "p",
+    "text": "Achtung beim Wechsel **D → Dm**: nur Saite 1 geht von Bund 2 auf Bund 1."
+   },
+   {
+    "t": "mono",
+    "text": "        D                 Dm                C                 Am                C\ne (1) |---------2-------|---------1-------|---------0-------|---------0-------|---------0-------|\nB (2) |-----3-------3---|-----3-------3---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-0---------------|-0---------------|-----------------|-----------------|-----------------|\nA (5) |-----------------|-----------------|-3---------------|-0---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        Dm                Am                C                 Dm                F                 Am                Dm                Am                C\ne (1) |---------1-------|---------0-------|---------0-------|---------1-------|---------1-------|---------0-------|---------1-------|---------0-------|---------0-------|\nB (2) |-----3-------3---|-----1-------1---|-----1-------1---|-----3-------3---|-----1-------1---|-----1-------1---|-----3-------3---|-----1-------1---|-----1-------1---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-0---------------|-----------------|-----------------|-0---------------|-3---------------|-----------------|-0---------------|-----------------|-----------------|\nA (5) |-----------------|-0---------------|-3---------------|-----------------|-----------------|-0---------------|-----------------|-0---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "D · Teil 2",
+    "sub": "erste Hälfte"
+   },
+   {
+    "t": "p",
+    "text": "Gleiches Muster, startet diesmal auf Am."
+   },
+   {
+    "t": "mono",
+    "text": "        Am                C                 Dm                F                 C                 Am                C                 F\ne (1) |---------0-------|---------0-------|---------1-------|---------1-------|---------0-------|---------0-------|---------0-------|---------1-------|\nB (2) |-----1-------1---|-----1-------1---|-----3-------3---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-0---------------|-3---------------|-----------------|-----------------|-----------------|-3---------------|\nA (5) |-0---------------|-3---------------|-----------------|-----------------|-3---------------|-0---------------|-3---------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        C                 Am                C                 F                 C                 Am                C\ne (1) |---------0-------|---------0-------|---------0-------|---------1-------|---------0-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-----------------|-----------------|-3---------------|-----------------|-----------------|-----------------|\nA (5) |-3---------------|-0---------------|-3---------------|-----------------|-3---------------|-0---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "E · Teil 2",
+    "sub": "zweite Hälfte"
+   },
+   {
+    "t": "p",
+    "text": "Den letzten C ausklingen lassen."
+   },
+   {
+    "t": "mono",
+    "text": "        D                 Dm                F                 C                 Dm                C\ne (1) |---------2-------|---------1-------|---------1-------|---------0-------|---------1-------|---------0-------|\nB (2) |-----3-------3---|-----3-------3---|-----1-------1---|-----1-------1---|-----3-------3---|-----1-------1---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-0---------------|-0---------------|-3---------------|-----------------|-0---------------|-----------------|\nA (5) |-----------------|-----------------|-----------------|-3---------------|-----------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        Dm                F                 C                 Dm                Am                C                 C\ne (1) |---------1-------|---------1-------|---------0-------|---------1-------|---------0-------|---------0-------|---------0-------|\nB (2) |-----3-------3---|-----1-------1---|-----1-------1---|-----3-------3---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|---0---0---0---0-|\nD (4) |-0---------------|-3---------------|-----------------|-0---------------|-----------------|-----------------|-----------------|\nA (5) |-----------------|-----------------|-3---------------|-----------------|-0---------------|-3---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Teil 1",
+      "B, dann C"
+     ],
+     [
+      "Teil 2",
+      "D, dann E"
+     ],
+     [
+      "Schluss",
+      "C ausklingen lassen"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Original-Stimmung",
+    "sub": "F A C G C E"
    },
    {
     "t": "p",
@@ -1187,8 +1563,13 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking in den ruhigen Teilen, treibende Anschläge ab Strophe 3. Das Zupfmuster ist mein Vorschlag passend zu den Akkorden, nicht Ton für Ton die Aufnahme."
+   },
+   {
     "t": "h",
-    "text": "Griffe"
+    "text": "A · Intro, Strophe, Zwischenspiel",
+    "sub": "Bm – D – G"
    },
    {
     "t": "chords",
@@ -1232,7 +1613,79 @@
    },
    {
     "t": "p",
-    "text": "Bm und F#m sind Barrés. Einstieg: **Bm7 (x20202)** statt Bm."
+    "text": "Bm ist ein Barré, Einstieg: **Bm7 (x20202)**. Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: Bm = Saite 5, D = Saite 4, G = Saite 6."
+   },
+   {
+    "t": "mono",
+    "text": "        Bm                D                 G\ne (1) |---------2-------|---------2-------|---------3-------|\nB (2) |-----3-------3---|-----3-------3---|-----0-------0---|\nG (3) |---4---4---4---4-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-0---------------|-----------------|\nA (5) |-2---------------|-----------------|-----------------|\nE (6) |-----------------|-----------------|-3---------------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Ende der Strophe",
+    "sub": "2× spielen"
+   },
+   {
+    "t": "p",
+    "text": "Statt Bm jetzt **A**, Bass auf Saite 5 leer."
+   },
+   {
+    "t": "mono",
+    "text": "        A                 D                 G\ne (1) |---------0-------|---------2-------|---------3-------|\nB (2) |-----2-------2---|-----3-------3---|-----0-------0---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-0---------------|-----------------|\nA (5) |-0---------------|-----------------|-----------------|\nE (6) |-----------------|-----------------|-3---------------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Strophe 3 und 4",
+    "sub": "lauter, angeschlagen"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal. Strophe 3 bleibt bei Bm – D – G:"
+   },
+   {
+    "t": "mono",
+    "text": "        Bm                D                 G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-3---3-3---3-3-3-|\nB (2) |-3---3-3---3-3-3-|-3---3-3---3-3-3-|-0---0-0---0-0-0-|\nG (3) |-4---4-4---4-4-4-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nD (4) |-4---4-4---4-4-4-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-----------------|-2---2-2---2-2-2-|\nE (6) |-----------------|-----------------|-3---3-3---3-3-3-|"
+   },
+   {
+    "t": "p",
+    "text": "Danach kommt **F#m** statt D (Barré, 2. Bund):"
+   },
+   {
+    "t": "mono",
+    "text": "        Bm                F#m               G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-3---3-3---3-3-3-|\nB (2) |-3---3-3---3-3-3-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nG (3) |-4---4-4---4-4-4-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nD (4) |-4---4-4---4-4-4-|-4---4-4---4-4-4-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-4---4-4---4-4-4-|-2---2-2---2-2-2-|\nE (6) |-----------------|-2---2-2---2-2-2-|-3---3-3---3-3-3-|"
+   },
+   {
+    "t": "p",
+    "text": "Ganz am Ende nur noch:"
+   },
+   {
+    "t": "mono",
+    "text": "        Bm                G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-2---2-2---2-2-2-|-3---3-3---3-3-3-|\nB (2) |-3---3-3---3-3-3-|-0---0-0---0-0-0-|\nG (3) |-4---4-4---4-4-4-|-0---0-0---0-0-0-|\nD (4) |-4---4-4---4-4-4-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|\nE (6) |-----------------|-3---3-3---3-3-3-|"
+   },
+   {
+    "t": "h",
+    "text": "D · Akustik-Version, Zupfmuster",
+    "sub": "andere Stimmung: D A D F# A D"
+   },
+   {
+    "t": "p",
+    "text": "Umstimmen von Standard: 6 E→D, 5 bleibt A, 4 bleibt D, 3 G→F#, 2 B→A, 1 E→D. Folge: **Bass – 2 – 3**, Saite 2 und 3 immer leer. Nur der Bass wandert: Saite 5 Bund **2 → 0 → 5**, dann Saite 6 **0 → 5**."
+   },
+   {
+    "t": "mono",
+    "text": "D  (1) |-------------------------|---------------------|\nA  (2) |---0-----0-----0-----0---|---0-----0-----0-----|\nF# (3) |-----0-----0-----0-----0-|-----0-----0-----0---|\nD  (4) |-------------------------|---------------------|\nA  (5) |-2-----0-----5-----------|---------------------|\nD  (6) |-------------------0-----|-5-----5-----5-----5-|"
+   },
+   {
+    "t": "h",
+    "text": "E · Akustik-Version, lauter Teil",
+    "sub": "Stimmung wie D, angeschlagen"
+   },
+   {
+    "t": "p",
+    "text": "Vier Griffe auf den oberen fünf Saiten, Saite 1 bis 3 bleiben leer. Saite 6 nicht mitspielen."
+   },
+   {
+    "t": "mono",
+    "text": "D  (1) |-0-----0-----0-----0-----|\nA  (2) |-0-----0-----0-----0-----|\nF# (3) |-0-----0-----0-----0-----|\nD  (4) |-4-----2-----4-----4-----|\nA  (5) |-2-----0-----5-----5-----|\nD  (6) |-------------------------|"
    },
    {
     "t": "h",
@@ -1243,39 +1696,32 @@
     "rows": [
      [
       "Intro",
-      "| Bm | D | G | ×2"
+      "A ×2"
      ],
      [
       "Strophe 1 + 2",
-      "| Bm | D | G | … Ende: | A | D | G | ×2"
+      "A, am Ende B ×2"
      ],
      [
       "Zwischenspiel",
-      "| Bm | D | G | ×2"
+      "A ×2"
      ],
      [
       "Strophe 3",
-      "| Bm | D | G |"
+      "C, Bm – D – G"
      ],
      [
       "Zwischenspiel",
-      "| Bm | F#m | G | ×2"
+      "C, Bm – F#m – G ×2"
      ],
      [
       "Strophe 4 + Outro",
-      "| Bm | F#m | G | … Ende: | Bm | G |"
+      "C, Bm – F#m – G, Ende Bm – G"
+     ],
+     [
+      "Akustik-Version",
+      "D durchgehend, im lauten Teil E"
      ]
-    ]
-   },
-   {
-    "t": "h",
-    "text": "Anschlag"
-   },
-   {
-    "t": "list",
-    "items": [
-     "Treibend: ↓ ↓↑ ↑↓↑ oder Achtel",
-     "Ab der 3. Strophe wird es lauter, kräftiger anschlagen"
     ]
    },
    {
@@ -1289,7 +1735,7 @@
     "url": "https://www.youtube.com/results?search_query=Movements+Losing+Fight+guitar+tutorial"
    }
   ],
-  "note": "Akkorde nach guitartabsexplorer.com (Movements – Losing Fight). Die zweite Gitarre spielt im Intro ein Einzelton-Riff, das ist hier noch nicht ausgeschrieben.",
+  "note": "Akkorde nach guitartabsexplorer.com (Movements – Losing Fight), Akustik-Teile D und E nach dem Tab dort (Losing Fight Acoustic). Das Lead-Riff der zweiten Gitarre ist noch nicht ausgeschrieben.",
   "createdAt": "2026-12-14T21:00:00Z"
  },
  {
@@ -1313,9 +1759,13 @@
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Alle Bünde gelten **ab dem Capo** (1. Bund, 0 = Capo-Bund). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking oder Anschläge. **Noch unvollständig:** die Griffe sind belegt, die genaue Reihenfolge im Song nicht. Die Tabs hier sind Übungen mit den richtigen Griffen."
+   },
+   {
     "t": "h",
-    "text": "Griffe",
-    "sub": "Capo 1"
+    "text": "A · Übung, C und Csus2",
+    "sub": "der Wechsel, der den Klang macht"
    },
    {
     "t": "chords",
@@ -1349,30 +1799,79 @@
    },
    {
     "t": "p",
-    "text": "Diese Griffe nennt Yousician für den Song (Standard, Capo 1). Die genaue Reihenfolge pro Teil steht dort nicht. Wechsel **C ↔ Csus2**: nur den Mittelfinger von der D-Saite nehmen."
+    "text": "Nur den Mittelfinger von **Saite 4** nehmen, der Rest bleibt liegen. Zupffolge: **5 – 4 – 3 – 2**, dann noch einmal, damit man den Wechsel hört."
+   },
+   {
+    "t": "mono",
+    "text": "        C                 Csus2\ne (1) |-----------------|-----------------|\nB (2) |-------1-------1-|-------1-------1-|\nG (3) |-----0-------0---|-----0-------0---|\nD (4) |---2-------2-----|---0-------0-----|\nA (5) |-3-------3-------|-3-------3-------|\nE (6) |-----------------|-----------------|"
    },
    {
     "t": "h",
-    "text": "Aufbau"
+    "text": "B · Übung, G, Em und D",
+    "sub": "gezupft"
    },
    {
-    "t": "list",
-    "items": [
-     "Intro",
-     "Strophe 1 (wie Intro-Riff)",
-     "Refrain",
-     "Strophe 2",
-     "Refrain",
-     "Outro mit Flageoletts, langsam auslaufen"
+    "t": "p",
+    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: G und Em = Saite 6, D = Saite 4."
+   },
+   {
+    "t": "mono",
+    "text": "        G                 Em                D\ne (1) |---------3-------|---------0-------|---------2-------|\nB (2) |-----0-------0---|-----0-------0---|-----3-------3---|\nG (3) |---0---0---0---0-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-0---------------|\nA (5) |-----------------|-----------------|-----------------|\nE (6) |-3---------------|-0---------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Übung, alle Griffe",
+    "sub": "angeschlagen, für den Refrain"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal."
+   },
+   {
+    "t": "mono",
+    "text": "        C                 G                 Em                D\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|-3---3-3---3-3-3-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|\nB (2) |-1---1-1---1-1-1-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-3---3-3---3-3-3-|\nG (3) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|\nD (4) |-2---2-2---2-2-2-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nA (5) |-3---3-3---3-3-3-|-2---2-2---2-2-2-|-2---2-2---2-2-2-|-----------------|\nE (6) |-----------------|-3---3-3---3-3-3-|-0---0-0---0-0-0-|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "Riff, Akkorde noch offen"
+     ],
+     [
+      "Strophe 1",
+      "wie Intro"
+     ],
+     [
+      "Refrain",
+      "Akkorde noch offen"
+     ],
+     [
+      "Strophe 2",
+      "wie Strophe 1"
+     ],
+     [
+      "Refrain",
+      "wiederholen"
+     ],
+     [
+      "Outro",
+      "Flageoletts, langsam auslaufen"
+     ]
     ]
    },
    {
     "t": "h",
-    "text": "Original-Tab"
+    "text": "Original-Stimmung",
+    "sub": "C# G# D# G# C D#"
    },
    {
     "t": "p",
-    "text": "Der Riff-Tab auf e-chords.com ist in einer tieferen Stimmung (C# G# D# G# C D#) geschrieben. Den schreibe ich dir gern aus einem Video sauber aus."
+    "text": "Der Riff-Tab auf e-chords.com ist in dieser tieferen Stimmung geschrieben und hier noch nicht ausgeschrieben."
    },
    {
     "t": "h",
@@ -1405,14 +1904,18 @@
   ],
   "capo": "",
   "key": "e-Moll (Griffbild)",
-  "tempo": "ca. 107 BPM",
+  "tempo": "~107",
   "kind": "tab",
   "images": [],
   "blocks": [
    {
+    "t": "p",
+    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im lauten Teil Anschläge. Das Zupfmuster ist mein Vorschlag passend zu den Akkorden, nicht Ton für Ton die Aufnahme."
+   },
+   {
     "t": "h",
-    "text": "Griffe",
-    "sub": "4 offene Akkorde, kein Barré"
+    "text": "A · Intro und Strophe",
+    "sub": "gezupft, C – G – Am – Em"
    },
    {
     "t": "chords",
@@ -1446,7 +1949,41 @@
    },
    {
     "t": "p",
-    "text": "Alles offene Griffe, also gut machbar. Tipp für die schnellen Wechsel in der Strophe: Bei **C → G → Am** bleibt der Ringfinger fast an derselben Stelle, und **Am → Em** ist nur ein kleines Umsetzen."
+    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Basssaite mit dem Daumen: C und Am = Saite 5, G und Em = Saite 6."
+   },
+   {
+    "t": "mono",
+    "text": "        C                 G                 Am                Em\ne (1) |---------0-------|---------3-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----0-------0---|-----1-------1---|-----0-------0---|\nG (3) |---0---0---0---0-|---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-----------------|-----------------|-----------------|\nA (5) |-3---------------|-----------------|-0---------------|-----------------|\nE (6) |-----------------|-3---------------|-----------------|-0---------------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Refrain",
+    "sub": "angeschlagen"
+   },
+   {
+    "t": "p",
+    "text": "Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal. Dreimal Em – C – D, beim vierten Mal zurück auf C."
+   },
+   {
+    "t": "mono",
+    "text": "        Em                C                 D\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|\nB (2) |-0---0-0---0-0-0-|-1---1-1---1-1-1-|-3---3-3---3-3-3-|\nG (3) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|\nD (4) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-3---3-3---3-3-3-|-----------------|\nE (6) |-0---0-0---0-0-0-|-----------------|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        Em                C                 D                 C\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nB (2) |-0---0-0---0-0-0-|-1---1-1---1-1-1-|-3---3-3---3-3-3-|-1---1-1---1-1-1-|\nG (3) |-0---0-0---0-0-0-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nD (4) |-2---2-2---2-2-2-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|\nA (5) |-2---2-2---2-2-2-|-3---3-3---3-3-3-|-----------------|-3---3-3---3-3-3-|\nE (6) |-0---0-0---0-0-0-|-----------------|-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "C · Schluss",
+    "sub": "3× spielen"
+   },
+   {
+    "t": "p",
+    "text": "Zwei Takte C, dann Em und D je einen halben Takt."
+   },
+   {
+    "t": "mono",
+    "text": "        C                 C                 Em      D\ne (1) |---------0-------|---------0-------|-----------------|\nB (2) |-----1-------1---|-----1-------1---|-----0-------3---|\nG (3) |---0---0---0---0-|---0---0---0---0-|---0---0---2---2-|\nD (4) |-----------------|-----------------|---------0-------|\nA (5) |-3---------------|-3---------------|-----------------|\nE (6) |-----------------|-----------------|-0---------------|"
    },
    {
     "t": "h",
@@ -1457,19 +1994,19 @@
     "rows": [
      [
       "Intro",
-      "| C | G | Am | Em |"
+      "A"
      ],
      [
-      "Strophe 1+2",
-      "| C | G | Am | Em | ×4 (jede Zeile gleich, Wechsel recht schnell)"
+      "Strophe 1 + 2",
+      "A ×4"
      ],
      [
       "Refrain",
-      "| Em | C | D | Em | C | D | Em | C | D | Em | C | D | C |"
+      "B: erste Zeile ×3, dann zweite Zeile"
      ],
      [
       "Schluss",
-      "| C | C | Em D | ×3, dann ohne Akkorde (nur Gesang)"
+      "C ×3, dann nur Gesang"
      ],
      [
       "Outro",
@@ -1479,27 +2016,17 @@
    },
    {
     "t": "h",
-    "text": "Anschlag"
-   },
-   {
-    "t": "p",
-    "text": "Im Original wird **gezupft** (Fingerpicking); einen ausgeschriebenen Zupf-Tab gibt es frei online nicht. Zum Einstieg geht ein ruhiger Schlagrhythmus:"
-   },
-   {
-    "t": "mono",
-    "text": "1 + 2 + 3 + 4 +\nD   D U   U D U"
-   },
-   {
-    "t": "p",
-    "text": "Wer zupfen mag: Grundton mit dem Daumen, dann G-, H- und hohe E-Saite nacheinander (z. B. bei C: A–G–H–E–H–G)."
-   },
-   {
-    "t": "h",
-    "text": "Stimmung, ehrlich gesagt"
+    "text": "Stimmung, ehrlich gesagt",
+    "sub": "noch nicht geprüft"
    },
    {
     "t": "p",
     "text": "Die Akkordblätter sind in Standard-Stimmung. Eine automatische Erkennung (ChordU) hört das Original aber in **d-Moll**, also einen Ganzton tiefer. Gut möglich, dass die Band einen Ganzton tiefer stimmt (D G C F A D). Zum Mitspielen mit der Aufnahme dann alle Saiten einen Ganzton runter, die Griffe bleiben gleich. Ohne Aufnahme einfach Standard lassen. Das ist noch nicht geprüft."
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "YouTube"
    },
    {
     "t": "link",
