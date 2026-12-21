@@ -18,3 +18,13 @@ Laras Gitarren-App: Stimmgerät mit Mikrofon + Tabs. Läuft als installierbare W
    {"t":"chords","items":[{"name":"A","frets":"x02220","fingers":"--123-","barre":{"fret":2,"from":5,"to":1}}]},
    {"t":"link","text":"YouTube-Tutorial","url":"https://…"}]}
 ```
+
+## Aufbau eines Tabs (Vorlage: Old Pine von Ben Howard)
+
+Alle Tabs folgen demselben Schema, neue bitte auch:
+
+1. Einleitung (`p`): Capo-Hinweis, Saitennummern, Technik
+2. Teile mit Buchstaben (`h`): „A · Intro“, „B · Strophe“, „C · Refrain“ …
+3. In jedem Teil: kurze Anleitung mit **Zupffolge** oder Anschlag, dann ein Tab (`mono`) mit allen 6 Saiten, beschriftet `e (1) |` bis `E (6) |`. Griffbilder (`chords`) stehen im ersten Teil, der sie braucht.
+4. „Ablauf“ (`table`): welcher Teil wann kommt, mit Verweis auf die Buchstaben
+5. Optional Stimmung und Tutorial-Link; Quellen, Schätzungen und Lücken ehrlich in `note` oder im Text nennen
