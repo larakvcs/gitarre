@@ -196,14 +196,14 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--tinte);color:var(--papier);padding:12px 18px;font-weight:700;z-index:30}
 .toast[hidden]{display:none}
 
-/* Filterleiste: volle Breite, gleich breite Stimmungen, Sortieren als ein schwarzes Feld */
-.filterrow{align-items:flex-start}
-.filterrow .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px}
-.filterrow .chips .chip{width:100%;min-width:0}
-.filterrow .chips .chip,.filterrow .chips .chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
-.filterrow .chips .chip{display:grid}
-.sort{align-self:flex-start}
-.sortbtn{height:57px;min-height:57px;width:57px;flex:none;display:grid;background:var(--tinte);color:var(--papier);border-color:var(--tinte)}
+/* Filterleiste: Sortieren und Stimmungen fließen gemeinsam, jede Reihe füllt die volle Breite (links und rechts bündig) */
+.filterrow{flex-wrap:wrap;align-items:stretch}
+.filterrow .chips{display:contents}
+.filterrow .chips .chip{flex:1 1 auto;min-width:0;max-width:100%;min-height:44px;padding:5px 10px;font-size:13px;line-height:1.2}
+.filterrow .chips .chip span{font-size:11.5px}
+@media(max-width:560px){.filterrow .chips .chip{min-width:26%}} /* am Handy höchstens drei Stimmungen pro Reihe */
+.filterrow .chips .chip,.filterrow .chips .chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sortbtn{height:100%;min-height:44px;width:44px;flex:none;background:var(--tinte);color:var(--papier);border-color:var(--tinte)}
 .sortbtn[aria-expanded=true]{background:var(--akzent);color:var(--tinte);border-color:var(--tinte)}
 
 html{-webkit-tap-highlight-color:transparent}
