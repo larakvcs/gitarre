@@ -19,12 +19,15 @@ Laras Gitarren-App: Stimmgerät mit Mikrofon + Tabs. Läuft als installierbare W
    {"t":"link","text":"YouTube-Tutorial","url":"https://…"}]}
 ```
 
-## Aufbau eines Tabs (Vorlage: Old Pine von Ben Howard)
+## Aufbau eines Tabs
 
-Alle Tabs folgen demselben Schema, neue bitte auch:
+Alle Tabs haben genau diese Reihenfolge, neue bitte auch:
 
-1. Einleitung (`p`): Capo-Hinweis, Saitennummern, Technik
-2. Teile mit Buchstaben (`h`): „A · Intro“, „B · Strophe“, „C · Refrain“ …
-3. In jedem Teil: kurze Anleitung mit **Zupffolge** oder Anschlag, dann ein Tab (`mono`) mit allen 6 Saiten, beschriftet `e (1) |` bis `E (6) |`. Griffbilder (`chords`) stehen im ersten Teil, der sie braucht.
-4. „Ablauf“ (`table`): welcher Teil wann kommt, mit Verweis auf die Buchstaben
-5. Optional Stimmung und Tutorial-Link; Quellen, Schätzungen und Lücken ehrlich in `note` oder im Text nennen
+1. Einleitung (`p`): Capo-Hinweis, Saitennummern, Technik, was belegt und was Vorschlag ist
+2. „Griffe“ (`h`): alle Griffbilder des Songs in einem `chords`-Block, danach Grifftipps. Bei anderer Stimmung steht hier zuerst die Umstimm-Tabelle
+3. „Zupfmuster und Anschlag“ (`h`): **Zupffolge** und/oder Anschlag mit Zählweise, je Muster ein Beispieltakt (`mono`: Akkord, Zählzeile, Pfeile, 6 Saiten)
+4. „Ablauf“ (`h` + `table`): alle Songteile in Reihenfolge mit Buchstabe, Wiederholungen und Akkordfolge
+5. Teile mit Buchstaben (`h`): „A · Intro“, „B · Strophe“, „C · Refrain“ …, je eine kurze Anleitung und ein Tab (`mono`) mit allen 6 Saiten, beschriftet `e (1) |` bis `E (6) |`. Der Akkordname steht genau über seiner ersten Note, bei zwei Akkorden im Takt kommt der zweite auf die 3
+6. Optional: leichte Variante, Original-Stimmung, zuletzt „Tutorials zum Mitspielen“ (`link`)
+
+Quellen, Schätzungen und Lücken stehen ehrlich in `note`, `quelle` (Haupt-Link) und `status` („teilweise“ oder „Geschätzt“). Nichts erfinden: Was keine Quelle belegt, heißt im Tab „Vorschlag“, „geschätzt“ oder „offen“.
