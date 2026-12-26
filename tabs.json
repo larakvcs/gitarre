@@ -2373,86 +2373,156 @@
   "id": "navy-blue-the-story-so-far",
   "title": "Navy Blue",
   "artist": "The Story So Far",
-  "tuning": "E A D G B E",
-  "tuningName": "Standard",
+  "tuning": "F A C G C E",
+  "tuningName": "Navy Blue",
   "tuningNotes": [
-   "E2",
+   "F2",
    "A2",
-   "D3",
+   "C3",
    "G3",
-   "B3",
+   "C4",
    "E4"
   ],
   "capo": "",
   "key": "C-Dur",
-  "tempo": "~115",
+  "tempo": "115",
   "kind": "tab",
   "images": [],
   "blocks": [
    {
     "t": "p",
-    "text": "Ohne Capo, Bünde ganz normal gezählt (0 = leere Saite). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking. Das ist eine Akkord-Version zum Einstieg. Das Zupfmuster und die Länge der Akkorde (ein Takt pro Akkord) sind ein **Vorschlag**, nicht Ton für Ton die Aufnahme."
+    "text": "Der Song hat eine **eigene Stimmung: F A C G C E** (tief → hoch), **ohne Capo**, und steht im **3/4-Takt**. Saite 1 = hohe E-Saite, 6 = tiefe Saite (jetzt F). Technik: Fingerpicking, alles klingen lassen. Stimmung, Takt, Tempo, Akkordfolge und Ablauf sind nach dem Songsterr-Tab. Das Zupfmuster ist eine **vereinfachte Übungsfassung**: Die kleine Melodie auf Saite 1 und die Slides stehen im verlinkten Original-Tab."
    },
    {
     "t": "h",
     "text": "Griffe"
    },
    {
+    "t": "table",
+    "rows": [
+     [
+      "Saite 6",
+      "E → F (1 Halbton hoch)"
+     ],
+     [
+      "Saite 5",
+      "A bleibt"
+     ],
+     [
+      "Saite 4",
+      "D → C (1 Ganzton runter)"
+     ],
+     [
+      "Saite 3",
+      "G bleibt"
+     ],
+     [
+      "Saite 2",
+      "B → C (1 Halbton hoch)"
+     ],
+     [
+      "Saite 1",
+      "E bleibt"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Saite 6 und 2 werden **höher** gestimmt, also langsam drehen. Schonender für die Saiten: **E G# B F# B D#** mit Capo im 1. Bund, das klingt genau gleich."
+   },
+   {
     "t": "chords",
     "items": [
      {
+      "name": "C/G",
+      "frets": "2xx000",
+      "fingers": "1-----",
+      "sub": "Strophe"
+     },
+     {
+      "name": "Am7",
+      "frets": "x0x000",
+      "fingers": "------",
+      "sub": "Strophe, alles leer"
+     },
+     {
       "name": "C",
-      "frets": "x32010",
-      "fingers": "-32-1-"
+      "frets": "x3x000",
+      "fingers": "-1----",
+      "sub": "Strophe"
      },
      {
-      "name": "Am",
-      "frets": "x02210",
-      "fingers": "--231-"
+      "name": "D7sus",
+      "frets": "xx2000",
+      "fingers": "--1---",
+      "sub": "Strophe"
      },
      {
-      "name": "F",
-      "frets": "xx3211",
-      "fingers": "--3211",
-      "sub": "kleine Form"
+      "name": "Fadd9",
+      "frets": "0xx005",
+      "fingers": "-----4",
+      "sub": "Strophe und Fill"
      },
      {
-      "name": "Dm",
-      "frets": "xx0231",
-      "fingers": "---231"
+      "name": "Dsus7",
+      "frets": "xx2203",
+      "fingers": "--23-4",
+      "sub": "Refrain"
      },
      {
-      "name": "D",
-      "frets": "xx0232",
-      "fingers": "---132"
+      "name": "Dm7",
+      "frets": "xx2201",
+      "fingers": "--23-1",
+      "sub": "Refrain"
      },
      {
-      "name": "G",
-      "frets": "320003",
-      "fingers": "21---3"
+      "name": "Dm9",
+      "frets": "xx2200",
+      "fingers": "--23--",
+      "sub": "Refrain"
+     },
+     {
+      "name": "Fadd9 hoch",
+      "frets": "xx5005",
+      "fingers": "--3--4",
+      "sub": "Refrain"
+     },
+     {
+      "name": "Am11",
+      "frets": "x0x020",
+      "fingers": "----1-",
+      "sub": "Refrain"
+     },
+     {
+      "name": "Am11 mit g",
+      "frets": "x0x023",
+      "fingers": "----12",
+      "sub": "Refrain, letzter Takt"
+     },
+     {
+      "name": "Schluss",
+      "frets": "xxx043",
+      "fingers": "----21",
+      "sub": "Ende von Fill und Outro"
      }
     ]
    },
    {
     "t": "p",
-    "text": "**C → Am:** Zeige- und Mittelfinger bleiben liegen, nur der Ringfinger wandert von Saite 5 auf Saite 3. **D → Dm:** Bei Saite 1 von Bund 2 auf Bund 1 wechseln, die Töne auf Saite 2 und 3 bleiben gleich. **F:** Der Zeigefinger drückt Saite 1 und 2 zusammen."
+    "text": "In der Strophe greifst du höchstens **einen Finger**, der Rest klingt leer. Die Akkordnamen sind aus den Tönen abgeleitet, die Fingersätze ein **Vorschlag**."
    },
    {
     "t": "h",
     "text": "Zupfmuster und Anschlag",
-    "sub": "Vorschlag"
+    "sub": "vereinfacht"
    },
    {
     "t": "p",
-    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**. Gleichmäßige Achtel, gezählt **1 und 2 und 3 und 4 und**. Basssaite mit dem Daumen: C und Am = Saite 5, F, Dm und D = Saite 4."
+    "text": "Zupffolge pro Takt: **Basssaite – 3 – 2 – 3 – 1 – 2**. Gleichmäßige Achtel, gezählt **1 und 2 und 3 und**. Den Bass spielt der Daumen, je nach Griff auf Saite 6, 5 oder 4. Einen Anschlag gibt es nicht, der Song ist gezupft."
    },
    {
     "t": "mono",
-    "text": "        C\n        1 + 2 + 3 + 4 +\ne (1) |---------0-------|\nB (2) |-----1-------1---|\nG (3) |---0---0---0---0-|\nD (4) |-----------------|\nA (5) |-3---------------|\nE (6) |-----------------|"
-   },
-   {
-    "t": "p",
-    "text": "Ein Anschlagmuster brauchst du hier nicht, das Original ist gezupft. Nur das G vor dem Zwischenspiel streichst du einmal an und lässt es klingen."
+    "text": "        C/G\n        1 + 2 + 3 +\ne (1) |---------0---|\nc (2) |-----0-----0-|\nG (3) |---0---0-----|\nC (4) |-------------|\nA (5) |-------------|\nF (6) |-2-----------|"
    },
    {
     "t": "h",
@@ -2462,193 +2532,115 @@
     "t": "table",
     "rows": [
      [
-      "Intro",
-      "A",
-      "C – Am – C – F – F"
+      "Intro + Strophe 1",
+      "A ×4",
+      "C/G – Am7 – C – D7sus – Fadd9 (4 Takte)"
      ],
      [
-      "Strophe 1",
-      "B",
-      "C – Am – C – F – C – F – C – Am – C – F – C – Am – C"
+      "Refrain",
+      "B ×2",
+      "Dsus7 – Dm7 – Fadd9 hoch – Am11 – Dsus7 – Dm9 – Am11 – Am11 mit g"
      ],
      [
-      "Refrain 1",
+      "Fill",
       "C",
-      "D – Dm – C – Am – C, Dm – Am – C, Dm – F – Am – Dm – Am – C"
+      "Fadd9 (4 Takte), endet auf dem Schlussgriff"
      ],
      [
-      "Zwischenspiel",
+      "Intro + Strophe 2",
+      "A ×4",
+      "wie Strophe 1"
+     ],
+     [
+      "Refrain",
+      "B ×2",
+      "wie oben"
+     ],
+     [
+      "Outro",
       "D",
-      "G halten, dann Am – C – Dm – F"
-     ],
-     [
-      "Strophe 2",
-      "E",
-      "C – Am – C – F – C – Am – C – F – C – Am – C"
-     ],
-     [
-      "Refrain 2",
-      "F",
-      "D – Dm – F – C – Dm – C, Dm – F – C – Dm – Am – C"
-     ],
-     [
-      "Schluss",
-      "Ende von F",
-      "C noch ein paar Takte weiter, dann ausklingen lassen"
+      "Fadd9, langsamer werden, Schlussgriff ausklingen lassen"
      ]
     ]
    },
    {
+    "t": "h",
+    "text": "A · Intro und Strophe",
+    "sub": "8 Takte, 4× spielen"
+   },
+   {
     "t": "p",
-    "text": "**Offen:** Die Akkordblätter nennen keine Taktzahlen. Die Namen Strophe und Refrain sind aus dem Vergleich mit anderen Tabs zugeordnet. Die letzten zwei Akkorde von Strophe 1 (Am – C) stehen nicht in jeder Quelle."
+    "text": "Ein Griff pro Takt, dann vier Takte Fadd9. Achte darauf, wie der Bass wandert: Saite 6, zweimal Saite 5, Saite 4, wieder Saite 6."
+   },
+   {
+    "t": "mono",
+    "text": "        C/G           Am7           C             D7sus\ne (1) |---------0---|---------0---|---------0---|---------0---|\nc (2) |-----0-----0-|-----0-----0-|-----0-----0-|-----0-----0-|\nG (3) |---0---0-----|---0---0-----|---0---0-----|---0---0-----|\nC (4) |-------------|-------------|-------------|-2-----------|\nA (5) |-------------|-0-----------|-3-----------|-------------|\nF (6) |-2-----------|-------------|-------------|-------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        Fadd9         Fadd9         Fadd9         Fadd9\ne (1) |---------5---|---------5---|---------5---|---------5---|\nc (2) |-----0-----0-|-----0-----0-|-----0-----0-|-----0-----0-|\nG (3) |---0---0-----|---0---0-----|---0---0-----|---0---0-----|\nC (4) |-------------|-------------|-------------|-------------|\nA (5) |-------------|-------------|-------------|-------------|\nF (6) |-0-----------|-0-----------|-0-----------|-0-----------|"
    },
    {
     "t": "h",
-    "text": "A · Intro",
-    "sub": "gezupft"
+    "text": "B · Refrain",
+    "sub": "8 Takte, 2× spielen"
    },
    {
     "t": "p",
-    "text": "Ein Akkord pro Takt, F spielst du zweimal."
+    "text": "Im ersten Wechsel bleiben die Finger auf Saite 4 und 3 liegen, nur Saite 1 ändert sich."
    },
    {
     "t": "mono",
-    "text": "        C                 Am                C                 F\ne (1) |---------0-------|---------0-------|---------0-------|---------1-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-3---------------|\nA (5) |-3---------------|-0---------------|-3---------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
+    "text": "        Dsus7         Dm7           Fadd9 hoch    Am11\ne (1) |---------3---|---------1---|---------5---|---------0---|\nc (2) |-----0-----0-|-----0-----0-|-----0-----0-|-----2-----2-|\nG (3) |---2---2-----|---2---2-----|---0---0-----|---0---0-----|\nC (4) |-2-----------|-2-----------|-5-----------|-------------|\nA (5) |-------------|-------------|-------------|-0-----------|\nF (6) |-------------|-------------|-------------|-------------|"
    },
    {
     "t": "mono",
-    "text": "        F\ne (1) |---------1-------|\nB (2) |-----1-------1---|\nG (3) |---2---2---2---2-|\nD (4) |-3---------------|\nA (5) |-----------------|\nE (6) |-----------------|"
+    "text": "        Dsus7         Dm9           Am11          Am11 mit g\ne (1) |---------3---|---------0---|---------0---|---------3---|\nc (2) |-----0-----0-|-----0-----0-|-----2-----2-|-----2-----2-|\nG (3) |---2---2-----|---2---2-----|---0---0-----|---0---0-----|\nC (4) |-2-----------|-2-----------|-------------|-------------|\nA (5) |-------------|-------------|-0-----------|-0-----------|\nF (6) |-------------|-------------|-------------|-------------|"
    },
    {
     "t": "h",
-    "text": "B · Strophe 1",
-    "sub": "gezupft"
+    "text": "C · Fill",
+    "sub": "4 Takte"
    },
    {
     "t": "p",
-    "text": "Gleiches Muster, ein Akkord pro Takt."
+    "text": "Weiter auf Fadd9. Im letzten Takt kommt der Schlussgriff im Original erst auf die 3, hier steht er vereinfacht am Taktanfang."
    },
    {
     "t": "mono",
-    "text": "        C                 Am                C                 F\ne (1) |---------0-------|---------0-------|---------0-------|---------1-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-3---------------|\nA (5) |-3---------------|-0---------------|-3---------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C                 F                 C                 Am\ne (1) |---------0-------|---------1-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-3---------------|-----------------|-----------------|\nA (5) |-3---------------|-----------------|-3---------------|-0---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C                 F                 C                 Am\ne (1) |---------0-------|---------1-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-3---------------|-----------------|-----------------|\nA (5) |-3---------------|-----------------|-3---------------|-0---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C\ne (1) |---------0-------|\nB (2) |-----1-------1---|\nG (3) |---0---0---0---0-|\nD (4) |-----------------|\nA (5) |-3---------------|\nE (6) |-----------------|"
+    "text": "        Fadd9         Fadd9         Fadd9         Schluss\ne (1) |---------5---|---------5---|---------5---|-3-----------|\nc (2) |-----0-----0-|-----0-----0-|-----0-----0-|-4-----------|\nG (3) |---0---0-----|---0---0-----|---0---0-----|-0-----------|\nC (4) |-------------|-------------|-------------|-------------|\nA (5) |-------------|-------------|-------------|-------------|\nF (6) |-0-----------|-0-----------|-0-----------|-------------|"
    },
    {
     "t": "h",
-    "text": "C · Refrain 1",
-    "sub": "gezupft"
+    "text": "D · Outro",
+    "sub": "langsamer werden"
    },
    {
     "t": "p",
-    "text": "Achtung beim Wechsel **D → Dm** am Anfang: Nur der Ton auf Saite 1 ändert sich."
+    "text": "Wie der Fill, aber immer langsamer. Den Schlussgriff einmal zupfen und lange klingen lassen."
    },
    {
     "t": "mono",
-    "text": "        D                 Dm                C                 Am\ne (1) |---------2-------|---------1-------|---------0-------|---------0-------|\nB (2) |-----3-------3---|-----3-------3---|-----1-------1---|-----1-------1---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-0---------------|-0---------------|-----------------|-----------------|\nA (5) |-----------------|-----------------|-3---------------|-0---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C                 Dm                Am                C\ne (1) |---------0-------|---------1-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----3-------3---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-0---------------|-----------------|-----------------|\nA (5) |-3---------------|-----------------|-0---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        Dm                F                 Am                Dm\ne (1) |---------1-------|---------1-------|---------0-------|---------1-------|\nB (2) |-----3-------3---|-----1-------1---|-----1-------1---|-----3-------3---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|\nD (4) |-0---------------|-3---------------|-----------------|-0---------------|\nA (5) |-----------------|-----------------|-0---------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        Am                C\ne (1) |---------0-------|---------0-------|\nB (2) |-----1-------1---|-----1-------1---|\nG (3) |---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-----------------|\nA (5) |-0---------------|-3---------------|\nE (6) |-----------------|-----------------|"
+    "text": "        Fadd9         Fadd9         Fadd9         Schluss\ne (1) |---------5---|---------5---|---------5---|-3-----------|\nc (2) |-----0-----0-|-----0-----0-|-----0-----0-|-4-----------|\nG (3) |---0---0-----|---0---0-----|---0---0-----|-0-----------|\nC (4) |-------------|-------------|-------------|-------------|\nA (5) |-------------|-------------|-------------|-------------|\nF (6) |-0-----------|-0-----------|-0-----------|-------------|"
    },
    {
     "t": "h",
-    "text": "D · Zwischenspiel",
-    "sub": "G halten, dann zupfen"
+    "text": "Leichte Variante",
+    "sub": "Standard-Stimmung"
    },
    {
     "t": "p",
-    "text": "G einmal anschlagen und klingen lassen. Danach weiter mit dem Zupfmuster."
-   },
-   {
-    "t": "mono",
-    "text": "        G                 Am                C                 Dm                F\ne (1) |-3---------------|---------0-------|---------0-------|---------1-------|---------1-------|\nB (2) |-0---------------|-----1-------1---|-----1-------1---|-----3-------3---|-----1-------1---|\nG (3) |-0---------------|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|\nD (4) |-0---------------|-----------------|-----------------|-0---------------|-3---------------|\nA (5) |-2---------------|-0---------------|-3---------------|-----------------|-----------------|\nE (6) |-3---------------|-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "h",
-    "text": "E · Strophe 2",
-    "sub": "gezupft"
-   },
-   {
-    "t": "p",
-    "text": "Fast wie Strophe 1, aber etwas kürzer."
-   },
-   {
-    "t": "mono",
-    "text": "        C                 Am                C                 F\ne (1) |---------0-------|---------0-------|---------0-------|---------1-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-3---------------|\nA (5) |-3---------------|-0---------------|-3---------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C                 Am                C                 F\ne (1) |---------0-------|---------0-------|---------0-------|---------1-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|-----------------|-3---------------|\nA (5) |-3---------------|-0---------------|-3---------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C                 Am                C\ne (1) |---------0-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-----------------|-----------------|\nA (5) |-3---------------|-0---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "h",
-    "text": "F · Refrain 2",
-    "sub": "gezupft"
-   },
-   {
-    "t": "p",
-    "text": "Beginnt wie Refrain 1, geht nach Dm aber zu F. Das letzte C wiederholen und ausklingen lassen."
-   },
-   {
-    "t": "mono",
-    "text": "        D                 Dm                F                 C\ne (1) |---------2-------|---------1-------|---------1-------|---------0-------|\nB (2) |-----3-------3---|-----3-------3---|-----1-------1---|-----1-------1---|\nG (3) |---2---2---2---2-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-0---------------|-0---------------|-3---------------|-----------------|\nA (5) |-----------------|-----------------|-----------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        Dm                C                 Dm                F\ne (1) |---------1-------|---------0-------|---------1-------|---------1-------|\nB (2) |-----3-------3---|-----1-------1---|-----3-------3---|-----1-------1---|\nG (3) |---2---2---2---2-|---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|\nD (4) |-0---------------|-----------------|-0---------------|-3---------------|\nA (5) |-----------------|-3---------------|-----------------|-----------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C                 Dm                Am                C\ne (1) |---------0-------|---------1-------|---------0-------|---------0-------|\nB (2) |-----1-------1---|-----3-------3---|-----1-------1---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|---2---2---2---2-|---0---0---0---0-|\nD (4) |-----------------|-0---------------|-----------------|-----------------|\nA (5) |-3---------------|-----------------|-0---------------|-3---------------|\nE (6) |-----------------|-----------------|-----------------|-----------------|"
-   },
-   {
-    "t": "mono",
-    "text": "        C\ne (1) |---------0-------|\nB (2) |-----1-------1---|\nG (3) |---0---0---0---0-|\nD (4) |-----------------|\nA (5) |-3---------------|\nE (6) |-----------------|"
-   },
-   {
-    "t": "h",
-    "text": "Original-Stimmung",
-    "sub": "F A C G C E"
-   },
-   {
-    "t": "p",
-    "text": "Ein Riff-Tab nutzt die offene Stimmung **F A C G C E** (tief → hoch) ohne Capo. Von Standard aus: Saite 6 einen Halbton hoch, Saite 4 einen Ganzton runter, Saite 2 einen Halbton hoch, der Rest bleibt."
-   },
-   {
-    "t": "p",
-    "text": "Schonender für die Saiten ist **E G# B F# B D#** mit Capo im 1. Bund, das klingt genau gleich. Saite 6 und 2 bleiben, Saite 5, 3 und 1 kommen einen Halbton runter, Saite 4 drei Halbtöne."
-   },
-   {
-    "t": "p",
-    "text": "Ob die Band wirklich so stimmt, ist offen: Das Video-Tutorial unten ist mit **C# G# D# G# C D#** gelistet. Die Griffe oben gelten nur für Standard-Stimmung."
+    "text": "Ohne Umstimmen (**E A D G B E**, kein Capo), ein Takt im 3/4 pro Akkord. Strophe: **C (x32010) – Am (x02210) – C – Dm (xx0231) – F (xx3211) ×4**. Refrain: **Dm – Dm – F – Am – Dm – Dm – Am – Am**. Aus den Griffen oben abgeleitet, das passt zum Song, klingt aber nicht wie das Original."
    },
    {
     "t": "h",
     "text": "Tutorials zum Mitspielen",
-    "sub": "YouTube"
+    "sub": "Original-Tab und YouTube"
+   },
+   {
+    "t": "link",
+    "text": "Original-Tab Note für Note auf Songsterr",
+    "url": "https://www.songsterr.com/a/wsa/story-so-far-navy-blue-tab-s398273"
    },
    {
     "t": "link",
@@ -2661,10 +2653,10 @@
     "url": "https://www.youtube.com/watch?v=ik0mLL9f-_Y"
    }
   ],
-  "note": "Akkorde nach guitartabsexplorer.com und e-chords.com, Intro nach Ultimate Guitar (Version 4), Tempo und Tonart nach Chordify (automatisch erkannt). Zupfmuster und Taktlängen sind ein Vorschlag, die Namen der Songteile sind zugeordnet. Zur Original-Stimmung gibt es zwei verschiedene Angaben.",
+  "note": "Stimmung, 3/4-Takt, Tempo, Akkordfolge und Ablauf nach Songsterr (Tab 398273). Zupfmuster vereinfacht, Akkordnamen abgeleitet, Fingersätze Vorschlag. Die frühere Fassung (Standard-Stimmung, 4/4) war falsch.",
   "createdAt": "2026-12-14T21:00:00Z",
-  "status": "teilweise",
-  "quelle": "https://www.guitartabsexplorer.com/story-so-far/navy-blue-chords"
+  "status": "vereinfacht",
+  "quelle": "https://www.songsterr.com/a/wsa/story-so-far-navy-blue-tab-s398273"
  },
  {
   "id": "losing-fight-movements",
