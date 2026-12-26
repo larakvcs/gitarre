@@ -3001,15 +3001,15 @@
   "id": "clairvoyant-the-story-so-far",
   "title": "Clairvoyant",
   "artist": "The Story So Far",
-  "tuning": "E A D G B E",
-  "tuningName": "Standard",
+  "tuning": "C G D G B D",
+  "tuningName": "Clairvoyant",
   "tuningNotes": [
-   "E2",
-   "A2",
+   "C2",
+   "G2",
    "D3",
    "G3",
    "B3",
-   "E4"
+   "D4"
   ],
   "capo": "1",
   "key": "G-Dur (Griffbild), klingt As-Dur",
@@ -3019,72 +3019,93 @@
   "blocks": [
    {
     "t": "p",
-    "text": "Alle Bünde gelten **ab dem Capo** (1. Bund, 0 = Capo-Bund). Saite 1 = hohe E-Saite, 6 = tiefe E-Saite. Technik: Fingerpicking, im Refrain Anschläge. Die Akkordfolge ist belegt. Zupfmuster, Anschlag und die Länge der Akkorde (ein Takt pro Akkord) sind ein **Vorschlag**, nicht die Aufnahme."
+    "text": "Der Song hat eine **eigene Stimmung: C G D G B D** (tief → hoch), dazu **Capo im 1. Bund**. Alle Bünde zählen **ab dem Capo** (0 = leere Saite am Capo). Saite 1 = hohe D-Saite, 6 = tiefe C-Saite. Technik: Fingerpicking. In Standard-Stimmung klingen diese Tabs falsch."
    },
    {
     "t": "h",
     "text": "Griffe"
    },
    {
+    "t": "table",
+    "rows": [
+     [
+      "Saite 6",
+      "E → C (2 Ganztöne runter)"
+     ],
+     [
+      "Saite 5",
+      "A → G (1 Ganzton runter)"
+     ],
+     [
+      "Saite 4",
+      "D bleibt"
+     ],
+     [
+      "Saite 3",
+      "G bleibt"
+     ],
+     [
+      "Saite 2",
+      "B bleibt"
+     ],
+     [
+      "Saite 1",
+      "E → D (1 Ganzton runter)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Erst **ohne Capo** stimmen, dann den Capo in den 1. Bund setzen. Manche Tabs schreiben **C# G# D# G# C D#** ohne Capo. Das sind genau dieselben Töne."
+   },
+   {
     "t": "chords",
     "items": [
      {
-      "name": "Cadd9",
-      "frets": "x30010",
-      "fingers": "-3--1-"
+      "name": "Form 1",
+      "frets": "4x0050",
+      "fingers": "1---2-",
+      "sub": "Refrain, wie Em"
      },
      {
-      "name": "G",
-      "frets": "320003",
-      "fingers": "21---3"
+      "name": "Form 2",
+      "frets": "2x0000",
+      "fingers": "1-----",
+      "sub": "Refrain, wie D"
      },
      {
-      "name": "Em",
-      "frets": "022000",
-      "fingers": "-23---"
+      "name": "Form 3",
+      "frets": "0x0010",
+      "fingers": "----1-",
+      "sub": "Refrain, wie C"
      },
      {
-      "name": "D/F#",
-      "frets": "200232",
-      "fingers": "1--243"
-     },
-     {
-      "name": "C",
-      "frets": "x32010",
-      "fingers": "-32-1-"
-     },
-     {
-      "name": "D",
-      "frets": "xx0232",
-      "fingers": "---132",
-      "sub": "leichter Ersatz für D/F#"
+      "name": "Form 4",
+      "frets": "x00000",
+      "fingers": "------",
+      "sub": "Refrain, wie G"
      }
     ]
    },
    {
     "t": "p",
-    "text": "**C → Cadd9:** Nur den Mittelfinger von **Saite 4** nehmen, der Rest bleibt liegen. **D/F#:** Der Zeigefinger drückt Saite 6 im 2. Bund, Saite 5 klingt leer mit. Ist dir das zu schwer, nimm **D** und lass Saite 5 und 6 weg."
+    "text": "Für **Intro und Strophe** brauchst du keinen Akkordgriff: Ein Finger wandert auf **Saite 2** abwärts, alles andere bleibt leer. Bei Form 3 greifst du auf Saite 2 erst Bund 1, dann mit dem Ringfinger Bund 3. Die Fingersätze sind ein **Vorschlag**."
    },
    {
     "t": "h",
-    "text": "Zupfmuster und Anschlag",
-    "sub": "Vorschlag"
+    "text": "Zupfmuster und Anschlag"
    },
    {
     "t": "p",
-    "text": "**Zupfen (Strophe):** Zupffolge **Basssaite – 4 – 3 – 2**, zweimal pro Takt. Gleichmäßige Achtel, gezählt **1 und 2 und 3 und 4 und**. Basssaite mit dem Daumen: Cadd9 = Saite 5, G, Em und D/F# = Saite 6."
+    "text": "Der Song wird gezupft, die Tabs zeigen kein Anschlagmuster. Muster: **Bass + Melodie – 4 – 3 – Bass – Melodie – 4 – 3**. Der Daumen spielt den Bass auf Saite 6 (bei Form 4 Saite 5), die Melodie liegt meist auf Saite 2. Beim ersten Ton zupfst du Bass und Melodie zusammen."
    },
    {
     "t": "mono",
-    "text": "        Cadd9\n        1 + 2 + 3 + 4 +\ne (1) |-----------------|\nB (2) |-------1-------1-|\nG (3) |-----0-------0---|\nD (4) |---0-------0-----|\nA (5) |-3-------3-------|\nE (6) |-----------------|"
+    "text": "        Form 1\n        1  2  3  1  2  3  4\nD (1) |-0--------------------|\nB (2) |-------------5--------|\nG (3) |-------0-----------0--|\nD (4) |----0-----------0-----|\nG (5) |----------------------|\nC (6) |-4--------4-----------|"
    },
    {
     "t": "p",
-    "text": "**Anschlagen (Refrain):** Anschlag pro Takt: **↓ ↓↑ ↑↓↑**, gezählt **1, 2 und, (3) und, 4 und**. Zahlen übereinander = der ganze Griff auf einmal."
-   },
-   {
-    "t": "mono",
-    "text": "        Em\n        1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|\nB (2) |-0---0-0---0-0-0-|\nG (3) |-0---0-0---0-0-0-|\nD (4) |-2---2-2---2-2-2-|\nA (5) |-2---2-2---2-2-2-|\nE (6) |-0---0-0---0-0-0-|"
+    "text": "Zähl die Töne zum Üben **1 2 3, 1 2 3 4**, der Bass kommt jeweils auf die 1. Die Tabs geben den Rhythmus nicht genau an, hör ihn dir von der Aufnahme ab."
    },
    {
     "t": "h",
@@ -3095,134 +3116,81 @@
     "rows": [
      [
       "Intro",
-      "A",
-      "Cadd9 – G"
+      "A"
      ],
      [
       "Strophe 1",
-      "B ×4",
-      "Cadd9 – G"
+      "B, wie Intro"
      ],
      [
       "Refrain",
-      "C ×5",
-      "Em – D/F# – C – G"
+      "C ×4"
      ],
      [
       "Strophe 2",
-      "B ×4",
-      "Cadd9 – G"
+      "B"
      ],
      [
       "Refrain",
-      "C ×5",
-      "Em – D/F# – C – G"
+      "C ×4"
      ],
      [
       "Outro",
-      "D",
-      "Cadd9 – G – Em – D/F#, langsamer werden"
+      "startet wie A, wird immer langsamer"
      ]
     ]
    },
    {
     "t": "p",
-    "text": "**Offen:** Wie oft das Intro läuft und wie viele Takte jeder Akkord dauert, steht in keiner Quelle. Die Namen Strophe und Refrain sind aus zwei Quellen zusammengesetzt. Achte beim Mithören auf die Wechsel."
+    "text": "**Offen:** Wie oft A und B laufen, geben die Quellen verschieden an. Das Outro ist hier nicht ausgeschrieben, du findest es im verlinkten Riff-Tab ganz unten."
    },
    {
     "t": "h",
     "text": "A · Intro",
-    "sub": "gezupft"
+    "sub": "4 Takte im Kreis"
    },
    {
     "t": "p",
-    "text": "Zwei Akkorde im Wechsel. Zähle beim Hören mit, wie oft es bis zum Gesang läuft."
+    "text": "Saite 6 klingt immer leer. Die Melodie auf Saite 2 geht **12 → 10 → 8 → 5 → 3 → leer**, in Takt 4 wechselt sie auf **Saite 3, Bund 2**."
    },
    {
     "t": "mono",
-    "text": "        Cadd9             G\ne (1) |-----------------|-----------------|\nB (2) |-------1-------1-|-------0-------0-|\nG (3) |-----0-------0---|-----0-------0---|\nD (4) |---0-------0-----|---0-------0-----|\nA (5) |-3-------3-------|-----------------|\nE (6) |-----------------|-3-------3-------|"
+    "text": "        Leer                   Leer                   Leer                   Leer\n        1  2  3  1  2  3  4    1  2  3  1  2  3  4    1  2  3  1  2  3  4    1  2  3  1  2  3  4\nD (1) |----------------------|----------------------|----------------------|----------------------|\nB (2) |-12----------10-------|-8-----------5--------|-3-----------0--------|----------------------|\nG (3) |-------0-----------0--|-------0-----------0--|-------0-----------0--|-2-----2-----2-----0--|\nD (4) |----0-----------0-----|----0-----------0-----|----0-----------0-----|----0-----------0-----|\nG (5) |----------------------|----------------------|----------------------|----------------------|\nC (6) |-0--------0-----------|-0--------0-----------|-0--------0-----------|-0--------0-----------|"
    },
    {
     "t": "h",
     "text": "B · Strophe",
-    "sub": "gezupft, 4× spielen"
+    "sub": "wie das Intro"
    },
    {
     "t": "p",
-    "text": "Gleich wie das Intro."
+    "text": "Gleiches Riff wie in A, unter dem Gesang ruhig weiterspielen."
    },
    {
     "t": "mono",
-    "text": "        Cadd9             G\ne (1) |-----------------|-----------------|\nB (2) |-------1-------1-|-------0-------0-|\nG (3) |-----0-------0---|-----0-------0---|\nD (4) |---0-------0-----|---0-------0-----|\nA (5) |-3-------3-------|-----------------|\nE (6) |-----------------|-3-------3-------|"
+    "text": "        Leer                   Leer                   Leer                   Leer\n        1  2  3  1  2  3  4    1  2  3  1  2  3  4    1  2  3  1  2  3  4    1  2  3  1  2  3  4\nD (1) |----------------------|----------------------|----------------------|----------------------|\nB (2) |-12----------10-------|-8-----------5--------|-3-----------0--------|----------------------|\nG (3) |-------0-----------0--|-------0-----------0--|-------0-----------0--|-2-----2-----2-----0--|\nD (4) |----0-----------0-----|----0-----------0-----|----0-----------0-----|----0-----------0-----|\nG (5) |----------------------|----------------------|----------------------|----------------------|\nC (6) |-0--------0-----------|-0--------0-----------|-0--------0-----------|-0--------0-----------|"
    },
    {
     "t": "h",
     "text": "C · Refrain",
-    "sub": "angeschlagen, 5× spielen"
+    "sub": "4 Takte, 4× spielen"
    },
    {
     "t": "p",
-    "text": "Vier Akkorde, ein Takt pro Akkord. Erst langsam mit einem einzigen Abschlag pro Akkord üben."
+    "text": "Der Bass geht auf Saite 6 von **Bund 4 → 2 → leer**, dann auf die leere **Saite 5**. Beim zweiten Mal gibt es im Original kleine Verzierungen in Takt 3 und 4. Beim letzten Mal bleiben die Saiten leer, und am Ende kommen Flageoletts im 12. Bund (Saite nur leicht berühren)."
    },
    {
     "t": "mono",
-    "text": "        Em                D/F#              C                 G\n        ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑   ↓   ↓ ↑   ↑ ↓ ↑\ne (1) |-0---0-0---0-0-0-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|-3---3-3---3-3-3-|\nB (2) |-0---0-0---0-0-0-|-3---3-3---3-3-3-|-1---1-1---1-1-1-|-0---0-0---0-0-0-|\nG (3) |-0---0-0---0-0-0-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|-0---0-0---0-0-0-|\nD (4) |-2---2-2---2-2-2-|-0---0-0---0-0-0-|-2---2-2---2-2-2-|-0---0-0---0-0-0-|\nA (5) |-2---2-2---2-2-2-|-0---0-0---0-0-0-|-3---3-3---3-3-3-|-2---2-2---2-2-2-|\nE (6) |-0---0-0---0-0-0-|-2---2-2---2-2-2-|-----------------|-3---3-3---3-3-3-|"
+    "text": "        Form 1                 Form 2                 Form 3                 Form 4\n        1  2  3  1  2  3  4    1  2  3  1  2  3  4    1  2  3  1  2  3  4    1  2  3  1  2  3  4\nD (1) |-0--------------------|----------------------|----------------------|----------------------|\nB (2) |-------------5--------|-0-----------0--------|-1-----------3--------|-0-----------0--------|\nG (3) |-------0-----------0--|-------0-----------0--|-------0-----------0--|-------0-----------0--|\nD (4) |----0-----------0-----|----0-----------0-----|----0-----------0-----|----0-----------0-----|\nG (5) |----------------------|----------------------|----------------------|-0--------0-----------|\nC (6) |-4--------4-----------|-2--------2-----------|-0--------0-----------|----------------------|"
    },
    {
     "t": "h",
-    "text": "D · Outro",
-    "sub": "gezupft, langsam auslaufen"
+    "text": "Leichte Variante",
+    "sub": "Standard-Stimmung, Capo 1"
    },
    {
     "t": "p",
-    "text": "Einmal durch, dabei langsamer werden und den letzten Akkord klingen lassen. Im Original kommen hier Flageoletts (Töne durch leichtes Berühren der Saite)."
-   },
-   {
-    "t": "mono",
-    "text": "        Cadd9             G                 Em                D/F#\ne (1) |-----------------|-----------------|-----------------|-----------------|\nB (2) |-------1-------1-|-------0-------0-|-------0-------0-|-------3-------3-|\nG (3) |-----0-------0---|-----0-------0---|-----0-------0---|-----2-------2---|\nD (4) |---0-------0-----|---0-------0-----|---2-------2-----|---0-------0-----|\nA (5) |-3-------3-------|-----------------|-----------------|-----------------|\nE (6) |-----------------|-3-------3-------|-0-------0-------|-2-------2-------|"
-   },
-   {
-    "t": "h",
-    "text": "Original-Stimmung",
-    "sub": "C G D G B D, Capo 1"
-   },
-   {
-    "t": "p",
-    "text": "Mit Capo klingt das als C# G# D# G# C D#. Von Standard aus umstimmen:"
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "Saite 6",
-      "E → C",
-      "zwei Ganztöne tiefer"
-     ],
-     [
-      "Saite 5",
-      "A → G",
-      "einen Ganzton tiefer"
-     ],
-     [
-      "Saite 4, 3, 2",
-      "D, G, B",
-      "bleiben"
-     ],
-     [
-      "Saite 1",
-      "E → D",
-      "einen Ganzton tiefer"
-     ]
-    ]
-   },
-   {
-    "t": "p",
-    "text": "Im Original-Riff liegt die Melodie in den ersten drei Takten auf **Saite 2**: Bund **12 und 10**, dann **8 und 5**, dann **3 und 0** (ab Capo). Dazu klingen die leeren Saiten 6, 4 und 3. Den genauen Rhythmus und Takt 4 siehst du im Tab auf e-chords.com. Die Griffe oben passen nur zur Standard-Stimmung."
-   },
-   {
-    "t": "link",
-    "text": "Riff-Tab auf e-chords.com",
-    "url": "https://www.e-chords.com/tabs/the-story-so-far/clairvoyant"
+    "text": "Wenn du nicht umstimmen willst: normal **E A D G B E**, Capo im 1. Bund. Im Refrain ein Takt pro Akkord **Em (022000) – D (xx0232) – C (x32010) – G (320003)**. In Intro und Strophe bleibst du auf **C**. Die Akkorde sind aus den Basstönen des Riffs abgeleitet. Das passt zum Song, klingt aber nicht wie das Original-Riff."
    },
    {
     "t": "h",
@@ -3238,12 +3206,17 @@
     "t": "link",
     "text": "Clairvoyant Tutorial",
     "url": "https://www.youtube.com/watch?v=DLnZvkl0XtQ"
+   },
+   {
+    "t": "link",
+    "text": "Riff-Tab auf e-chords.com",
+    "url": "https://www.e-chords.com/tabs/the-story-so-far/clairvoyant"
    }
   ],
-  "note": "Akkordfolge nach ukulele-tabs.com, im Kern gestützt durch ChordU (automatisch erkannt), Capo und Original-Stimmung nach Songsterr und e-chords.com. Zupfmuster, Anschlag und Taktlängen sind ein Vorschlag, die Songteil-Namen sind zugeordnet. Tempo offen: Automatische Erkennungen nennen 121 und 81.",
+  "note": "Stimmung und Capo nach Songsterr, dieselben Tonhöhen nennen e-chords.com, guitaretab.com und ein Tab bei Ultimate Guitar. Riffs nach diesen Tabs. Der genaue Rhythmus, die Fingersätze und das Tempo sind nicht belegt, das Outro ist nicht ausgeschrieben.",
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "teilweise",
-  "quelle": "https://ukulele-tabs.com/es/tablaturas/the-story-so-far/clairvoyant-uke-tab-46328.html"
+  "quelle": "https://www.guitaretab.com/t/the-story-so-far/356256.html"
  },
  {
   "id": "violent-pictures-dream-on-dreamer",
