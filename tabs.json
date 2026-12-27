@@ -3452,5 +3452,288 @@
   "createdAt": "2026-12-15T18:00:00Z",
   "status": "teilweise",
   "quelle": "https://www.chords-and-tabs.net/song/name/dream-on-dreamer-violent-pictures"
+ },
+ {
+  "id": "maine-hey-nothing",
+  "title": "Maine",
+  "artist": "hey, nothing",
+  "tuning": "D A D F# A D",
+  "tuningName": "Open D",
+  "tuningNotes": [
+   "D2",
+   "A2",
+   "D3",
+   "F#3",
+   "A3",
+   "D4"
+  ],
+  "capo": "1",
+  "key": "Es-Dur / c-Moll",
+  "tempo": "~81",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Original-Stimmung **D A D F# A D** (Open D, tief → hoch), dazu **Capo im 1. Bund**. Alle Bünde zählen ab dem Capo (0 = leere Saite). Saite 1 ist die hohe d-Saite, Saite 6 die tiefe D-Saite. Belegt sind die Stimmung, die Akkorde und der grobe Ablauf. Das Capo ist **abgeleitet**: Der Song klingt in Es-Dur, Open D liegt einen Halbton tiefer. Griffe und Zupfmuster sind ein **Vorschlag**, nicht das Original-Riff Ton für Ton."
+   },
+   {
+    "t": "h",
+    "text": "Griffe"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Saite 6",
+      "E → D (1 Ganzton runter)"
+     ],
+     [
+      "Saite 5",
+      "A bleibt"
+     ],
+     [
+      "Saite 4",
+      "D bleibt"
+     ],
+     [
+      "Saite 3",
+      "G → F# (1 Halbton runter)"
+     ],
+     [
+      "Saite 2",
+      "B → A (1 Ganzton runter)"
+     ],
+     [
+      "Saite 1",
+      "E → D (1 Ganzton runter)"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Erst ohne Capo stimmen, dann das Capo in den 1. Bund setzen und kurz nachstimmen."
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "Bm",
+      "frets": "x20020",
+      "fingers": "-1--2-",
+      "sub": "klingt als Cm"
+     },
+     {
+      "name": "Bm7",
+      "frets": "x20000",
+      "fingers": "-1----",
+      "sub": "klingt als Cm7"
+     },
+     {
+      "name": "D",
+      "frets": "000000",
+      "fingers": "------",
+      "sub": "alles leer, klingt als Es"
+     },
+     {
+      "name": "Gmaj7",
+      "frets": "5x0020",
+      "fingers": "4---1-",
+      "sub": "klingt als Asmaj7"
+     },
+     {
+      "name": "Gmaj7 leicht",
+      "frets": "5x0000",
+      "fingers": "3-----",
+      "sub": "nur ein Finger"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Kein Barré nötig. Bei **Gmaj7** ist der Abstand zwischen Bund 2 und 5 groß. Wenn das zieht, nimm **Gmaj7 leicht**: ein Finger, klingt durch das zusätzliche a etwas offener. Saite 5 dabei mit dem Finger auf Saite 6 leicht abdämpfen."
+   },
+   {
+    "t": "h",
+    "text": "Zupfmuster und Anschlag",
+    "sub": "Vorschlag"
+   },
+   {
+    "t": "p",
+    "text": "**Zupfen (Vorschlag):** pro Takt **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**, gezählt **1 und 2 und 3 und 4 und**. Den Bass spielt der Daumen: Bm auf Saite 5, D und Gmaj7 auf Saite 6. Laut Quelle sind Intro und Strophe 2 gezupft."
+   },
+   {
+    "t": "mono",
+    "text": "        Bm\n        1 + 2 + 3 + 4 +\nd (1) |---------0-------|\nA (2) |-----2-------2---|\nF# (3)|---0---0---0---0-|\nD (4) |-----------------|\nA (5) |-2---------------|\nD (6) |-----------------|"
+   },
+   {
+    "t": "p",
+    "text": "**Anschlag:** pro Takt **↓ ↓↑ ↑↓**, gezählt **1, 2 und, (3) und, 4**. Das Muster ist die allgemeine Empfehlung von UkuTabs, nicht aus der Aufnahme abgehört. Laut Quelle im Pre-Chorus leise, in Bridge und Refrain laut und gleichmäßig."
+   },
+   {
+    "t": "mono",
+    "text": "        Bm\n        1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓\nd (1) |-0---0-0---0-0---|\nA (2) |-2---2-2---2-2---|\nF# (3)|-0---0-0---0-0---|\nD (4) |-0---0-0---0-0---|\nA (5) |-2---2-2---2-2---|\nD (6) |-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "A",
+      "Bm – D – Gmaj7 – Gmaj7"
+     ],
+     [
+      "Strophe 1",
+      "A ×4",
+      "Bm – D – Gmaj7 – Gmaj7"
+     ],
+     [
+      "Pre-Chorus",
+      "B ×4",
+      "Bm – D – Gmaj7 – Gmaj7"
+     ],
+     [
+      "Bridge",
+      "C",
+      "Bm7 – D – Bm7 – D – Gmaj7 – Gmaj7"
+     ],
+     [
+      "Refrain",
+      "D ×5",
+      "D – Gmaj7"
+     ],
+     [
+      "Zwischenspiel",
+      "D ×1, dann B ×1 mit Bm7",
+      "D – Gmaj7, dann Bm7 – D – Gmaj7 – Gmaj7"
+     ],
+     [
+      "Strophe 2",
+      "A ×4",
+      "Bm – D – Gmaj7 – Gmaj7"
+     ],
+     [
+      "Pre-Chorus",
+      "B ×4",
+      "Bm – D – Gmaj7 – Gmaj7"
+     ],
+     [
+      "Refrain",
+      "D ×6 bis ×8",
+      "D – Gmaj7, am Ende stoppen"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Der Ablauf stammt aus Akkordblättern zum Song. In deiner Playlist ist die **Audiotree-Live-Version** (5:25), dort können Teile länger sein. Die Wiederholungen im letzten Refrain sind offen, die Quellen zählen verschieden."
+   },
+   {
+    "t": "h",
+    "text": "A · Intro und Strophe",
+    "sub": "4 Takte, gezupft"
+   },
+   {
+    "t": "p",
+    "text": "Bm und D je ein Takt, Gmaj7 zwei Takte. Bei D nimmst du alle Finger weg, das ist deine Zeit zum Umgreifen."
+   },
+   {
+    "t": "mono",
+    "text": "        Bm                D\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\nd (1) |---------0-------|---------0-------|\nA (2) |-----2-------2---|-----0-------0---|\nF# (3)|---0---0---0---0-|---0---0---0---0-|\nD (4) |-----------------|-----------------|\nA (5) |-2---------------|-----------------|\nD (6) |-----------------|-0---------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        Gmaj7             Gmaj7\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\nd (1) |---------0-------|---------0-------|\nA (2) |-----2-------2---|-----2-------2---|\nF# (3)|---0---0---0---0-|---0---0---0---0-|\nD (4) |-----------------|-----------------|\nA (5) |-----------------|-----------------|\nD (6) |-5---------------|-5---------------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Pre-Chorus",
+    "sub": "leise angeschlagen"
+   },
+   {
+    "t": "p",
+    "text": "Gleiche Akkorde wie Teil A, jetzt locker aus dem Handgelenk und erst leise."
+   },
+   {
+    "t": "mono",
+    "text": "        Bm                D\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓     ↓   ↓ ↑   ↑ ↓\nd (1) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (2) |-2---2-2---2-2---|-0---0-0---0-0---|\nF# (3)|-0---0-0---0-0---|-0---0-0---0-0---|\nD (4) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (5) |-2---2-2---2-2---|-0---0-0---0-0---|\nD (6) |-----------------|-0---0-0---0-0---|"
+   },
+   {
+    "t": "mono",
+    "text": "        Gmaj7             Gmaj7\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓     ↓   ↓ ↑   ↑ ↓\nd (1) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (2) |-2---2-2---2-2---|-2---2-2---2-2---|\nF# (3)|-0---0-0---0-0---|-0---0-0---0-0---|\nD (4) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (5) |-----------------|-----------------|\nD (6) |-5---5-5---5-5---|-5---5-5---5-5---|"
+   },
+   {
+    "t": "h",
+    "text": "C · Bridge",
+    "sub": "lauter"
+   },
+   {
+    "t": "p",
+    "text": "Zweimal **Bm7 – D**, dann zwei Takte Gmaj7. Die Taktlängen sind geschätzt."
+   },
+   {
+    "t": "mono",
+    "text": "        Bm7               D\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓     ↓   ↓ ↑   ↑ ↓\nd (1) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (2) |-0---0-0---0-0---|-0---0-0---0-0---|\nF# (3)|-0---0-0---0-0---|-0---0-0---0-0---|\nD (4) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (5) |-2---2-2---2-2---|-0---0-0---0-0---|\nD (6) |-----------------|-0---0-0---0-0---|"
+   },
+   {
+    "t": "mono",
+    "text": "        Gmaj7             Gmaj7\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓     ↓   ↓ ↑   ↑ ↓\nd (1) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (2) |-2---2-2---2-2---|-2---2-2---2-2---|\nF# (3)|-0---0-0---0-0---|-0---0-0---0-0---|\nD (4) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (5) |-----------------|-----------------|\nD (6) |-5---5-5---5-5---|-5---5-5---5-5---|"
+   },
+   {
+    "t": "h",
+    "text": "D · Refrain",
+    "sub": "laut, gleichmäßig"
+   },
+   {
+    "t": "p",
+    "text": "Nur zwei Akkorde im Wechsel. Ein Takt pro Akkord ist geschätzt: Hör rein, ob Gmaj7 länger stehen bleibt."
+   },
+   {
+    "t": "mono",
+    "text": "        D                 Gmaj7\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓     ↓   ↓ ↑   ↑ ↓\nd (1) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (2) |-0---0-0---0-0---|-2---2-2---2-2---|\nF# (3)|-0---0-0---0-0---|-0---0-0---0-0---|\nD (4) |-0---0-0---0-0---|-0---0-0---0-0---|\nA (5) |-0---0-0---0-0---|-----------------|\nD (6) |-0---0-0---0-0---|-5---5-5---5-5---|"
+   },
+   {
+    "t": "h",
+    "text": "Leichte Variante",
+    "sub": "Standard-Stimmung, Capo 3"
+   },
+   {
+    "t": "p",
+    "text": "Ohne Umstimmen (**E A D G B E**) mit **Capo im 3. Bund**: Bm wird **Am (x02210)**, Bm7 wird **Am7 (x02010)**, D wird **C (x32010)**, Gmaj7 wird **Fmaj7 (xx3210)**. Ablauf und Anschlag bleiben gleich. Die Tonhöhe stimmt, der offene Klang der Original-Stimmung fehlt."
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "Original-Tabs und YouTube"
+   },
+   {
+    "t": "link",
+    "text": "Original-Tab auf Ultimate Guitar (4,96 von 5)",
+    "url": "https://tabs.ultimate-guitar.com/tab/hey-nothing/maine-tabs-5259789"
+   },
+   {
+    "t": "link",
+    "text": "Original-Tab auf Songsterr",
+    "url": "https://www.songsterr.com/a/wsa/hey-nothing-maine-tab-s2157698"
+   },
+   {
+    "t": "link",
+    "text": "Akustik-Playthrough, Tabs in der Beschreibung",
+    "url": "https://www.youtube.com/watch?v=Px6XiqjvBP8"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=hey+nothing+Maine+guitar+tutorial"
+   }
+  ],
+  "note": "In der Playlist: Audiotree Live Version. Stimmung nach drei Tabs auf Ultimate Guitar (5259789, 5235573, 5314812), deren Noten hier nicht lesbar waren. Akkorde nach Ultimate Guitar (5270265), UkuTabs und Chordify, Tempo nach Chordify und ChordU (81 bis 83, automatisch erkannt). Ablauf nach UkuTabs und guitartabsexplorer.com; dort stehen andere Akkordnamen (Gm, Cm, C#maj7), die nicht zu den übrigen Quellen passen und nicht übernommen wurden. Capo abgeleitet, Griffe und Zupfmuster Vorschlag, Taktlängen teils geschätzt. Offen: das Original-Riff.",
+  "createdAt": "2026-12-27T17:52:55Z",
+  "status": "teilweise",
+  "quelle": "https://tabs.ultimate-guitar.com/tab/hey-nothing/maine-tabs-5259789"
  }
 ]
