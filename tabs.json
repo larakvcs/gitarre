@@ -3735,5 +3735,310 @@
   "createdAt": "2026-12-27T17:52:55Z",
   "status": "teilweise",
   "quelle": "https://tabs.ultimate-guitar.com/tab/hey-nothing/maine-tabs-5259789"
+ },
+ {
+  "id": "feel-like-dyin-take-care",
+  "title": "Feel Like Dyin (Acoustic Cover)",
+  "artist": "Take Care",
+  "tuning": "E A D G B E",
+  "tuningName": "Standard",
+  "tuningNotes": [
+   "E2",
+   "A2",
+   "D3",
+   "G3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "E-Dur",
+  "tempo": "~120",
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Akustik-Cover von „F33l Lik3 Dyin“ (Playboi Carti). Gespielt in **E A D G B E**, **ohne Capo**. Saite 1 ist die hohe e-Saite, Saite 6 die tiefe E-Saite. Zu diesem Cover gibt es keinen Tab von Hand, nur eine **automatische Akkorderkennung**. Aus ihr stammen Akkorde, Reihenfolge und Tempo. Stimmung und Griffe sind **angenommen**, Zupfmuster und Anschlag sind ein **Vorschlag**."
+   },
+   {
+    "t": "p",
+    "text": "**Zum Mitspielen:** Die Aufnahme klingt etwa 1/3 Halbton höher als normal (Kammerton 448 statt 440 Hz, automatisch erkannt). Klingt es schief, stimm alle Saiten minimal höher. Allein spielst du ganz normal gestimmt."
+   },
+   {
+    "t": "h",
+    "text": "Griffe"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "Emaj7",
+      "frets": "021100",
+      "fingers": "-312--"
+     },
+     {
+      "name": "E",
+      "frets": "022100",
+      "fingers": "-231--",
+      "sub": "geht statt Emaj7"
+     },
+     {
+      "name": "B",
+      "frets": "x24442",
+      "fingers": "-12341",
+      "barre": {
+       "fret": 2,
+       "from": 5,
+       "to": 1
+      }
+     },
+     {
+      "name": "C#m",
+      "frets": "x46654",
+      "fingers": "-13421",
+      "barre": {
+       "fret": 4,
+       "from": 5,
+       "to": 1
+      }
+     },
+     {
+      "name": "G#m",
+      "frets": "466444",
+      "fingers": "134111",
+      "barre": {
+       "fret": 4,
+       "from": 6,
+       "to": 1
+      }
+     },
+     {
+      "name": "Bsus4",
+      "frets": "x24400",
+      "fingers": "-134--",
+      "sub": "leicht statt B"
+     },
+     {
+      "name": "C#m7",
+      "frets": "x46600",
+      "fingers": "-134--",
+      "sub": "leicht statt C#m"
+     },
+     {
+      "name": "G#m leicht",
+      "frets": "xx6444",
+      "fingers": "--3111",
+      "barre": {
+       "fret": 4,
+       "from": 3,
+       "to": 1
+      },
+      "sub": "kleiner Barré"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "**B, C#m und G#m sind Barrés.** Leichter geht es mit **Bsus4** und **C#m7**: derselbe Griff, für C#m7 einfach zwei Bünde höher schieben. Beide klingen etwas offener als das Original. Ganz ohne Barré geht die leichte Variante mit Capo unten."
+   },
+   {
+    "t": "h",
+    "text": "Zupfmuster und Anschlag",
+    "sub": "Vorschlag"
+   },
+   {
+    "t": "p",
+    "text": "**Zupfen:** pro Takt **Basssaite – 3 – 2 – 3 – 1 – 3 – 2 – 3**, gezählt **1 und 2 und 3 und 4 und**. Den Bass spielt der Daumen: Emaj7 und G#m auf Saite 6, B und C#m auf Saite 5."
+   },
+   {
+    "t": "mono",
+    "text": "        Emaj7\n        1 + 2 + 3 + 4 +\ne (1) |---------0-------|\nB (2) |-----0-------0---|\nG (3) |---1---1---1---1-|\nD (4) |-----------------|\nA (5) |-----------------|\nE (6) |-0---------------|"
+   },
+   {
+    "t": "p",
+    "text": "**Anschlag:** pro Takt **↓ ↓↑ ↑↓**, gezählt **1, 2 und, (3) und, 4**. Locker und leise anfangen."
+   },
+   {
+    "t": "mono",
+    "text": "        Emaj7\n        1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓\ne (1) |-0---0-0---0-0---|\nB (2) |-0---0-0---0-0---|\nG (3) |-1---1-1---1-1---|\nD (4) |-1---1-1---1-1---|\nA (5) |-2---2-2---2-2---|\nE (6) |-0---0-0---0-0---|"
+   },
+   {
+    "t": "h",
+    "text": "Ablauf",
+    "sub": "Zuordnung geschätzt"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro und Strophe 1",
+      "A ×3 bis ×4",
+      "Emaj7 – Emaj7 – B – C#m"
+     ],
+     [
+      "Refrain",
+      "B ×2",
+      "Emaj7 – Emaj7 – B – G#m"
+     ],
+     [
+      "Strophe 2",
+      "A ×3 bis ×4",
+      "Emaj7 – Emaj7 – B – C#m"
+     ],
+     [
+      "Refrain",
+      "B ×2",
+      "Emaj7 – Emaj7 – B – G#m"
+     ],
+     [
+      "Strophe 3",
+      "A ×5 bis ×6",
+      "Emaj7 – Emaj7 – B – C#m"
+     ],
+     [
+      "Refrain",
+      "B ×2",
+      "Emaj7 – Emaj7 – B – G#m"
+     ],
+     [
+      "Strophe 4 und Outro",
+      "offen",
+      "nach Gehör: Teil A oder B"
+     ],
+     [
+      "Schluss",
+      "C",
+      "B, ausklingen lassen"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Die Akkordfolgen kommen aus der automatischen Erkennung, die Reihenfolge der Teile aus der Textseite. Welche Akkorde zu welchem Teil gehören, habe ich daraus **zusammengesetzt**. Die erkannte Folge ist kürzer als das Lied (4:06), deshalb ist der Schlussteil offen."
+   },
+   {
+    "t": "h",
+    "text": "A · Intro und Strophe",
+    "sub": "4 Takte"
+   },
+   {
+    "t": "p",
+    "text": "Zwei Takte Emaj7, dann je ein Takt B und C#m. Ab Strophe 3 erkennt die Quelle teils **E** oder **E mit G# im Bass** statt Emaj7, du kannst dort einfach E greifen."
+   },
+   {
+    "t": "mono",
+    "text": "        Emaj7             Emaj7\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\ne (1) |---------0-------|---------0-------|\nB (2) |-----0-------0---|-----0-------0---|\nG (3) |---1---1---1---1-|---1---1---1---1-|\nD (4) |-----------------|-----------------|\nA (5) |-----------------|-----------------|\nE (6) |-0---------------|-0---------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        B                 C#m\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\ne (1) |---------2-------|---------4-------|\nB (2) |-----4-------4---|-----5-------5---|\nG (3) |---4---4---4---4-|---6---6---6---6-|\nD (4) |-----------------|-----------------|\nA (5) |-2---------------|-4---------------|\nE (6) |-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "B · Refrain",
+    "sub": "4 Takte"
+   },
+   {
+    "t": "p",
+    "text": "Fast wie Teil A, nur der letzte Akkord ist **G#m** statt C#m. Von B zu G#m rutscht der Barré vom 2. in den 4. Bund."
+   },
+   {
+    "t": "mono",
+    "text": "        Emaj7             Emaj7\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓     ↓   ↓ ↑   ↑ ↓\ne (1) |-0---0-0---0-0---|-0---0-0---0-0---|\nB (2) |-0---0-0---0-0---|-0---0-0---0-0---|\nG (3) |-1---1-1---1-1---|-1---1-1---1-1---|\nD (4) |-1---1-1---1-1---|-1---1-1---1-1---|\nA (5) |-2---2-2---2-2---|-2---2-2---2-2---|\nE (6) |-0---0-0---0-0---|-0---0-0---0-0---|"
+   },
+   {
+    "t": "mono",
+    "text": "        B                 G#m\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\n        ↓   ↓ ↑   ↑ ↓     ↓   ↓ ↑   ↑ ↓\ne (1) |-2---2-2---2-2---|-4---4-4---4-4---|\nB (2) |-4---4-4---4-4---|-4---4-4---4-4---|\nG (3) |-4---4-4---4-4---|-4---4-4---4-4---|\nD (4) |-4---4-4---4-4---|-6---6-6---6-6---|\nA (5) |-2---2-2---2-2---|-6---6-6---6-6---|\nE (6) |-----------------|-4---4-4---4-4---|"
+   },
+   {
+    "t": "h",
+    "text": "C · Schluss"
+   },
+   {
+    "t": "p",
+    "text": "Auf **B** enden. Die Quelle zeigt gut zwei Takte B, die Länge ist geschätzt."
+   },
+   {
+    "t": "mono",
+    "text": "        B                 B\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\ne (1) |---------2-------|---------2-------|\nB (2) |-----4-------4---|-----4-------4---|\nG (3) |---4---4---4---4-|---4---4---4---4-|\nD (4) |-----------------|-----------------|\nA (5) |-2---------------|-2---------------|\nE (6) |-----------------|-----------------|"
+   },
+   {
+    "t": "h",
+    "text": "Leichte Variante",
+    "sub": "Capo 4, ohne Barré"
+   },
+   {
+    "t": "p",
+    "text": "**Capo im 4. Bund**, gleiche Tonhöhe, nur offene Griffe: Emaj7 wird **Cmaj7**, E wird **C (x32010)**, B wird **G**, C#m wird **Am**, G#m wird **Em**. Ablauf, Zupfmuster und Anschlag bleiben gleich. Bünde zählen ab dem Capo."
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "Cmaj7",
+      "frets": "x32000",
+      "fingers": "-32---",
+      "sub": "statt Emaj7"
+     },
+     {
+      "name": "G",
+      "frets": "320003",
+      "fingers": "21---3",
+      "sub": "statt B"
+     },
+     {
+      "name": "Am",
+      "frets": "x02210",
+      "fingers": "--231-",
+      "sub": "statt C#m"
+     },
+     {
+      "name": "Em",
+      "frets": "022000",
+      "fingers": "-23---",
+      "sub": "statt G#m"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "text": "**Teil A mit Capo 4:**"
+   },
+   {
+    "t": "mono",
+    "text": "        Cmaj7             Cmaj7\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\ne (1) |---------0-------|---------0-------|\nB (2) |-----0-------0---|-----0-------0---|\nG (3) |---0---0---0---0-|---0---0---0---0-|\nD (4) |-----------------|-----------------|\nA (5) |-3---------------|-3---------------|\nE (6) |-----------------|-----------------|"
+   },
+   {
+    "t": "mono",
+    "text": "        G                 Am\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\ne (1) |---------3-------|---------0-------|\nB (2) |-----0-------0---|-----1-------1---|\nG (3) |---0---0---0---0-|---2---2---2---2-|\nD (4) |-----------------|-----------------|\nA (5) |-----------------|-0---------------|\nE (6) |-3---------------|-----------------|"
+   },
+   {
+    "t": "p",
+    "text": "**Teil B mit Capo 4:** wie Teil A, im letzten Takt Em statt Am."
+   },
+   {
+    "t": "mono",
+    "text": "        G                 Em\n        1 + 2 + 3 + 4 +   1 + 2 + 3 + 4 +\ne (1) |---------3-------|---------0-------|\nB (2) |-----0-------0---|-----0-------0---|\nG (3) |---0---0---0---0-|---0---0---0---0-|\nD (4) |-----------------|-----------------|\nA (5) |-----------------|-----------------|\nE (6) |-3---------------|-0---------------|"
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen",
+    "sub": "Akkorde und YouTube"
+   },
+   {
+    "t": "link",
+    "text": "Akkorde zum Mitlaufen auf Chordify",
+    "url": "https://chordify.net/chords/take-care-songs/feel-like-dyin-acoustic-cover-chords"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Take+Care+Feel+Like+Dyin+acoustic+cover+guitar+tutorial"
+   }
+  ],
+  "note": "Akkorde, Folge und Kammerton nach Chordify (zwei Einträge, automatisch erkannt; Chordify nennt als Tonart gis-Moll). Tempo 120 und E-Dur nach songbpm.com. Reihenfolge der Songteile nach lyricstranslate.com. Dass es ein Cover von „F33l Lik3 Dyin“ ist, ergibt sich aus Titel und identischen Songwritern (Shazam). Keinen Tab und kein Tutorial zu diesem Cover gefunden. Stimmung und Capo sind angenommen, Zupfmuster und Anschlag Vorschlag, Zuordnung der Teile geschätzt. Offen: Original-Stimmung, Original-Zupfmuster, Strophe 4 und Outro. Am besten per Hörprobe prüfen.",
+  "createdAt": "2026-12-28T17:53:05Z",
+  "status": "teilweise",
+  "quelle": "https://chordify.net/chords/take-care-songs/feel-like-dyin-acoustic-cover-chords"
  }
 ]
