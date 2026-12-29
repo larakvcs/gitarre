@@ -320,6 +320,7 @@ const TUNINGS = [
   { id:'standard', name:'Standard', notes:['E2','A2','D3','G3','B3','E4'] },
   { id:'dropd', name:'Drop D', notes:['D2','A2','D3','G3','B3','E4'] },
   { id:'oldpine', name:'Old Pine', notes:['C2','G2','C3','G3','G3','C4'] },
+  { id:'intheend', name:'In the End', notes:['C#2','G#2','C#3','F#3','A#3','D#4'] },
 ];
 const A4 = 440;
 const HZ = new Intl.NumberFormat('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1});
@@ -501,6 +502,7 @@ const KNOWN = [
   {name:'Standard', tuning:'E A D G B E', notes:['E2','A2','D3','G3','B3','E4']},
   {name:'Drop D', tuning:'D A D G B E', notes:['D2','A2','D3','G3','B3','E4']},
   {name:'Old Pine', tuning:'C G C G G C', notes:['C2','G2','C3','G3','G3','C4']},
+  {name:'In the End', tuning:'C# G# C# F# A# D#', notes:['C#2','G#2','C#3','F#3','A#3','D#4']},
 ];
 const cmp = (x,y) => String(x||'').localeCompare(String(y||''), 'de', {sensitivity:'base'});
 const SORTS = {
