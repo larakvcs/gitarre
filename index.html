@@ -164,7 +164,9 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .sheets img{display:block;width:100%;height:auto}
 .sec{border-bottom:2px solid var(--tinte)}
 .sec-h{width:100%;background:none;border:0;padding:18px 0 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;font-family:var(--plakat);font-size:clamp(26px,7vw,36px);line-height:.95;text-transform:uppercase;color:var(--tinte);min-height:56px}
-.sec-h small{display:block;font-family:var(--klein);font-size:15px;line-height:1.2;color:var(--tinte-leise);margin-top:6px;text-transform:uppercase}
+.mal{font-family:var(--plakat);font-size:22px;line-height:1;margin:18px 0 -8px}
+.sec-h small{display:block;font-family:var(--klein);font-size:21px;line-height:1.2;color:var(--tinte);margin-top:6px;text-transform:none}
+.source:empty{display:none}
 .sec-h i{flex:none;width:28px;height:28px;border:1.5px solid var(--tinte);position:relative}
 .sec-h i::before,.sec-h i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--tinte);transform:translate(-50%,-50%)}
 .sec-h i::after{transform:translate(-50%,-50%) rotate(90deg)}
@@ -662,7 +664,7 @@ function openTab(id, push = true){
   $('t-sheets').innerHTML = (t.images||[]).map(imgUrl).filter(Boolean).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="Blatt ${esc(t.title)}" loading="lazy"></a>`).join('');
   const blockHtml = b => {
     if (b.t==='p') return `<p>${rich(b.text)}</p>`;
-    if (b.t==='mono') return `<pre data-raw="${esc(String(b.text).replace(/([A-G])#/g,'$1♯'))}"></pre>`;
+    if (b.t==='mono') return `${b.x?`<div class="mal">${esc(tidy(b.x))}</div>`:''}<pre data-raw="${esc(String(b.text).replace(/([A-G])#/g,'$1♯'))}"></pre>`;
     if (b.t==='list') return `<ul>${(b.items||[]).map(i=>`<li>${rich(i)}</li>`).join('')}</ul>`;
     if (b.t==='table') return `<table>${(b.rows||[]).map(r=>`<tr>${r.map(c=>`<td>${rich(c)}</td>`).join('')}</tr>`).join('')}</table>`;
     if (b.t==='chords') return `<div class="chords">${(b.items||[]).map(c=>`<div class="chord"><b>${esc(tidy(c.name))}</b><small>${esc(tidy(c.sub||''))}</small>${chordSvg(c)}<code>${esc([...(c.frets||'')].join('-'))}</code></div>`).join('')}</div>`;

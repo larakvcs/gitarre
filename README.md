@@ -12,22 +12,21 @@ Laras Gitarren-App: Stimmgerät mit Mikrofon + Tabs. Läuft als installierbare W
 ```json
 {"id":"songtitel-kuenstler","title":"…","artist":"…","tuning":"E A D G B E","tuningName":"Standard",
  "tuningNotes":["E2","A2","D3","G3","B3","E4"],"capo":"2","key":"E-Dur","tempo":"~120","kind":"tab",
- "images":[],"note":"Quellen / Hinweis","createdAt":"2026-12-14T19:00:00Z","status":"optional, z. B. Geschätzt",
- "blocks":[{"t":"h","text":"Abschnitt","sub":"Untertitel"},{"t":"p","text":"Text mit **fett**"},
-   {"t":"mono","text":"e |---0---|\n…"},{"t":"list","items":["…"]},{"t":"table","rows":[["a","b"]]},
+ "images":[],"quellen":"Quellen / Hinweis, nicht sichtbar","createdAt":"2026-12-14T19:00:00Z","status":"optional, z. B. Geschätzt",
+ "blocks":[{"t":"h","text":"Abschnitt","sub":"Untertitel"},   {"t":"mono","x":"4x","text":"e |---0---|\n…"},{"t":"table","rows":[["a","b"]]},
    {"t":"chords","items":[{"name":"A","frets":"x02220","fingers":"--123-","barre":{"fret":2,"from":5,"to":1}}]},
    {"t":"link","text":"YouTube-Tutorial","url":"https://…"}]}
 ```
 
 ## Aufbau eines Tabs
 
-Alle Tabs haben genau diese Reihenfolge, neue bitte auch:
+Lara will schlichte Tabs: nur Griffe, Noten und wie oft gespielt wird. **Keine Beschreibungen, keine `p`-Blöcke.** Reihenfolge:
 
-1. Einleitung (`p`): Capo-Hinweis, Saitennummern, Technik, was belegt und was Vorschlag ist
-2. „Griffe“ (`h`): alle Griffbilder des Songs in einem `chords`-Block, danach Grifftipps. Bei anderer Stimmung steht hier zuerst die Umstimm-Tabelle
-3. „Zupfmuster und Anschlag“ (`h`): **Zupffolge** und/oder Anschlag mit Zählweise, je Muster ein Beispieltakt (`mono`: Akkord, Zählzeile, Pfeile, 6 Saiten)
-4. „Ablauf“ (`h` + `table`): alle Songteile in Reihenfolge mit Buchstabe, Wiederholungen und Akkordfolge
-5. Teile mit Buchstaben (`h`): „A · Intro“, „B · Strophe“, „C · Refrain“ …, je eine kurze Anleitung und ein Tab (`mono`) mit allen 6 Saiten, beschriftet `e (1) |` bis `E (6) |`. Der Akkordname steht genau über seiner ersten Note, bei zwei Akkorden im Takt kommt der zweite auf die 3
-6. Optional: leichte Variante, Original-Stimmung, zuletzt „Tutorials zum Mitspielen“ (`link`)
+1. „Griffe“ (`h`): alle Griffbilder in einem `chords`-Block, `sub` höchstens ein paar Wörter
+2. „Ablauf“ (`h` + `table`): nur wenn Teile mehrfach oder in anderer Reihenfolge vorkommen, Zeilen wie `["Strophe 1","A 4x"]`
+3. Teile (`h`): „A · Intro“, „B · Strophe“ …, die Wiederholungszahl steht im `sub` („4x“, „1x“ oder „Anzahl offen“). Darunter die Tabs (`mono`) mit allen 6 Saiten, beschriftet `e (1) |` bis `E (6) |`, Akkordname über der ersten Note, Anschlagpfeile falls nötig
+4. Optional „Leichte Variante“ (Stimmung und Capo im `sub`), zuletzt „Tutorials zum Mitspielen“ (`link`)
 
-Quellen, Schätzungen und Lücken stehen ehrlich in `note`, `quelle` (Haupt-Link) und `status` („teilweise“ oder „Geschätzt“). Nichts erfinden: Was keine Quelle belegt, heißt im Tab „Vorschlag“, „geschätzt“ oder „offen“.
+Gleiche Takte hintereinander nur einmal schreiben und mit `"x":"4x"` am `mono`-Block kennzeichnen, das steht groß über dem Tab. „4 Takte“ ist keine Wiederholungszahl und gehört nicht ins `sub`.
+
+Quellen, Schätzungen und Lücken stehen ehrlich in `quellen` (wird in der App nicht angezeigt), `quelle` (Haupt-Link) und `status` („teilweise“ oder „Geschätzt“, in der Liste sichtbar). Nichts erfinden: Ist die Anzahl nicht belegt, steht dort „Anzahl offen“ oder „geschätzt“.
