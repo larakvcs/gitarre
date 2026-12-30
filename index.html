@@ -323,6 +323,7 @@ const TUNINGS = [
   { id:'dropd', name:'Drop D', notes:['D2','A2','D3','G3','B3','E4'] },
   { id:'oldpine', name:'Old Pine', notes:['C2','G2','C3','G3','G3','C4'] },
   { id:'intheend', name:'In the End', notes:['C#2','G#2','C#3','F#3','A#3','D#4'] },
+  { id:'cycling', name:'Cycling Trivialities', notes:['D2','A2','D3','A3','B3','E4'] },
 ];
 const A4 = 440;
 const HZ = new Intl.NumberFormat('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1});
@@ -341,7 +342,7 @@ function fromHash(){
   return { name: m[1] || 'Eigene', notes };
 }
 try { const c = JSON.parse(localStorage.getItem('tuner-custom') || 'null');
-  if (c && Array.isArray(c.notes) && c.notes.length === 6 && c.notes.every(n => /^[A-G](#|b)?-?\d$/.test(n)) && !TUNINGS.find(x => x.notes.join() === c.notes.join()))
+  if (c && Array.isArray(c.notes) && c.notes.length === 6 && !(c.name === 'Cycling Trivialities' && c.notes[0] === 'C2') /* alte Fassung, ersetzt */ && c.notes.every(n => /^[A-G](#|b)?-?\d$/.test(n)) && !TUNINGS.find(x => x.notes.join() === c.notes.join()))
     TUNINGS.push({ id:'custom', name: String(c.name || 'Eigene').slice(0,24), notes: c.notes });
 } catch(e) {}
 let tuning = TUNINGS[0], locked = null, done = new Set();
@@ -505,6 +506,7 @@ const KNOWN = [
   {name:'Drop D', tuning:'D A D G B E', notes:['D2','A2','D3','G3','B3','E4']},
   {name:'Old Pine', tuning:'C G C G G C', notes:['C2','G2','C3','G3','G3','C4']},
   {name:'In the End', tuning:'C# G# C# F# A# D#', notes:['C#2','G#2','C#3','F#3','A#3','D#4']},
+  {name:'Cycling Trivialities', tuning:'D A D A B E', notes:['D2','A2','D3','A3','B3','E4']},
 ];
 const cmp = (x,y) => String(x||'').localeCompare(String(y||''), 'de', {sensitivity:'base'});
 const SORTS = {
