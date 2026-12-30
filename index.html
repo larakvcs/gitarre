@@ -34,7 +34,7 @@ h1{font-family:var(--plakat);font-weight:400;font-size:clamp(56px,18.5vw,120px);
 .tunings{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
 .tun{background:transparent;border:1px solid var(--tinte);border-radius:0;padding:8px 12px;min-height:44px;text-align:left;display:grid;gap:0}
 .tun{flex:1 1 auto;min-width:0;max-width:100%}
-@media(max-width:560px){.tun{min-width:26%}} /* Reihen füllen die Breite, höchstens drei pro Reihe */
+@media(max-width:560px){.tunings{gap:5px}.tun{padding:4px 7px;align-content:center}.tun b{font-size:13px!important;line-height:1.15!important}.tun span{font-size:12px!important;line-height:1.15}} /* flach: am Handy vier pro Reihe, Reihen füllen die Breite */
 .tun b,.tun span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tun b{font-size:14px;font-weight:700;line-height:1.2}
 .tun span{font-family:var(--grotesk);font-variant-numeric:tabular-nums;font-size:13px;color:var(--tinte-leise)}
