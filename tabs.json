@@ -94,6 +94,7 @@
   "kind": "tab",
   "status": "Geschätzt",
   "tempo": "~118",
+  "takt": 4,
   "title": "March 15, 2005",
   "tuning": "E A D G B E",
   "tuningName": "Standard",
@@ -105,7 +106,7 @@
    "B3",
    "E4"
   ],
-  "quellen": "Geschätzt aus einer 30-Sekunden-Hörprobe, Tabs oder Akkorde zum Vergleich gab es online nicht (Suche Dezember 2026). Griffe, Tonart und Capo-Variante sind nachgerechnet, Muster und Ablauf sind Vorschläge."
+  "quellen": "Geschätzt aus einer 30-Sekunden-Hörprobe, Tabs oder Akkorde zum Vergleich gab es online nicht (Suche Dezember 2026). Griffe, Tonart und Capo-Variante sind nachgerechnet, Muster und Ablauf sind Vorschläge. Klick, geprüft 30.12.2026: Tempo nur aus 30-Sekunden-Hörprobe geschätzt."
  },
  {
   "id": "misunderstood-gone-like-summer",
@@ -194,6 +195,7 @@
   "kind": "tab",
   "status": "Geschätzt",
   "tempo": "~117",
+  "takt": 4,
   "title": "Misunderstood (Olympia)",
   "tuning": "E A D G B E",
   "tuningName": "Standard",
@@ -205,7 +207,7 @@
    "B3",
    "E4"
   ],
-  "quellen": "Geschätzt aus einer 30-Sekunden-Hörprobe, Tabs oder Akkorde zum Vergleich gab es online nicht (Suche Dezember 2026). Griffe, Tonart und klingende Akkorde bei Capo 2 sind nachgerechnet (F#-dorisch hat dieselben Töne wie E-Dur). Muster und Ablauf sind Vorschläge."
+  "quellen": "Geschätzt aus einer 30-Sekunden-Hörprobe, Tabs oder Akkorde zum Vergleich gab es online nicht (Suche Dezember 2026). Griffe, Tonart und klingende Akkorde bei Capo 2 sind nachgerechnet (F#-dorisch hat dieselben Töne wie E-Dur). Muster und Ablauf sind Vorschläge. Klick, geprüft 30.12.2026: Tempo nur aus 30-Sekunden-Hörprobe geschätzt."
  },
  {
   "id": "old-pine-ben-howard",
@@ -441,7 +443,8 @@
   "images": [],
   "key": "C (klingt F)",
   "kind": "tab",
-  "tempo": "~139",
+  "tempo": "~129",
+  "takt": 4,
   "title": "Old Pine",
   "tuning": "C G C G G C",
   "tuningName": "Old Pine",
@@ -454,7 +457,7 @@
    "C4"
   ],
   "quelle": "https://www.youtube.com/watch?v=fMGUmB8ZvyE",
-  "quellen": "Griffe und Zupffolgen nach der Video-Lektion von Goliath Guitar Tutorials (Teil 1 + 2). Stimmung, Capo, die Intro-Melodie und Akkord 1 und 2 passen auch zu guitartabs.cc, Akkord 3 und die Folge im Refrain weichen dort ab, das Tempo steht bei Shazam, die Tonart ist aus Akkord 1 abgeleitet. Rhythmus, Fingersätze ab dem Refrain und Wiederholungen sind Vorschläge."
+  "quellen": "Griffe und Zupffolgen nach der Video-Lektion von Goliath Guitar Tutorials (Teil 1 + 2). Stimmung, Capo, die Intro-Melodie und Akkord 1 und 2 passen auch zu guitartabs.cc, Akkord 3 und die Folge im Refrain weichen dort ab, das Tempo steht bei Shazam, die Tonart ist aus Akkord 1 abgeleitet. Rhythmus, Fingersätze ab dem Refrain und Wiederholungen sind Vorschläge. Klick, geprüft 30.12.2026: Tempo 129 nach tunebat und getsongbpm, 130 nach songbpm (Albumversion 5:29, 4/4); Shazam nennt 133 und 139."
  },
  {
   "id": "fever-dream-movements",
@@ -472,7 +475,8 @@
   ],
   "capo": "1",
   "key": "G (klingt Ab)",
-  "tempo": "~101",
+  "tempo": "101",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -599,7 +603,7 @@
   "status": "teilweise",
   "quelle": "https://www.chords-and-tabs.net/song/name/movements-fever-dream",
   "createdAt": "2026-12-14T21:00:00Z",
-  "quellen": "Akkorde, Capo 1 und Ablauf nach zwei Akkordfassungen auf chords-and-tabs.net und guitartabsexplorer.com, Tonart Ab und Tempo nach AcousticBrainz. Zupfmuster, Anschlag und Taktlängen sind geschätzt. Eine dritte Fassung spielt den Song in Drop D mit Capo 3, die zweite Gitarre daraus ist hier nicht ausgeschrieben."
+  "quellen": "Akkorde, Capo 1 und Ablauf nach zwei Akkordfassungen auf chords-and-tabs.net und guitartabsexplorer.com, Tonart Ab und Tempo nach AcousticBrainz. Zupfmuster, Anschlag und Taktlängen sind geschätzt. Eine dritte Fassung spielt den Song in Drop D mit Capo 3, die zweite Gitarre daraus ist hier nicht ausgeschrieben. Klick, geprüft 30.12.2026: Tempo 101 und 4/4 nach songbpm und AcousticBrainz."
  },
  {
   "id": "couch-dexter-and-the-moonrocks",
@@ -617,7 +621,8 @@
   ],
   "capo": "",
   "key": "",
-  "tempo": "~110",
+  "tempo": "109",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -689,7 +694,7 @@
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "teilweise",
   "quelle": "https://pt.ultimate-guitar.com/tab/dexter-and-the-moonrocks/couch-chords-4085062",
-  "quellen": "Akkorde G und D ohne Capo nach Ultimate Guitar (nur ein Abschnitt lesbar), Tempo nach PaidTabs. Eine zweite Quelle für die Akkorde war nicht lesbar. Refrain, Wiederholungen, Zupfmuster und Anschlag sind geschätzt."
+  "quellen": "Akkorde G und D ohne Capo nach Ultimate Guitar (nur ein Abschnitt lesbar), Tempo nach PaidTabs. Eine zweite Quelle für die Akkorde war nicht lesbar. Refrain, Wiederholungen, Zupfmuster und Anschlag sind geschätzt. Klick, geprüft 30.12.2026: Tempo 109 nach Shazam, 110 nach PaidTabs, Taktart angenommen."
  },
  {
   "id": "cycling-trivialities-jose-gonzalez",
@@ -707,7 +712,8 @@
   ],
   "capo": "2",
   "key": "",
-  "tempo": "~108",
+  "tempo": "~110",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -977,7 +983,7 @@
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "teilweise",
   "quelle": "https://www.guitartabs.cc/tabs/j/jose_gonzalez/cycling_trivialities_tab_ver_2.html",
-  "quellen": "Stimmung D A D A B E mit Capo 2 nach chords-and-tabs.net (Version 3) und Laras Hinweis; C G C G A D mit Capo 4 klingt gleich und ist nur die Ausweichvariante. Aufbau und Muster nach guitartabs.cc (Version 2), Töne abgeglichen mit zwei Tabs bei Ultimate Guitar, Tempo nach Shazam und AcousticBrainz. Fingersätze sind Vorschläge. Unsicher sind die Zwischenbässe der Bridge und Saite 5 im Mittelteil, einige Schlusstakte fehlen."
+  "quellen": "Stimmung D A D A B E mit Capo 2 nach chords-and-tabs.net (Version 3) und Laras Hinweis; C G C G A D mit Capo 4 klingt gleich und ist nur die Ausweichvariante. Aufbau und Muster nach guitartabs.cc (Version 2), Töne abgeglichen mit zwei Tabs bei Ultimate Guitar, Tempo nach Shazam und AcousticBrainz. Fingersätze sind Vorschläge. Unsicher sind die Zwischenbässe der Bridge und Saite 5 im Mittelteil, einige Schlusstakte fehlen. Klick, geprüft 30.12.2026: Tempo: Shazam 108, getsongbpm (4/4) und ChordU 110, songbpm 112; vermutlich ohne Klick eingespielt."
  },
  {
   "id": "submerge-movements",
@@ -995,7 +1001,8 @@
   ],
   "capo": "1",
   "key": "C (klingt Db)",
-  "tempo": "",
+  "tempo": "152",
+  "takt": 3,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -1163,7 +1170,7 @@
   "status": "teilweise",
   "quelle": "https://www.guitartabsexplorer.com/movements/submerge-chords",
   "createdAt": "2026-12-14T21:00:00Z",
-  "quellen": "Akkorde, Capo 1 und Ablauf nach guitartabsexplorer.com und chords-and-tabs.net (dieselbe Fassung), Capo auch in zwei Riff-Tabs auf ultimate-guitar.com, Tonart Db nach songdata.io und AcousticBrainz. Zupfmuster, Anschlag und Taktlängen sind geschätzt. Das Riff und die zweite Gitarre sind noch nicht ausgeschrieben."
+  "quellen": "Akkorde, Capo 1 und Ablauf nach guitartabsexplorer.com und chords-and-tabs.net (dieselbe Fassung), Capo auch in zwei Riff-Tabs auf ultimate-guitar.com, Tonart Db nach songdata.io und AcousticBrainz. Zupfmuster, Anschlag und Taktlängen sind geschätzt. Das Riff und die zweite Gitarre sind noch nicht ausgeschrieben. Klick, geprüft 30.12.2026: Tempo 152 im 3/4-Takt nach songbpm, 152 nach songdata, 150 nach Chordify; AcousticBrainz 101 ist zwei Drittel davon. Offen: Die Taktlängen im Tab sind noch als 4/4 geschätzt und passen nicht zum 3/4-Klick."
  },
  {
   "id": "i-caught-myself-paramore",
@@ -1181,7 +1188,8 @@
   ],
   "capo": "",
   "key": "A",
-  "tempo": "~116",
+  "tempo": "116",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -1373,7 +1381,7 @@
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "teilweise",
   "quelle": "https://www.chords-and-tabs.net/song/name/paramore-i-caught-myself-3",
-  "quellen": "Akkorde nach e-chords.com und chords-and-tabs.net, Riff nach Ultimate Guitar und chords-and-tabs.net, Songaufbau nach Paramore Wiki. Tonart A und 116 BPM nach AcousticBrainz, also normale Stimmung ohne Runterstimmen. Zupfmuster, Anschlag, Taktlängen und Wiederholungen sind geschätzt."
+  "quellen": "Akkorde nach e-chords.com und chords-and-tabs.net, Riff nach Ultimate Guitar und chords-and-tabs.net, Songaufbau nach Paramore Wiki. Tonart A und 116 BPM nach AcousticBrainz, also normale Stimmung ohne Runterstimmen. Zupfmuster, Anschlag, Taktlängen und Wiederholungen sind geschätzt. Klick, geprüft 30.12.2026: Tempo 116 und 4/4 nach songbpm und songdata."
  },
  {
   "id": "alls-well-that-ends-rainbow-kitten-surprise",
@@ -1391,7 +1399,8 @@
   ],
   "capo": "",
   "key": "G#m",
-  "tempo": "~120",
+  "tempo": "120",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -1521,7 +1530,7 @@
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "teilweise",
   "quelle": "https://www.guitartabsexplorer.com/rainbow-kitten-surprise/alls-well-that-ends-tab",
-  "quellen": "Riff nach guitartabsexplorer.com, Tempo nach Shazam (119) und Klangio (120), Akkorde nach Klangio (automatisch erkannt). ChordU nennt Eb und 75 BPM, die Riff-Töne passen aber zu G#m. Tonart, Verteilung der Akkorde, Taktlängen und Zupfmuster sind geschätzt."
+  "quellen": "Riff nach guitartabsexplorer.com, Tempo nach Shazam (119) und Klangio (120), Akkorde nach Klangio (automatisch erkannt). ChordU nennt Eb und 75 BPM, die Riff-Töne passen aber zu G#m. Tonart, Verteilung der Akkorde, Taktlängen und Zupfmuster sind geschätzt. Klick, geprüft 30.12.2026: Tempo 120 und 4/4 nach songbpm und Klangio."
  },
  {
   "id": "navy-blue-the-story-so-far",
@@ -1540,6 +1549,7 @@
   "capo": "",
   "key": "C-Dur",
   "tempo": "115",
+  "takt": 3,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -1775,7 +1785,7 @@
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "vereinfacht",
   "quelle": "https://www.songsterr.com/a/wsa/story-so-far-navy-blue-tab-s398273",
-  "quellen": "Stimmung, 3/4-Takt, Tempo, Akkordfolge und Ablauf nach Songsterr (Tab 398273). Zupfmuster vereinfacht, Akkordnamen abgeleitet, Fingersätze Vorschlag. Die frühere Fassung (Standard-Stimmung, 4/4) war falsch."
+  "quellen": "Stimmung, 3/4-Takt, Tempo, Akkordfolge und Ablauf nach Songsterr (Tab 398273). Zupfmuster vereinfacht, Akkordnamen abgeleitet, Fingersätze Vorschlag. Die frühere Fassung (Standard-Stimmung, 4/4) war falsch. Klick, geprüft 30.12.2026: Tempo 115 und 3/4 nach songbpm, songdata und Shazam."
  },
  {
   "id": "losing-fight-movements",
@@ -1793,7 +1803,8 @@
   ],
   "capo": "",
   "key": "D / Bm",
-  "tempo": "",
+  "tempo": "75",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -1989,7 +2000,7 @@
   "status": "teilweise",
   "quelle": "https://www.guitartabsexplorer.com/movements/losing-fight-chords",
   "createdAt": "2026-12-14T21:00:00Z",
-  "quellen": "Akkorde und Ablauf nach guitartabsexplorer.com und chords-and-tabs.net (dieselbe Fassung von Don Czarski), Teil F und G nach dem Akustik-Tab auf guitartabsexplorer.com. Zupfmuster, Anschlag und Taktlängen sind geschätzt, ein Tempo war nicht belegt. Beim Akustik-Tab passen die Saitennamen der Quelle nicht zur genannten Stimmung, die Töne passen aber zu Bm, A, D und G."
+  "quellen": "Akkorde und Ablauf nach guitartabsexplorer.com und chords-and-tabs.net (dieselbe Fassung von Don Czarski), Teil F und G nach dem Akustik-Tab auf guitartabsexplorer.com. Zupfmuster, Anschlag und Taktlängen sind geschätzt, ein Tempo war nicht belegt. Beim Akustik-Tab passen die Saitennamen der Quelle nicht zur genannten Stimmung, die Töne passen aber zu Bm, A, D und G. Klick, geprüft 30.12.2026: Tempo 75 nach Shazam und Chordify, Taktart angenommen."
  },
  {
   "id": "clairvoyant-the-story-so-far",
@@ -2007,7 +2018,8 @@
   ],
   "capo": "1",
   "key": "G-Dur (Griffbild), klingt As-Dur",
-  "tempo": "",
+  "tempo": "~86",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -2173,7 +2185,7 @@
   "createdAt": "2026-12-14T21:00:00Z",
   "status": "teilweise",
   "quelle": "https://www.guitaretab.com/t/the-story-so-far/356256.html",
-  "quellen": "Stimmung und Capo nach Songsterr, dieselben Tonhöhen nennen e-chords.com, guitaretab.com und ein Tab bei Ultimate Guitar. Riffs nach diesen Tabs. Der genaue Rhythmus, die Fingersätze und das Tempo sind nicht belegt, das Outro ist nicht ausgeschrieben."
+  "quellen": "Stimmung und Capo nach Songsterr, dieselben Tonhöhen nennen e-chords.com, guitaretab.com und ein Tab bei Ultimate Guitar. Riffs nach diesen Tabs. Der genaue Rhythmus, die Fingersätze und das Tempo sind nicht belegt, das Outro ist nicht ausgeschrieben. Klick, geprüft 30.12.2026: Tempo 86 und 4/4 nach songbpm, 86 nach songdata, 87 nach Shazam, 88 nach Chordify."
  },
  {
   "id": "violent-pictures-dream-on-dreamer",
@@ -2191,7 +2203,8 @@
   ],
   "capo": "",
   "key": "e-Moll (Griffbild)",
-  "tempo": "~107",
+  "tempo": "80",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -2344,7 +2357,7 @@
   "createdAt": "2026-12-15T18:00:00Z",
   "status": "teilweise",
   "quelle": "https://www.chords-and-tabs.net/song/name/dream-on-dreamer-violent-pictures",
-  "quellen": "Akkordfolge und Aufbau nach chords-and-tabs.net, Tonhöhe nach ChordU und Chordify (automatisch erkannt). Zupfmuster, Anschlag und Taktlängen sind ein Vorschlag. Das Tempo ist unsicher: ChordU nennt 107, Chordify 79."
+  "quellen": "Akkordfolge und Aufbau nach chords-and-tabs.net, Tonhöhe nach ChordU und Chordify (automatisch erkannt). Zupfmuster, Anschlag und Taktlängen sind ein Vorschlag. Das Tempo ist unsicher: ChordU nennt 107, Chordify 79. Klick, geprüft 30.12.2026: Tempo 80 nach Shazam und songdata, 79 nach Chordify; ChordU (107) passt nicht dazu. Taktart angenommen."
  },
  {
   "id": "maine-hey-nothing",
@@ -2363,6 +2376,7 @@
   "capo": "1",
   "key": "Es-Dur / c-Moll",
   "tempo": "~81",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -2556,7 +2570,7 @@
   "createdAt": "2026-12-27T17:52:55Z",
   "status": "teilweise",
   "quelle": "https://tabs.ultimate-guitar.com/tab/hey-nothing/maine-tabs-5259789",
-  "quellen": "In der Playlist: Audiotree Live Version. Stimmung nach drei Tabs auf Ultimate Guitar (5259789, 5235573, 5314812), deren Noten hier nicht lesbar waren. Akkorde nach Ultimate Guitar (5270265), UkuTabs und Chordify, Tempo nach Chordify und ChordU (81 bis 83, automatisch erkannt). Ablauf nach UkuTabs und guitartabsexplorer.com; dort stehen andere Akkordnamen (Gm, Cm, C#maj7), die nicht zu den übrigen Quellen passen und nicht übernommen wurden. Capo abgeleitet, Griffe und Zupfmuster Vorschlag, Taktlängen teils geschätzt. Offen: das Original-Riff."
+  "quellen": "In der Playlist: Audiotree Live Version. Stimmung nach drei Tabs auf Ultimate Guitar (5259789, 5235573, 5314812), deren Noten hier nicht lesbar waren. Akkorde nach Ultimate Guitar (5270265), UkuTabs und Chordify, Tempo nach Chordify und ChordU (81 bis 83, automatisch erkannt). Ablauf nach UkuTabs und guitartabsexplorer.com; dort stehen andere Akkordnamen (Gm, Cm, C#maj7), die nicht zu den übrigen Quellen passen und nicht übernommen wurden. Capo abgeleitet, Griffe und Zupfmuster Vorschlag, Taktlängen teils geschätzt. Offen: das Original-Riff. Klick, geprüft 30.12.2026: Tempo 81 nach Chordify (Live-Fassung); Studiofassung 84 (songbpm: 168), Audiotree-Fassung selbst nicht belegt."
  },
  {
   "id": "feel-like-dyin-take-care",
@@ -2574,7 +2588,8 @@
   ],
   "capo": "",
   "key": "E-Dur",
-  "tempo": "~120",
+  "tempo": "120",
+  "takt": 4,
   "kind": "tab",
   "images": [],
   "blocks": [
@@ -2801,6 +2816,6 @@
   "createdAt": "2026-12-28T17:53:05Z",
   "status": "teilweise",
   "quelle": "https://chordify.net/chords/take-care-songs/feel-like-dyin-acoustic-cover-chords",
-  "quellen": "Akkorde, Folge und Kammerton nach Chordify (zwei Einträge, automatisch erkannt; Chordify nennt als Tonart gis-Moll). Tempo 120 und E-Dur nach songbpm.com. Reihenfolge der Songteile nach lyricstranslate.com. Dass es ein Cover von „F33l Lik3 Dyin“ ist, ergibt sich aus Titel und identischen Songwritern (Shazam). Keinen Tab und kein Tutorial zu diesem Cover gefunden. Stimmung und Capo sind angenommen, Zupfmuster und Anschlag Vorschlag, Zuordnung der Teile geschätzt. Offen: Original-Stimmung, Original-Zupfmuster, Strophe 4 und Outro. Am besten per Hörprobe prüfen."
+  "quellen": "Akkorde, Folge und Kammerton nach Chordify (zwei Einträge, automatisch erkannt; Chordify nennt als Tonart gis-Moll). Tempo 120 und E-Dur nach songbpm.com. Reihenfolge der Songteile nach lyricstranslate.com. Dass es ein Cover von „F33l Lik3 Dyin“ ist, ergibt sich aus Titel und identischen Songwritern (Shazam). Keinen Tab und kein Tutorial zu diesem Cover gefunden. Stimmung und Capo sind angenommen, Zupfmuster und Anschlag Vorschlag, Zuordnung der Teile geschätzt. Offen: Original-Stimmung, Original-Zupfmuster, Strophe 4 und Outro. Am besten per Hörprobe prüfen. Klick, geprüft 30.12.2026: Tempo 120 und 4/4 nach songbpm, 120 nach Chordify."
  }
 ]
