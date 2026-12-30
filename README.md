@@ -11,7 +11,7 @@ Laras Gitarren-App: Stimmgerät mit Mikrofon + Tabs. Läuft als installierbare W
 
 ```json
 {"id":"songtitel-kuenstler","title":"…","artist":"…","tuning":"E A D G B E","tuningName":"Standard",
- "tuningNotes":["E2","A2","D3","G3","B3","E4"],"capo":"2","key":"E-Dur","tempo":"~120","kind":"tab",
+ "tuningNotes":["E2","A2","D3","G3","B3","E4"],"capo":"2","key":"E-Dur","tempo":"~120","takt":4,"kind":"tab",
  "images":[],"quellen":"Quellen / Hinweis, nicht sichtbar","createdAt":"2026-12-14T19:00:00Z","status":"optional, z. B. Geschätzt",
  "blocks":[{"t":"h","text":"Abschnitt","sub":"Untertitel"},   {"t":"mono","x":"4x","text":"e |---0---|\n…"},{"t":"table","rows":[["a","b"]]},
    {"t":"chords","items":[{"name":"A","frets":"x02220","fingers":"--123-","barre":{"fret":2,"from":5,"to":1}}]},
@@ -19,6 +19,8 @@ Laras Gitarren-App: Stimmgerät mit Mikrofon + Tabs. Läuft als installierbare W
 ```
 
 `tuningNotes` immer angeben: Das Stimmgerät übernimmt jede Stimmung aus `tabs.json` automatisch zur Auswahl. Sonderstimmungen heißen in `tuningName` wie der Song.
+
+`tempo` und `takt` (Schläge pro Takt) steuern den Klick im Tab. Tempo mit zwei Quellen prüfen, auch auf halbes/doppeltes Tempo; „~“ davor, wenn es nicht sicher ist. Ohne `tempo` gibt es keinen Klick.
 
 ## Aufbau eines Tabs
 

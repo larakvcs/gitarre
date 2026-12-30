@@ -134,6 +134,12 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .btn{border:2px solid var(--tinte);border-radius:0;background:var(--tinte);color:var(--papier);font-family:var(--grotesk);font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:17px;padding:12px 20px;min-height:52px}
 .btn.ghost{background:transparent;color:var(--tinte)}
+.klick{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;padding:8px 0;background:var(--papier)}
+.klick[hidden]{display:none}
+.klick .btn[aria-pressed=true]{background:var(--tinte);color:var(--papier)}
+#k-an{flex:1}
+.k-pm{padding:0;width:52px;font-size:24px}
+#k-bpm{min-width:44px;text-align:center;font-family:var(--plakat);font-size:26px}
 .btn:disabled{background:transparent;color:var(--tinte-leise);border-color:var(--linie);cursor:default}
 .mic{font-family:var(--grotesk);font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:17px}
 .doc{margin-top:28px;border-top:2px solid var(--tinte)}
@@ -273,6 +279,7 @@ h1:focus{outline:none}
   <header class="kopf"><h1 id="t-title"></h1><div class="artist" id="t-artist"></div></header>
   <div class="facts" id="t-facts"></div>
   <div class="actions"><button class="btn" id="t-tune">Stimmen</button></div>
+  <div class="klick" id="klick" hidden><button class="btn ghost" id="k-an" aria-pressed="false">Klick an</button><button class="btn ghost k-pm" id="k-minus" aria-label="Klick langsamer">−</button><span id="k-bpm" aria-live="polite"></span><button class="btn ghost k-pm" id="k-plus" aria-label="Klick schneller">+</button></div>
   <div class="sheets" id="t-sheets"></div>
   <div class="doc" id="t-doc"></div>
   <div class="source" id="t-src"></div>
@@ -562,6 +569,7 @@ let curView = 'stimmen'; const pos = {};
 function show(v, push = true){
   pos[curView] = scrollY;
   if (v !== 'stimmen' && window.__stopMic) window.__stopMic();
+  if (v !== 'tab') klickStop();
   for (const [k,id] of Object.entries(views)) $(id).hidden = k !== v;
   const nav = (v === 'tab' || v === 'neu') ? 'tabs' : v;
   document.querySelectorAll('.tabbar button').forEach(b => b.setAttribute('aria-current', b.dataset.v === nav ? 'page' : 'false'));
@@ -663,6 +671,46 @@ function fitTabs(){
 $('t-doc').addEventListener('click', e => { const h = e.target.closest('.sec-h'); if (!h) return;
   const o = h.getAttribute('aria-expanded') !== 'true'; h.setAttribute('aria-expanded', o); h.nextElementSibling.hidden = !o; if (o) fitTabs(); });
 
+/* Klick (Metronom): ein fertig berechneter Loop, den das Audiosystem selbst wiederholt.
+   So hängt der Takt nicht an JavaScript-Timern und bleibt auch beim Scrollen stabil. */
+var kCtx = null, kSrc = null, kBpm = 0; // var: show() läuft schon vor dieser Zeile
+const kSong = t => { const n = parseFloat(String(t.tempo||'').replace(/[^0-9.,]/g,'').replace(',','.')); return n >= 30 && n <= 300 ? n : 0; };
+const kKey = t => 'klick-' + t.id + '-' + kSong(t);
+function klickBuffer(ctx, bpm, takt){
+  const sr = ctx.sampleRate, beat = sr*60/bpm, n = takt*4;
+  const buf = ctx.createBuffer(1, Math.round(beat*n), sr), d = buf.getChannelData(0), len = Math.floor(sr*.035);
+  for (let b=0;b<n;b++){ const s = Math.round(b*beat), eins = b%takt===0, f = eins ? 1760 : 1100, v = eins ? .95 : .6;
+    for (let i=0;i<len && s+i<d.length;i++) d[s+i] = v * Math.min(1, i/(sr*.0008)) * Math.exp(-i/(sr*.007)) * Math.sin(2*Math.PI*f*i/sr); }
+  return buf;
+}
+function klickStop(){
+  if (kSrc) { try { kSrc.stop(); } catch(e) {} kSrc.disconnect(); kSrc = null; }
+  $('k-an').textContent = 'Klick an'; $('k-an').setAttribute('aria-pressed', 'false');
+}
+function klickStart(){
+  klickStop();
+  try {
+    if (!kCtx) kCtx = new (window.AudioContext||window.webkitAudioContext)({latencyHint:'interactive'});
+    if (kCtx.state !== 'running') kCtx.resume();
+    kSrc = kCtx.createBufferSource(); kSrc.buffer = klickBuffer(kCtx, kBpm, +current.takt || 4); kSrc.loop = true;
+    kSrc.connect(kCtx.destination); kSrc.start();
+    $('k-an').textContent = 'Klick aus'; $('k-an').setAttribute('aria-pressed', 'true');
+  } catch(e) { klickStop(); toast('Klick ging nicht'); }
+}
+function klickSetup(t){
+  klickStop(); const n = kSong(t); $('klick').hidden = !n; if (!n) return;
+  let m = 0; try { m = parseFloat(localStorage.getItem(kKey(t))); } catch(e) {}
+  kBpm = m >= 30 && m <= 300 ? m : n; $('k-bpm').textContent = kBpm;
+}
+function klickStep(x){
+  kBpm = Math.min(300, Math.max(30, kBpm + x)); $('k-bpm').textContent = kBpm;
+  try { kBpm === kSong(current) ? localStorage.removeItem(kKey(current)) : localStorage.setItem(kKey(current), kBpm); } catch(e) {}
+  if (kSrc) klickStart();
+}
+$('k-an').addEventListener('click', () => kSrc ? klickStop() : klickStart());
+$('k-minus').addEventListener('click', () => klickStep(-1));
+$('k-plus').addEventListener('click', () => klickStep(1));
+
 const urls = [];
 function imgUrl(im){
   if (im && im.blob instanceof Blob) { const u = URL.createObjectURL(im.blob); urls.push(u); return u; }
@@ -674,6 +722,7 @@ function openTab(id, push = true){
   current = t;
   if (!seenIds.has(t.id)) { seenIds.add(t.id); saveSeen(); renderList(); }
   while (urls.length) URL.revokeObjectURL(urls.pop());
+  klickSetup(t);
   $('t-title').textContent = t.title; $('t-artist').textContent = t.artist;
   const facts = [[ t.tuningName && !same(t.tuningName, t.tuning) ? t.tuningName : 'Stimmung', t.tuning||'–', 'wide']];
   facts.push(['Capo', t.capo ? t.capo+'. Bund' : 'keins']);
