@@ -18,6 +18,8 @@ Laras Gitarren-App: Stimmgerät mit Mikrofon + Tabs. Läuft als installierbare W
    {"t":"link","text":"YouTube-Tutorial","url":"https://…"}]}
 ```
 
+`tuningNotes` immer angeben: Das Stimmgerät übernimmt jede Stimmung aus `tabs.json` automatisch zur Auswahl. Sonderstimmungen heißen in `tuningName` wie der Song.
+
 ## Aufbau eines Tabs
 
 Lara will schlichte Tabs: nur Griffe, Noten und wie oft gespielt wird. **Keine Beschreibungen, keine `p`-Blöcke.** Reihenfolge:
@@ -29,4 +31,4 @@ Lara will schlichte Tabs: nur Griffe, Noten und wie oft gespielt wird. **Keine B
 
 Gleiche Takte hintereinander nur einmal schreiben und mit `"x":"4x"` am `mono`-Block kennzeichnen, das steht groß über dem Tab. „4 Takte“ ist keine Wiederholungszahl und gehört nicht ins `sub`.
 
-Quellen, Schätzungen und Lücken stehen ehrlich in `quellen` (wird in der App nicht angezeigt), `quelle` (Haupt-Link) und `status` („teilweise“ oder „Geschätzt“, in der Liste sichtbar). Nichts erfinden: Ist die Anzahl nicht belegt, steht dort „Anzahl offen“ oder „geschätzt“.
+Quellen, Schätzungen und Lücken stehen ehrlich in `quellen` (wird in der App nicht angezeigt), `quelle` (Haupt-Link) und `status` („teilweise“ oder „Geschätzt“, in der App nicht sichtbar). Nichts erfinden: Ist die Anzahl nicht belegt, steht dort „Anzahl offen“ oder „geschätzt“.

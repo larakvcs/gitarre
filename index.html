@@ -374,6 +374,22 @@ function useTuning(notes, name){
   selectTuning(t.id);
 }
 window.__useTuning = useTuning;
+/* Alle Stimmungen aus den Tabs auswählbar machen (jede nur einmal) */
+window.__addTunings = list => {
+  let neu = false;
+  for (const { notes, name } of list) {
+    if (!Array.isArray(notes) || notes.length !== 6 || !notes.every(n => /^[A-G](#|b)?-?\d$/.test(n))) continue;
+    const key = notes.join(), old = TUNINGS.findIndex(x => x.notes.join() === key);
+    if (old >= 0 && TUNINGS[old].id !== 'custom') continue;
+    const plain = !name || String(name).replace(/\s/g,'') === notes.map(n=>nameOf(midiOf(n))).join('');
+    const t = { id:'tab-'+key, name: plain ? 'Eigene' : String(name).slice(0,24), notes };
+    if (old >= 0) { const war = tuning === TUNINGS[old]; TUNINGS.splice(old, 1, t); if (war) { tuning = t; try { localStorage.setItem('tuner-tuning', t.id); } catch(e) {} } }
+    else { const c = TUNINGS.findIndex(x => x.id === 'custom'); TUNINGS.splice(c >= 0 ? c : TUNINGS.length, 0, t); }
+    try { if (tuning !== t && localStorage.getItem('tuner-tuning') === t.id) { tuning = t; locked = null; done.clear(); renderStrings(); } } catch(e) {}
+    neu = true;
+  }
+  if (neu) renderTunings();
+};
 $('tunings').addEventListener('click', e => { const b = e.target.closest('.tun'); if (b) selectTuning(b.dataset.id); });
 $('strings').addEventListener('click', e => {
   const b = e.target.closest('.str'); if (!b) return; const i = +b.dataset.i;
@@ -534,6 +550,7 @@ async function refresh(){
   tabs = remote.concat(local.filter(l => !remote.find(r => r.id === l.id)));
   if (!seenIds.size) { tabs.forEach(t => seenIds.add(t.id)); saveSeen(); }
   loaded = true; renderFilters(); renderList();
+  window.__addTunings && window.__addTunings(tabs.map(t => ({ notes: t.tuningNotes, name: t.tuningName })));
   if (current && !$('v-tab').hidden && !tabs.find(t => t.id === current.id)) show('tabs');
 }
 function saveSeen(){ try { localStorage.setItem('tabs-seen', JSON.stringify([...seenIds])); } catch(e) {} }
@@ -587,7 +604,7 @@ function renderList(){
   if (!loaded) { $('list').innerHTML=''; return; }
   $('list').innerHTML = list.length ? list.map(t => `<button class="row" data-id="${esc(t.id)}">
       <b>${esc(t.title)}</b><span class="a">${esc(t.artist)}</span>
-      <span class="t">${seenIds.has(t.id) ? '' : '<i class="neu">Neu</i>'}${t.status && !/^fertig$/i.test(t.status) ? `<i>${esc(t.status)}</i>` : ''}<i>${esc(tuningLabel(t))}</i></span></button>`).join('')
+      <span class="t">${seenIds.has(t.id) ? '' : '<i class="neu">Neu</i>'}<i>${esc(t.tuning || '–')}</i></span></button>`).join('')
     : `<p class="empty">${tabs.length ? 'Nichts gefunden' : ''}</p>`;
 }
 $('list').addEventListener('click', e => { const r=e.target.closest('.row'); if (r) openTab(r.dataset.id); });
