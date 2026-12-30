@@ -28,9 +28,9 @@ Lara will schlichte Tabs: nur Griffe, Noten und wie oft gespielt wird. **Keine B
 
 1. „Griffe“ (`h`): alle Griffbilder in einem `chords`-Block, `sub` höchstens ein paar Wörter
 2. „Ablauf“ (`h` + `table`): nur wenn Teile mehrfach oder in anderer Reihenfolge vorkommen, Zeilen wie `["Strophe 1","A 4x"]`
-3. Teile (`h`): „A · Intro“, „B · Strophe“ …, die Wiederholungszahl steht im `sub` („4x“, „1x“ oder „Anzahl offen“). Darunter die Tabs (`mono`) mit allen 6 Saiten, beschriftet `e (1) |` bis `E (6) |`, Akkordname über der ersten Note, Anschlagpfeile falls nötig
+3. Teile (`h`): „A · Intro“, „B · Strophe“ …, darunter **genau ein** `mono` mit allen Takten des Teils und allen 6 Saiten, beschriftet `e (1) |` bis `E (6) |`, Akkordname über der ersten Note, Anschlagpfeile falls nötig. Die Takte stehen alle in denselben 6 Zeilen nebeneinander, die App bricht selbst um
 4. Optional „Leichte Variante“ (Stimmung und Capo im `sub`), zuletzt „Tutorials zum Mitspielen“ (`link`)
 
-Gleiche Takte hintereinander nur einmal schreiben und mit `"x":"4x"` am `mono`-Block kennzeichnen, das steht groß über dem Tab. „4 Takte“ ist keine Wiederholungszahl und gehört nicht ins `sub`.
+**Ein Teil = ein Kasten = eine Anzahl.** `x` am `mono`-Block ist Pflicht und gilt immer für den ganzen Kasten (`"x":"4x"`, die App schreibt „Alles 4x“ in den Kopf des Kastens). Kommt der Teil mehrmals im Song vor, ist `x` eine Liste: `["Intro 2x","Strophe 4x"]`. Einzelne Takte nie mit eigener Anzahl versehen: ausschreiben oder einen eigenen Teil daraus machen. Ins `sub` gehört keine Anzahl, „4 Takte“ ist keine Wiederholungszahl.
 
-Quellen, Schätzungen und Lücken stehen ehrlich in `quellen` (wird in der App nicht angezeigt), `quelle` (Haupt-Link) und `status` („teilweise“ oder „Geschätzt“, in der App nicht sichtbar). Nichts erfinden: Ist die Anzahl nicht belegt, steht dort „Anzahl offen“ oder „geschätzt“.
+Quellen, Schätzungen und Lücken stehen ehrlich in `quellen` (wird in der App nicht angezeigt), `quelle` (Haupt-Link) und `status` („teilweise“ oder „Geschätzt“, in der App nicht sichtbar). Nichts erfinden: Ist die Anzahl nicht belegt, steht „ca. 4x“ (begründet geschätzt) oder bis wohin man im Kreis spielt („im Kreis bis zum Refrain“), nie „Anzahl offen“.
