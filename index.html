@@ -592,7 +592,7 @@ try { history.replaceState({v:'stimmen'}, ''); } catch(e){}
 addEventListener('popstate', e => { const st = e.state || {v:'stimmen'};
   if (st.v === 'tab' && st.id) openTab(st.id, false); else show(st.v === 'tab' ? 'tabs' : st.v, false); });
 document.querySelector('.tabbar').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.v); });
-if (location.hash === '#tabs') show('tabs', false);
+if (location.hash === '#tabs') { show('tabs', false); try { history.replaceState({v:'tabs'}, ''); } catch(e){} } // „Zurück“ aus einem Tab führt wieder zur Liste
 
 function toast(t){ const el=$('toast'); el.textContent=t; el.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>el.hidden=true, 2400); }
 
