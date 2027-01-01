@@ -122,6 +122,7 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .row .t{grid-row:1/3;grid-column:2;font-size:13px;text-align:right;display:grid;gap:4px;justify-items:end}
 .row .t i{font-style:normal;border:1px solid var(--tinte);padding:2px 6px;color:var(--tinte)}
 .row .t i.neu{background:var(--akzent);border-color:var(--akzent)}
+.row .t .l{color:var(--tinte-leise);font-size:14px}
 .empty{padding:24px 0;font-size:15px;color:var(--tinte-leise)}
 
 .back svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;margin-right:4px}
@@ -137,6 +138,9 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .btn{border:2px solid var(--tinte);border-radius:0;background:var(--tinte);color:var(--papier);font-family:var(--grotesk);font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:17px;padding:12px 20px;min-height:52px}
 .btn.ghost{background:transparent;color:var(--tinte)}
+.lern{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.lern button{background:transparent;border:1px solid var(--tinte);border-radius:0;padding:6px 4px;min-height:44px;font-size:16px;font-weight:700}
+.lern button[aria-pressed=true]{background:var(--akzent)}
 .klick{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;padding:8px 0;background:var(--papier)}
 .klick[hidden]{display:none}
 .klick .btn[aria-pressed=true]{background:var(--tinte);color:var(--papier)}
@@ -284,6 +288,7 @@ h1:focus{outline:none}
   <header class="kopf"><h1 id="t-title"></h1><div class="artist" id="t-artist"></div></header>
   <div class="facts" id="t-facts"></div>
   <div class="actions"><button class="btn" id="t-tune">Stimmen</button></div>
+  <div class="lern" id="t-lern" role="group" aria-label="Lernstand"></div>
   <div class="klick" id="klick" hidden><button class="btn ghost" id="k-an" aria-pressed="false">Klick an</button><button class="btn ghost k-pm" id="k-minus" aria-label="Klick langsamer">−</button><span id="k-bpm" aria-live="polite"></span><button class="btn ghost k-pm" id="k-plus" aria-label="Klick schneller">+</button></div>
   <div class="sheets" id="t-sheets"></div>
   <div class="doc" id="t-doc"></div>
@@ -549,6 +554,20 @@ const SORTS = {
 let sortBy = 'song'; try { const v = localStorage.getItem('tabs-sort'); if (SORTS[v]) sortBy = v; } catch(e) {}
 let remote = [], local = [], tabs = [], loaded = false, filter = 'Alle', current = null, note = '';
 let seenIds = new Set(); try { seenIds = new Set(JSON.parse(localStorage.getItem('tabs-seen') || '[]')); } catch(e) {}
+/* Lernstand pro Lied: nur auf dem Gerät, unabhängig von tabs.json. Nichts gewählt = noch nicht angefangen */
+const LERN = {start:'Angefangen', besser:'Wird besser', sitzt:'Sitzt'};
+let lern = {}; try { lern = JSON.parse(localStorage.getItem('tabs-lernstand')) || {}; } catch(e) {}
+function renderLern(){ $('t-lern').innerHTML = Object.entries(LERN).map(([k,l]) => `<button data-k="${k}" aria-pressed="${lern[current.id]===k}">${l}</button>`).join(''); }
+function setLern(id, k){
+  const alt = lern[id];
+  if (k) lern[id] = k; else delete lern[id];
+  try { localStorage.setItem('tabs-lernstand', JSON.stringify(lern)); }
+  catch(e) { if (alt) lern[id] = alt; else delete lern[id]; toast('Speichern ging nicht'); }
+  renderList();
+}
+$('t-lern').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || !current) return;
+  const k = b.dataset.k; setLern(current.id, lern[current.id] === k ? '' : k);
+  $('t-lern').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', lern[current.id] === x.dataset.k)); });
 function renderSorts(){ $('sorts').innerHTML = Object.entries(SORTS).map(([k,s]) => `<button role="option" data-k="${k}" aria-selected="${k===sortBy}">${s.name}</button>`).join(''); }
 
 /* Gerätespeicher für eigene Tabs */
@@ -621,7 +640,7 @@ function renderList(){
   if (!loaded) { $('list').innerHTML=''; return; }
   $('list').innerHTML = list.length ? list.map(t => `<button class="row" data-id="${esc(t.id)}">
       <b>${esc(t.title)}</b><span class="a">${esc(t.artist)}</span>
-      <span class="t">${seenIds.has(t.id) ? '' : '<i class="neu">Neu</i>'}<i>${esc(t.tuning || '–')}</i></span></button>`).join('')
+      <span class="t">${seenIds.has(t.id) ? '' : '<i class="neu">Neu</i>'}<i>${esc(t.tuning || '–')}</i>${LERN[lern[t.id]] ? `<span class="l">${LERN[lern[t.id]]}</span>` : ''}</span></button>`).join('')
     : `<p class="empty">${tabs.length ? 'Nichts gefunden' : ''}</p>`;
 }
 $('list').addEventListener('click', e => { const r=e.target.closest('.row'); if (r) openTab(r.dataset.id); });
@@ -731,7 +750,7 @@ function openTab(id, push = true){
   current = t;
   if (!seenIds.has(t.id)) { seenIds.add(t.id); saveSeen(); renderList(); }
   while (urls.length) URL.revokeObjectURL(urls.pop());
-  klickSetup(t);
+  klickSetup(t); renderLern();
   $('t-title').textContent = t.title; $('t-artist').textContent = t.artist;
   const facts = [[ t.tuningName && !same(t.tuningName, t.tuning) ? t.tuningName : 'Stimmung', t.tuning||'–', 'wide']];
   facts.push(['Capo', t.capo ? t.capo+'. Bund' : 'keins']);
@@ -779,7 +798,7 @@ $('t-tune').addEventListener('click', () => { if (!current) return;
 $('t-del').addEventListener('click', async () => {
   const b = $('t-del');
   if (!b.dataset.armed){ b.dataset.armed='1'; b.textContent='Wirklich löschen?'; return; }
-  try { await req((await store('readwrite')).delete(current.id)); toast('Gelöscht'); await refresh(); show('tabs'); }
+  try { await req((await store('readwrite')).delete(current.id)); setLern(current.id, ''); toast('Gelöscht'); await refresh(); show('tabs'); }
   catch(e){ toast('Löschen ging nicht'); }
 });
 

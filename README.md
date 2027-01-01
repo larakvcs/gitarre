@@ -7,6 +7,8 @@ Laras Gitarren-App: Stimmgerät mit Mikrofon + Tabs. Läuft als installierbare W
 - `bilder/` – optional Bilder zu Tabs (`"images": ["bilder/datei.png"]`)
 - `sw.js`, `manifest.webmanifest`, `icons/` – Installieren und offline
 
+Den Lernstand pro Lied (Angefangen, Wird besser, Sitzt) wählt Lara in der App. Er liegt nur auf dem Gerät (`localStorage`, `tabs-lernstand`, nach Tab-`id`) und gehört nicht in `tabs.json`. Darum die `id` eines Tabs nie ändern.
+
 ## Format eines Tabs
 
 ```json
