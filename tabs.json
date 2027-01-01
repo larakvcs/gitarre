@@ -2979,5 +2979,156 @@
   "status": "teilweise",
   "quelle": "https://www.khmerchords.com/en/grandview/to-the-sun",
   "quellen": "Akkorde, Reihenfolge der Teile und die Noten der beiden Riffs (C und E, C mit 2x) nach khmerchords.com (Nutzerblatt, Seite meldet selbst Formatfehler). Anfang (Teil A) stimmt mit Chordify überein, dessen Akkordlängen sind in A übernommen, ab dem langen Cmaj7 ungefähr; die kurzen Wechsel A C A G A am Ende von A sind auf A vereinfacht. Teil D ist die Folge Em G Cmaj7 Am nach Chordify (automatisch erkannt, etwa 6x), khmerchords hat dort mehr Wechsel. Stimmung und Capo nennt keine Quelle: Standard ohne Capo passt zu den Tab-Zeilen und zu den klingenden Akkorden bei Chordify. Geschätzt: Zupfmuster, Anschlag, Rhythmus der Riffs, Taktlängen in B, F, G und die Anzahl bei D und F. Em7/D und C/D sind vereinfachte Griffe für Em/D und Cmaj7/D. Klick, geprüft 31.12.2026: Tempo 132 nach songdata.io, 66 (halbes Tempo) nach Shazam, 130 nach Chordify; 4/4 nach khmerchords (nennt 70, also ebenfalls halbes Tempo)."
+ },
+ {
+  "id": "out-getting-ribs-slowed-feeling-blew",
+  "title": "Out Getting Ribs (Slowed)",
+  "artist": "Feeling Blew",
+  "tuning": "D A D F# B E",
+  "tuningName": "Out Getting Ribs",
+  "tuningNotes": [
+   "D2",
+   "A2",
+   "D3",
+   "F#3",
+   "B3",
+   "E4"
+  ],
+  "capo": "",
+  "key": "D-Dur",
+  "tempo": "91",
+  "takt": 4,
+  "kind": "tab",
+  "images": [],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Griffe"
+   },
+   {
+    "t": "chords",
+    "items": [
+     {
+      "name": "D",
+      "frets": "0x000x",
+      "fingers": "------"
+     },
+     {
+      "name": "Gmaj7",
+      "frets": "5x000x",
+      "fingers": "1-----"
+     },
+     {
+      "name": "Bm/F#",
+      "frets": "4x000x",
+      "fingers": "1-----"
+     },
+     {
+      "name": "Bm",
+      "frets": "9x000x",
+      "fingers": "1-----"
+     },
+     {
+      "name": "Em9",
+      "frets": "2x000x",
+      "fingers": "1-----"
+     },
+     {
+      "name": "D/A",
+      "frets": "7x000x",
+      "fingers": "1-----"
+     },
+     {
+      "name": "A#",
+      "frets": "8x000x",
+      "fingers": "1-----"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ablauf"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Intro",
+      "A 2x, B 2x"
+     ],
+     [
+      "Strophe",
+      "C 4x"
+     ],
+     [
+      "Zwischenspiel",
+      "A 2x, B 2x"
+     ],
+     [
+      "Refrain",
+      "D ca. 4x"
+     ],
+     [
+      "Danach",
+      "alles ca. 1x wiederholen"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "text": "A · Intro und Zwischenspiel, Riff 1"
+   },
+   {
+    "t": "mono",
+    "text": "        D                   Gmaj7   Bm/F#\ne (1) |-------------------|-----------------|\nB (2) |-----7-------------|-----------------|\nF# (3)|---7---7-7h8-7-5---|-----0-------0---|\nD (4) |-----------------7-|---0-------0---0-|\nA (5) |-------------------|-----------------|\nD (6) |-0-----------------|-5-----5-4-------|",
+    "x": [
+     "Intro 2x",
+     "Zwischenspiel 2x"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "B · Intro und Zwischenspiel, Riff 2"
+   },
+   {
+    "t": "mono",
+    "text": "        D                     Gmaj7   Bm/F#\ne (1) |---------------------|-----------------|\nB (2) |-----7---------------|-----------------|\nF# (3)|---7---7-7h8-7-7h8-7-|-----0-------0---|\nD (4) |---------------------|---0-------0---0-|\nA (5) |---------------------|-----------------|\nD (6) |-0-------------------|-5-----5-4-------|",
+    "x": [
+     "Intro 2x",
+     "Zwischenspiel 2x"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "C · Strophe"
+   },
+   {
+    "t": "mono",
+    "text": "        D                 Gmaj7   Bm/F#\ne (1) |-----------------|-----------------|\nB (2) |-----------------|-----------------|\nF# (3)|-----7-5---------|-----0-------0---|\nD (4) |---------7-4-----|---0-------0---0-|\nA (5) |-------------7-5-|-----------------|\nD (6) |-0---------------|-5-----5-4-------|",
+    "x": "4x"
+   },
+   {
+    "t": "h",
+    "text": "D · Refrain"
+   },
+   {
+    "t": "mono",
+    "text": "        Bm  Em9 Gmaj7     Gmaj7             D/A     A#        Bm    Em9 D\ne (1) |-----------------|-----------------|-----------------|-----------------|\nB (2) |-----------------|-----------------|-----------------|-----------------|\nF# (3)|-------------0---|---0-----0-----0-|-----0-------0---|-----0---0-------|\nD (4) |-----------------|-----------------|-----------------|-----------------|\nA (5) |-----------------|-----------------|-----------------|-----------------|\nD (6) |-9-9-2-2-5-5---5-|-5---5-5---5-5---|-7-7---7-8-8---8-|-9-9---2---0-----|",
+    "x": "ca. 4x"
+   },
+   {
+    "t": "h",
+    "text": "Tutorials zum Mitspielen"
+   },
+   {
+    "t": "link",
+    "text": "YouTube-Tutorials suchen",
+    "url": "https://www.youtube.com/results?search_query=Out+Getting+Ribs+Feeling+Blew+King+Krule+guitar+tutorial"
+   }
+  ],
+  "createdAt": "2027-01-01T17:54:42Z",
+  "status": "teilweise",
+  "quelle": "https://www.guitartabs.cc/tabs/z/zoo_kid/out_getting_ribs_tab.html",
+  "quellen": "Cover von King Krule / Zoo Kid (Archy Marshall). Riffs, Refrain-Bass, Reihenfolge und Anzahl nach guitartabs.cc (Zoo Kid, Drop D, RikkyC-Bearbeitung). Hier auf D A D F# B E übertragen, die Stimmung der King-Krule-Albumfassung laut guitartabsexplorer.com und Ultimate Guitar 1708131 (beide ohne Capo); Bass 5-5-4, leere F#-Saite und Strophenlauf stimmen damit überein. Riff 2 und Strophe haben bei guitartabs.cc im Bass 3-3-2 (passt nur zu Standard-E), hier 5-5-4 wie in Riff 1. Die Stimmung des Covers selbst ist nicht belegt: Das eigene Tab dazu (Ultimate Guitar, Feeling Blew 5131129, https://tabs.ultimate-guitar.com/tab/feeling-blew/out-getting-ribs-tabs-5131129) war nicht lesbar, am Mac prüfen. Geschätzt: Rhythmus (gleichmäßige Achtel nach den Tab-Spalten), Refrain 4x (das Albumtab zeigt 2x), zweiter Durchgang (aus 3:54 Länge bei 91 BPM) und dass der Ablauf des Originals auch im Cover gilt. Griffe sind aus Bass und leeren Saiten abgeleitet, Akkordnamen vereinfacht. Hintergrund-Riff der zweiten Gitarre fehlt. Klick, geprüft 01.01.2027: 91 nach Tunebat und ChordU, 90 nach Shazam; 4/4 aus dem Riff abgeleitet, nicht belegt."
  }
 ]
