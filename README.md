@@ -22,6 +22,8 @@ Den Lernstand pro Lied (Angefangen, Wird besser, Sitzt) wählt Lara in der App. 
 
 `tuningNotes` immer angeben: Das Stimmgerät übernimmt jede Stimmung aus `tabs.json` automatisch zur Auswahl. Sonderstimmungen heißen in `tuningName` wie der Song.
 
+`key` (Tonart) wird in der App nicht angezeigt, auch nicht in `blocks` schreiben.
+
 `tempo` und `takt` (Schläge pro Takt) steuern den Klick im Tab. Tempo mit zwei Quellen prüfen, auch auf halbes/doppeltes Tempo; „~“ davor, wenn es nicht sicher ist. Ohne `tempo` gibt es keinen Klick.
 
 ## Aufbau eines Tabs
