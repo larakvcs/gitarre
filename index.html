@@ -754,7 +754,6 @@ function openTab(id, push = true){
   $('t-title').textContent = t.title; $('t-artist').textContent = t.artist;
   const facts = [[ t.tuningName && !same(t.tuningName, t.tuning) ? t.tuningName : 'Stimmung', t.tuning||'–', 'wide']];
   facts.push(['Capo', t.capo ? t.capo+'. Bund' : 'keins']);
-  if (t.key) facts.push(['Tonart', t.key]);
   if (t.tempo) facts.push(['Tempo', t.tempo + ' BPM']);
   $('t-facts').innerHTML = facts.map(([l,v,w]) => `<div class="f ${w||''}"><span>${esc(l)}</span><b>${esc(v)}</b></div>`).join('');
   $('t-sheets').innerHTML = (t.images||[]).map(imgUrl).filter(Boolean).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="Blatt ${esc(t.title)}" loading="lazy"></a>`).join('');
@@ -770,12 +769,11 @@ function openTab(id, push = true){
     if (b.t==='link' && /^https:\/\//.test(b.url||'')) return `<p><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.text||b.url)}</a></p>`;
     return '';
   };
-  let html = '', open = false, n = 0;
+  let html = '', open = false;
   for (const b of (t.blocks||[])) {
     if (b.t==='h') {
       if (open) html += '</div></section>';
-      const first = n++ === 0;
-      html += `<section class="sec"><button class="sec-h" aria-expanded="${first}"><span>${esc(tidy(b.text))}${b.sub?`<small>${esc(tidy(b.sub))}</small>`:''}</span><i aria-hidden="true"></i></button><div class="sec-b"${first?'':' hidden'}>`;
+      html += `<section class="sec"><button class="sec-h" aria-expanded="false"><span>${esc(tidy(b.text))}${b.sub?`<small>${esc(tidy(b.sub))}</small>`:''}</span><i aria-hidden="true"></i></button><div class="sec-b" hidden>`;
       open = true;
     } else html += blockHtml(b);
   }
